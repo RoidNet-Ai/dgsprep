@@ -1,0 +1,376 @@
+{
+ "questions": [
+  {
+   "id": "sozel-mantik-001",
+   "q": "Ali, Bekir ve Cem bir yarışta ilk üç sırayı almıştır. Ali, Bekir'den önce bitirmiştir. Cem, Ali'den sonra bitirmiştir. Buna göre birinci kimdir?",
+   "choices": [
+    "Bekir",
+    "Belirlenemez",
+    "Ali",
+    "Cem"
+   ],
+   "answer": 2,
+   "explanation": "Ali, Bekir'den önce; Cem de Ali'den sonra. Sıralama Ali-Cem-Bekir veya Ali-Bekir-Cem olabilir ama birinci kesinlikle Ali'dir."
+  },
+  {
+   "id": "sozel-mantik-002",
+   "q": "Bir grupta Ayşe, Fatma, Zeynep ve Elif vardır. Ayşe, Fatma'dan uzundur. Zeynep, Ayşe'den kısadır ama Elif'ten uzundur. Buna göre en kısa kimdir?",
+   "choices": [
+    "Elif",
+    "Zeynep",
+    "Fatma",
+    "Ayşe"
+   ],
+   "answer": 0,
+   "explanation": "Ayşe > Zeynep > Elif. Fatma'nın yeri Ayşe'den kısa olarak biliniyor ama Elif'le ilişkisi belirsiz. Kesin bilinen: Elif, Zeynep'ten kısa; Ayşe ve Zeynep'ten kısa. En kısa olabilecek tek kesin aday Elif'tir."
+  },
+  {
+   "id": "sozel-mantik-003",
+   "q": "\"Bütün doktorlar mezundur. Bazı mezunlar öğretmendir.\" Bu iki önerme doğruysa aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "choices": [
+    "Bazı doktorlar öğretmen olabilir",
+    "Bütün mezunlar doktordur",
+    "Hiçbir doktor öğretmen değildir",
+    "Bütün öğretmenler doktordur"
+   ],
+   "answer": 0,
+   "explanation": "Önermeler doktor-öğretmen kesişimini kesinleştirmez ama olabilirliğini dışlamaz; kesin olan tek seçenek olasılık ifade edendir."
+  },
+  {
+   "id": "sozel-mantik-004",
+   "q": "Beş kişilik bir sırada Merve baştan 2., Kerem sondan 2. sıradadır. Merve ile Kerem arasında kaç kişi vardır?",
+   "choices": [
+    "3",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "Sıra: ?, Merve, ?, Kerem, ? şeklindedir; arada 1 kişi vardır."
+  },
+  {
+   "id": "sozel-mantik-005",
+   "q": "\"Hiçbir kedi köpek değildir. Bazı evcil hayvanlar kedidir.\" Buna göre hangisi kesin doğrudur?",
+   "choices": [
+    "Bütün evcil hayvanlar kedidir",
+    "Hiçbir evcil hayvan köpek değildir",
+    "Bazı evcil hayvanlar köpek değildir",
+    "Bazı köpekler evcil hayvandır"
+   ],
+   "answer": 2,
+   "explanation": "Kedi olan evcil hayvanlar köpek olamayacağından bazı evcil hayvanlar kesinlikle köpek değildir."
+  },
+  {
+   "id": "sozel-mantik-006",
+   "q": "Ahmet'in yaşı, kardeşi Selin'in yaşının iki katıdır. Selin 12 yaşındaysa Ahmet kaç yaşındadır?",
+   "choices": [
+    "26",
+    "20",
+    "24",
+    "18"
+   ],
+   "answer": 2,
+   "explanation": "2 x 12 = 24."
+  },
+  {
+   "id": "sozel-mantik-007",
+   "q": "Bir kutuda yalnızca kırmızı ve mavi bilyeler vardır. Kırmızı bilye sayısı maviden fazladır. Kutudan rastgele bir bilye çekilirse hangisi daha olasıdır?",
+   "choices": [
+    "Mavi çekmek",
+    "Belirlenemez",
+    "Kırmızı çekmek",
+    "İkisi eşit olasıdır"
+   ],
+   "answer": 2,
+   "explanation": "Sayısı fazla olan rengin çekilme olasılığı daha yüksektir."
+  },
+  {
+   "id": "sozel-mantik-008",
+   "q": "\"Eğer yağmur yağarsa piknik iptal olur.\" Yağmur yağmadığına göre hangisi kesindir?",
+   "choices": [
+    "Piknik hakkında kesin bir sonuç çıkarılamaz",
+    "Piknik kesinlikle yapılır",
+    "Yağmur öğleden sonra yağar",
+    "Piknik kesinlikle iptal olur"
+   ],
+   "answer": 0,
+   "explanation": "Koşullu önermede koşul gerçekleşmeyince sonuç hakkında kesin yargıya varılamaz."
+  },
+  {
+   "id": "sozel-mantik-009",
+   "q": "Dört takım (A, B, C, D) bir turnuvada her biri diğeriyle bir kez maç yapıyor. Toplam kaç maç oynanır?",
+   "choices": [
+    "6",
+    "4",
+    "8",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "C(4,2) = 6 maç oynanır."
+  },
+  {
+   "id": "sozel-mantik-010",
+   "q": "Bir sınıfta herkes en az bir dil bilmektedir: 15 kişi İngilizce, 10 kişi Almanca biliyor; 4 kişi ikisini de biliyor. Sınıfta kaç kişi vardır?",
+   "choices": [
+    "19",
+    "25",
+    "21",
+    "29"
+   ],
+   "answer": 2,
+   "explanation": "15 + 10 - 4 = 21 (içerme-dışarma ilkesi)."
+  },
+  {
+   "id": "sozel-mantik-011",
+   "q": "\"Bütün A'lar B'dir. Bütün B'ler C'dir.\" Buna göre hangisi kesin doğrudur?",
+   "choices": [
+    "Hiçbir A, C değildir",
+    "Bazı C'ler A değildir",
+    "Bütün A'lar C'dir",
+    "Bütün C'ler A'dır"
+   ],
+   "answer": 2,
+   "explanation": "Geçişli ilişki: A ⊂ B ⊂ C ise A ⊂ C kesindir."
+  },
+  {
+   "id": "sozel-mantik-012",
+   "q": "Ayşe pazartesi, çarşamba ve cuma günleri kursa gitmektedir. Üç haftada toplam kaç kez kursa gider?",
+   "choices": [
+    "6",
+    "9",
+    "12",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "Haftada 3 kez x 3 hafta = 9."
+  },
+  {
+   "id": "sozel-mantik-013",
+   "q": "Bir şifre 2 farklı rakamdan oluşuyor. İlk rakam 5'ten büyük, ikinci rakam 3'ten küçüktür. Kaç farklı şifre yazılabilir?",
+   "choices": [
+    "12",
+    "9",
+    "15",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "İlk rakam {6,7,8,9}: 4 seçenek. İkinci rakam {0,1,2}: 3 seçenek. 4 x 3 = 12."
+  },
+  {
+   "id": "sozel-mantik-014",
+   "q": "\"Bazı çiçekler kırmızıdır. Bütün kırmızı çiçekler güzeldir.\" Hangisi kesin doğrudur?",
+   "choices": [
+    "Hiçbir çiçek güzel değildir",
+    "Bütün çiçekler güzeldir",
+    "Bazı çiçekler güzeldir",
+    "Bütün güzel çiçekler kırmızıdır"
+   ],
+   "answer": 2,
+   "explanation": "Kırmızı olan çiçekler güzel olduğundan en az bazı çiçekler kesin güzeldir."
+  },
+  {
+   "id": "sozel-mantik-015",
+   "q": "Bir otobüste 30 yolcu vardır. İlk durakta 7 yolcu inip 5 yolcu biniyor. Otobüste kaç yolcu kalır?",
+   "choices": [
+    "30",
+    "26",
+    "28",
+    "32"
+   ],
+   "answer": 2,
+   "explanation": "30 - 7 + 5 = 28."
+  },
+  {
+   "id": "sozel-mantik-016",
+   "q": "Üç kutu var: biri elma, biri armut, biri karışık meyve içeriyor. Etiketlerin tamamı yanlış yapıştırılmış. \"Karışık\" yazan kutudan bir meyve çekiliyor ve elma çıkıyor. Bu kutu gerçekte nedir?",
+   "choices": [
+    "Yalnızca elma içerir",
+    "Yalnızca armut içerir",
+    "Karışık meyve içerir",
+    "Belirlenemez"
+   ],
+   "answer": 0,
+   "explanation": "Etiket yanlış olduğundan kutu karışık olamaz; elma çıktığına göre yalnız elma kutusudur."
+  },
+  {
+   "id": "sozel-mantik-017",
+   "q": "Ali'nin 3 pantolonu ve 4 gömleği vardır. Kaç farklı pantolon-gömlek kombinasyonu yapabilir?",
+   "choices": [
+    "7",
+    "9",
+    "16",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "3 x 4 = 12 kombinasyon."
+  },
+  {
+   "id": "sozel-mantik-018",
+   "q": "\"Yağmur yağarsa yollar ıslanır. Yollar ıslak.\" Buna göre hangisi çıkar?",
+   "choices": [
+    "Kesinlikle yağmur yağmıştır",
+    "Yollar kurudur",
+    "Kesin bir sonuç çıkmaz; başka neden de olabilir",
+    "Yağmur kesinlikle yağmamıştır"
+   ],
+   "answer": 2,
+   "explanation": "Sonucun doğruluğu koşulun doğruluğunu gerektirmez; yollar başka nedenle de ıslak olabilir."
+  },
+  {
+   "id": "sozel-mantik-019",
+   "q": "Bir saat 3'ü gösterdiğinde akrep ile yelkovan arasındaki açı kaç derecedir?",
+   "choices": [
+    "90",
+    "120",
+    "60",
+    "45"
+   ],
+   "answer": 0,
+   "explanation": "Saat 3'te akrep 3'te, yelkovan 12'dedir; aradaki açı 90 derecedir."
+  },
+  {
+   "id": "sozel-mantik-020",
+   "q": "Beş arkadaş yan yana fotoğraf çektiriyor. Deniz ortada durmak istiyor. Diğerleri kaç farklı şekilde sıralanabilir?",
+   "choices": [
+    "120",
+    "48",
+    "24",
+    "20"
+   ],
+   "answer": 2,
+   "explanation": "Kalan 4 kişi 4! = 24 farklı şekilde sıralanır."
+  },
+  {
+   "id": "sozel-mantik-021",
+   "q": "\"Her matematikçi mantık bilir. Cem mantık biliyor.\" Buna göre Cem hakkında hangisi söylenebilir?",
+   "choices": [
+    "Matematikçi olup olmadığı kesin bilinemez",
+    "Cem mantığı matematikçiden öğrenmiştir",
+    "Cem kesinlikle matematikçidir",
+    "Cem kesinlikle matematikçi değildir"
+   ],
+   "answer": 0,
+   "explanation": "Mantık bilmek matematikçi olmayı gerektirmez; başka yollarla da mantık bilinebilir."
+  },
+  {
+   "id": "sozel-mantik-022",
+   "q": "Bir tren 60 km/saat hızla gidiyor. 180 km yolu kaç saatte alır?",
+   "choices": [
+    "6",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "180 / 60 = 3 saat."
+  },
+  {
+   "id": "sozel-mantik-023",
+   "q": "Kümeler: A = {1,2,3,4}, B = {3,4,5}. A ∩ B kümesinin eleman sayısı kaçtır?",
+   "choices": [
+    "2",
+    "7",
+    "5",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "Ortak elemanlar 3 ve 4; kesişim 2 elemanlıdır."
+  },
+  {
+   "id": "sozel-mantik-024",
+   "q": "Zeynep'in 3 kardeşi var. Her kardeşin de 3 kardeşi varsa ailede toplam kaç çocuk vardır? (Kardeşler ortaktır.)",
+   "choices": [
+    "6",
+    "12",
+    "9",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "Zeynep + 3 kardeşi = 4 çocuk; her kardeş için de diğer 3 kişi kardeştir, aynı 4 kişidir."
+  },
+  {
+   "id": "sozel-mantik-025",
+   "q": "\"Bütün kuşlar uçar\" önermesi yanlışsa hangisi kesin doğrudur?",
+   "choices": [
+    "En az bir kuş uçmaz",
+    "Bazı kuşlar uçar",
+    "Hiçbir kuş uçmaz",
+    "Bütün kuşlar yüzer"
+   ],
+   "answer": 0,
+   "explanation": "Genel önermenin yanlış olması, en az bir karşı örnek olduğu anlamına gelir."
+  },
+  {
+   "id": "sozel-mantik-026",
+   "q": "Bir çiftlikte tavuk ve inek toplam 20 baş, ayak sayısı toplam 56'dır. Kaç tavuk vardır?",
+   "choices": [
+    "10",
+    "12",
+    "14",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "2t + 4i = 56, t + i = 20 ise i = 8, t = 12."
+  },
+  {
+   "id": "sozel-mantik-027",
+   "q": "A takımı B'yi, B takımı C'yi yenmiştir. Buna göre hangisi kesin doğrudur?",
+   "choices": [
+    "A kesinlikle C'yi yener",
+    "Üç takım da eşit güçtedir",
+    "A ile C arasındaki maç sonucu bilinemez",
+    "C kesinlikle A'yı yener"
+   ],
+   "answer": 2,
+   "explanation": "Spor sonuçları geçişli değildir; A-C maçı hakkında kesin yargıya varılamaz."
+  },
+  {
+   "id": "sozel-mantik-028",
+   "q": "Bir takvimde 15 Mart çarşamba gününe denk geliyorsa 22 Mart hangi gündür?",
+   "choices": [
+    "Salı",
+    "Perşembe",
+    "Cuma",
+    "Çarşamba"
+   ],
+   "answer": 3,
+   "explanation": "7 gün sonra aynı gündür: çarşamba."
+  },
+  {
+   "id": "sozel-mantik-029",
+   "q": "Bir markette 3 elma + 1 armut = 27 TL, 1 elma + 1 armut = 13 TL. Bir elma kaç TL'dir?",
+   "choices": [
+    "7",
+    "6",
+    "8",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "İki denklemi çıkarırsak 2 elma = 14 TL, elma = 7 TL."
+  },
+  {
+   "id": "sozel-mantik-030",
+   "q": "\"Hiçbir öğrenci geç kalmadı\" önermesi doğruysa hangisi kesinlikle doğrudur?",
+   "choices": [
+    "Ders iptal edilmiştir",
+    "Bazı öğrenciler geç kalmıştır",
+    "Öğretmen geç kalmıştır",
+    "Bütün öğrenciler zamanında gelmiştir"
+   ],
+   "answer": 3,
+   "explanation": "Hiçbir öğrenci geç kalmadıysa tümü zamanında gelmiştir."
+  },
+  {
+   "id": "sozel-mantik-031",
+   "q": "Bir annenin yaşı kızının yaşının 3 katıdır. İkisinin yaşları toplamı 48 ise kız kaç yaşındadır?",
+   "choices": [
+    "14",
+    "12",
+    "10",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "3x + x = 48 ise x = 12."
+  }
+ ]
+}

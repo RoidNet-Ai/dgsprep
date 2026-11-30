@@ -1,0 +1,364 @@
+{
+ "questions": [
+  {
+   "id": "mat-temel-001",
+   "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+   "choices": [
+    "33",
+    "27",
+    "35",
+    "29"
+   ],
+   "answer": 3,
+   "explanation": "29 yalnızca 1 ve kendisine bölünür; 27=3^3, 33=3x11, 35=5x7 asal değildir."
+  },
+  {
+   "id": "mat-temel-002",
+   "q": "12 ve 18 sayılarının EBOB'u kaçtır?",
+   "choices": [
+    "3",
+    "36",
+    "12",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "Ortak bölenler 1,2,3,6; en büyüğü 6'dır."
+  },
+  {
+   "id": "mat-temel-003",
+   "q": "4 ve 6 sayılarının EKOK'u kaçtır?",
+   "choices": [
+    "12",
+    "24",
+    "8",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "4'ün katları 4,8,12...; 6'nın katları 6,12...; en küçük ortak kat 12."
+  },
+  {
+   "id": "mat-temel-004",
+   "q": "2^5 işleminin sonucu kaçtır?",
+   "choices": [
+    "32",
+    "16",
+    "64",
+    "25"
+   ],
+   "answer": 0,
+   "explanation": "2^5 = 2x2x2x2x2 = 32."
+  },
+  {
+   "id": "mat-temel-005",
+   "q": "√144 işleminin sonucu kaçtır?",
+   "choices": [
+    "24",
+    "12",
+    "16",
+    "14"
+   ],
+   "answer": 1,
+   "explanation": "12 x 12 = 144 olduğundan √144 = 12."
+  },
+  {
+   "id": "mat-temel-006",
+   "q": "5! (5 faktöriyel) kaçtır?",
+   "choices": [
+    "60",
+    "24",
+    "25",
+    "120"
+   ],
+   "answer": 3,
+   "explanation": "5! = 5x4x3x2x1 = 120."
+  },
+  {
+   "id": "mat-temel-007",
+   "q": "3/4 + 1/4 işleminin sonucu kaçtır?",
+   "choices": [
+    "3/8",
+    "1/2",
+    "4/8",
+    "1"
+   ],
+   "answer": 3,
+   "explanation": "Paydalar eşit: 3/4 + 1/4 = 4/4 = 1."
+  },
+  {
+   "id": "mat-temel-008",
+   "q": "0,75 ondalık sayısının kesir olarak yazılışı hangisidir?",
+   "choices": [
+    "3/4",
+    "7/5",
+    "4/7",
+    "2/3"
+   ],
+   "answer": 0,
+   "explanation": "0,75 = 75/100 = 3/4."
+  },
+  {
+   "id": "mat-temel-009",
+   "q": "%20'si 40 olan sayı kaçtır?",
+   "choices": [
+    "200",
+    "160",
+    "80",
+    "400"
+   ],
+   "answer": 0,
+   "explanation": "0,20 x X = 40 ise X = 200."
+  },
+  {
+   "id": "mat-temel-010",
+   "q": "|−8| + |3| işleminin sonucu kaçtır?",
+   "choices": [
+    "5",
+    "−5",
+    "24",
+    "11"
+   ],
+   "answer": 3,
+   "explanation": "Mutlak değerler 8 ve 3; toplam 11."
+  },
+  {
+   "id": "mat-temel-011",
+   "q": "2x + 6 = 14 denkleminde x kaçtır?",
+   "choices": [
+    "3",
+    "5",
+    "10",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "2x = 8 ise x = 4."
+  },
+  {
+   "id": "mat-temel-012",
+   "q": "Ardışık üç tek sayının toplamı 33'tür. En küçük sayı kaçtır?",
+   "choices": [
+    "9",
+    "7",
+    "11",
+    "13"
+   ],
+   "answer": 0,
+   "explanation": "x + (x+2) + (x+4) = 33 ise 3x = 27, x = 9. Sayılar: 9, 11, 13."
+  },
+  {
+   "id": "mat-temel-013",
+   "q": "Bir sayının 3 katının 5 eksiği 16'dır. Bu sayı kaçtır?",
+   "choices": [
+    "7",
+    "8",
+    "21",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "3x - 5 = 16 ise 3x = 21, x = 7."
+  },
+  {
+   "id": "mat-temel-014",
+   "q": "2,5 x 4 işleminin sonucu kaçtır?",
+   "choices": [
+    "6,5",
+    "8",
+    "10",
+    "100"
+   ],
+   "answer": 2,
+   "explanation": "2,5 x 4 = 10."
+  },
+  {
+   "id": "mat-temel-015",
+   "q": "18 sayısının pozitif tam bölenlerinin sayısı kaçtır?",
+   "choices": [
+    "6",
+    "8",
+    "5",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "Bölenler: 1,2,3,6,9,18; toplam 6 tanedir."
+  },
+  {
+   "id": "mat-temel-016",
+   "q": "a = 3 ve b = −2 için a² + b² işleminin değeri kaçtır?",
+   "choices": [
+    "9",
+    "13",
+    "5",
+    "25"
+   ],
+   "answer": 1,
+   "explanation": "9 + 4 = 13."
+  },
+  {
+   "id": "mat-temel-017",
+   "q": "1/2 + 1/3 işleminin sonucu kaçtır?",
+   "choices": [
+    "1/6",
+    "5/6",
+    "3/5",
+    "2/5"
+   ],
+   "answer": 1,
+   "explanation": "Ortak payda 6: 3/6 + 2/6 = 5/6."
+  },
+  {
+   "id": "mat-temel-018",
+   "q": "72 sayısının %25'i kaçtır?",
+   "choices": [
+    "18",
+    "16",
+    "20",
+    "24"
+   ],
+   "answer": 0,
+   "explanation": "72 x 0,25 = 18."
+  },
+  {
+   "id": "mat-temel-019",
+   "q": "3(x − 2) = 2x + 1 denkleminde x kaçtır?",
+   "choices": [
+    "7",
+    "−7",
+    "5",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "3x − 6 = 2x + 1 ise x = 7."
+  },
+  {
+   "id": "mat-temel-020",
+   "q": "İki basamaklı en küçük asal sayı kaçtır?",
+   "choices": [
+    "11",
+    "13",
+    "10",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "10 asal değildir; iki basamaklı ilk asal 11'dir."
+  },
+  {
+   "id": "mat-temel-021",
+   "q": "5² − 4² işleminin sonucu kaçtır?",
+   "choices": [
+    "9",
+    "41",
+    "1",
+    "25"
+   ],
+   "answer": 0,
+   "explanation": "25 − 16 = 9 (iki kare farkı)."
+  },
+  {
+   "id": "mat-temel-022",
+   "q": "0,2 + 0,03 + 0,004 toplamı kaçtır?",
+   "choices": [
+    "0,27",
+    "0,234",
+    "0,243",
+    "0,54"
+   ],
+   "answer": 1,
+   "explanation": "0,200 + 0,030 + 0,004 = 0,234."
+  },
+  {
+   "id": "mat-temel-023",
+   "q": "x/3 = 12 ise x kaçtır?",
+   "choices": [
+    "15",
+    "9",
+    "4",
+    "36"
+   ],
+   "answer": 3,
+   "explanation": "x = 3 x 12 = 36."
+  },
+  {
+   "id": "mat-temel-024",
+   "q": "−3 + 7 − 10 işleminin sonucu kaçtır?",
+   "choices": [
+    "6",
+    "−6",
+    "4",
+    "−4"
+   ],
+   "answer": 1,
+   "explanation": "−3 + 7 = 4; 4 − 10 = −6."
+  },
+  {
+   "id": "mat-temel-025",
+   "q": "Bir sayının yarısı ile çeyreğinin toplamı 24'tür. Bu sayı kaçtır?",
+   "choices": [
+    "24",
+    "48",
+    "32",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "x/2 + x/4 = 3x/4 = 24 ise x = 32."
+  },
+  {
+   "id": "mat-temel-026",
+   "q": "2⁻³ işleminin değeri kaçtır?",
+   "choices": [
+    "8",
+    "−1/8",
+    "1/8",
+    "−8"
+   ],
+   "answer": 2,
+   "explanation": "2⁻³ = 1/2³ = 1/8."
+  },
+  {
+   "id": "mat-temel-027",
+   "q": "√81 + √16 işleminin sonucu kaçtır?",
+   "choices": [
+    "13",
+    "97",
+    "7",
+    "25"
+   ],
+   "answer": 0,
+   "explanation": "9 + 4 = 13."
+  },
+  {
+   "id": "mat-temel-028",
+   "q": "7 ile 13 arasındaki asal sayılar hangileridir?",
+   "choices": [
+    "10",
+    "9",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "7 ile 13 arasında 8,9,10,11,12 var; bunlardan yalnız 11 asaldır."
+  },
+  {
+   "id": "mat-temel-029",
+   "q": "Bir üçgende iç açılar 50°, 60° ve x° ise x kaçtır?",
+   "choices": [
+    "90",
+    "80",
+    "60",
+    "70"
+   ],
+   "answer": 3,
+   "explanation": "İç açılar toplamı 180°: 50 + 60 + x = 180, x = 70."
+  },
+  {
+   "id": "mat-temel-030",
+   "q": "4,8 ÷ 0,4 işleminin sonucu kaçtır?",
+   "choices": [
+    "120",
+    "12",
+    "2",
+    "1,2"
+   ],
+   "answer": 1,
+   "explanation": "4,8 ÷ 0,4 = 48 ÷ 4 = 12."
+  }
+ ]
+}

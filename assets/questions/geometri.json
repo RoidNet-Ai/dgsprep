@@ -1,0 +1,364 @@
+{
+ "questions": [
+  {
+   "id": "geometri-001",
+   "q": "Kenar uzunluğu 5 cm olan karenin alanı kaç cm²'dir?",
+   "choices": [
+    "25",
+    "20",
+    "50",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "Karenin alanı = kenar² = 25 cm²."
+  },
+  {
+   "id": "geometri-002",
+   "q": "Uzun kenarı 8 cm, kısa kenarı 3 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "11",
+    "48",
+    "22",
+    "24"
+   ],
+   "answer": 2,
+   "explanation": "Çevre = 2(8+3) = 22 cm."
+  },
+  {
+   "id": "geometri-003",
+   "q": "Tabanı 10 cm, yüksekliği 6 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "36",
+    "16",
+    "60",
+    "30"
+   ],
+   "answer": 3,
+   "explanation": "Üçgenin alanı = (taban x yükseklik)/2 = 30 cm²."
+  },
+  {
+   "id": "geometri-004",
+   "q": "Yarıçapı 7 cm olan çemberin çevresi kaç cm'dir? (π = 22/7 alınız)",
+   "choices": [
+    "154",
+    "44",
+    "14",
+    "22"
+   ],
+   "answer": 1,
+   "explanation": "Çevre = 2πr = 2 x 22/7 x 7 = 44 cm."
+  },
+  {
+   "id": "geometri-005",
+   "q": "Yarıçapı 3 cm olan dairenin alanı kaç cm²'dir? (π = 3 alınız)",
+   "choices": [
+    "18",
+    "36",
+    "9",
+    "27"
+   ],
+   "answer": 3,
+   "explanation": "Alan = πr² = 3 x 9 = 27 cm²."
+  },
+  {
+   "id": "geometri-006",
+   "q": "Bir dik üçgenin dik kenarları 3 cm ve 4 cm'dir. Hipotenüs kaç cm'dir?",
+   "choices": [
+    "12",
+    "7",
+    "6",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "Pisagor: √(9+16) = 5 cm (3-4-5 üçgeni)."
+  },
+  {
+   "id": "geometri-007",
+   "q": "Bir küpün ayrıtı 2 cm'dir. Hacmi kaç cm³'tür?",
+   "choices": [
+    "8",
+    "6",
+    "12",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "Küpün hacmi = a³ = 8 cm³."
+  },
+  {
+   "id": "geometri-008",
+   "q": "İç açıları 90°, 45° ve x° olan üçgende x kaçtır?",
+   "choices": [
+    "60",
+    "30",
+    "90",
+    "45"
+   ],
+   "answer": 3,
+   "explanation": "180 − 90 − 45 = 45°."
+  },
+  {
+   "id": "geometri-009",
+   "q": "Düzgün altıgenin bir iç açısı kaç derecedir?",
+   "choices": [
+    "90",
+    "108",
+    "120",
+    "135"
+   ],
+   "answer": 2,
+   "explanation": "İç açı = (n−2)x180/n = 4x180/6 = 120°."
+  },
+  {
+   "id": "geometri-010",
+   "q": "Bir çemberin merkez açısının gördüğü yay, aynı yayı gören çevre açının kaç katıdır?",
+   "choices": [
+    "2 katı",
+    "3 katı",
+    "Eşit",
+    "Yarısı"
+   ],
+   "answer": 0,
+   "explanation": "Merkez açı, aynı yayı gören çevre açının iki katıdır."
+  },
+  {
+   "id": "geometri-011",
+   "q": "Paralelkenarın tabanı 12 cm, bu tabana ait yüksekliği 5 cm'dir. Alanı kaç cm²'dir?",
+   "choices": [
+    "17",
+    "60",
+    "30",
+    "120"
+   ],
+   "answer": 1,
+   "explanation": "Paralelkenarın alanı = taban x yükseklik = 60 cm²."
+  },
+  {
+   "id": "geometri-012",
+   "q": "Bir dikdörtgenler prizmasının ayrıtları 2, 3 ve 4 cm'dir. Hacmi kaç cm³'tür?",
+   "choices": [
+    "18",
+    "9",
+    "24",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "Hacim = 2 x 3 x 4 = 24 cm³."
+  },
+  {
+   "id": "geometri-013",
+   "q": "Eşkenar üçgenin bir iç açısı kaç derecedir?",
+   "choices": [
+    "120",
+    "45",
+    "90",
+    "60"
+   ],
+   "answer": 3,
+   "explanation": "Eşkenar üçgende her iç açı 60°'dir."
+  },
+  {
+   "id": "geometri-014",
+   "q": "Çapı 10 cm olan çemberin yarıçapı kaç cm'dir?",
+   "choices": [
+    "10",
+    "2,5",
+    "20",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "Yarıçap = çap/2 = 5 cm."
+  },
+  {
+   "id": "geometri-015",
+   "q": "İkizkenar üçgende tepe açısı 40° ise taban açılarından biri kaç derecedir?",
+   "choices": [
+    "40",
+    "50",
+    "70",
+    "80"
+   ],
+   "answer": 2,
+   "explanation": "(180 − 40)/2 = 70°."
+  },
+  {
+   "id": "geometri-016",
+   "q": "Bir karenin köşegeni 6√2 cm ise bir kenarı kaç cm'dir?",
+   "choices": [
+    "6√2",
+    "6",
+    "3",
+    "12"
+   ],
+   "answer": 1,
+   "explanation": "Köşegen = kenar x √2 ise kenar = 6 cm."
+  },
+  {
+   "id": "geometri-017",
+   "q": "Bir üçgende iki kenar 5 cm ve 8 cm'dir. Üçüncü kenar aşağıdakilerden hangisi OLAMAZ?",
+   "choices": [
+    "7",
+    "2",
+    "4",
+    "12"
+   ],
+   "answer": 1,
+   "explanation": "Üçgen eşitsizliği: üçüncü kenar |8−5|=3 ile 13 arasında olmalı; 2 olamaz."
+  },
+  {
+   "id": "geometri-018",
+   "q": "Yamukta alt taban 10 cm, üst taban 6 cm, yükseklik 4 cm'dir. Alanı kaç cm²'dir?",
+   "choices": [
+    "32",
+    "64",
+    "24",
+    "40"
+   ],
+   "answer": 0,
+   "explanation": "Alan = (alt taban + üst taban)/2 x yükseklik = 8 x 4 = 32 cm²."
+  },
+  {
+   "id": "geometri-019",
+   "q": "Bir dik silindirin taban yarıçapı 2 cm, yüksekliği 5 cm'dir. Hacmi kaç cm³'tür? (π = 3 alınız)",
+   "choices": [
+    "30",
+    "60",
+    "20",
+    "45"
+   ],
+   "answer": 1,
+   "explanation": "Hacim = πr²h = 3 x 4 x 5 = 60 cm³."
+  },
+  {
+   "id": "geometri-020",
+   "q": "Bir doğru üzerindeki komşu bütünler iki açıdan biri 65° ise diğeri kaç derecedir?",
+   "choices": [
+    "115",
+    "25",
+    "90",
+    "125"
+   ],
+   "answer": 0,
+   "explanation": "Bütünler açılar 180°'ye tamamlanır: 180 − 65 = 115°."
+  },
+  {
+   "id": "geometri-021",
+   "q": "Kenarları 5 cm, 12 cm ve 13 cm olan üçgenin çeşidi nedir?",
+   "choices": [
+    "Geniş açılı üçgen",
+    "Dik üçgen",
+    "İkizkenar üçgen",
+    "Eşkenar üçgen"
+   ],
+   "answer": 1,
+   "explanation": "5² + 12² = 169 = 13²; Pisagor sağlandığından dik üçgendir."
+  },
+  {
+   "id": "geometri-022",
+   "q": "Bir daire diliminin merkez açısı 90° ise bu dilim dairenin kaçta kaçıdır?",
+   "choices": [
+    "1/4",
+    "1/3",
+    "1/6",
+    "1/2"
+   ],
+   "answer": 0,
+   "explanation": "90/360 = 1/4."
+  },
+  {
+   "id": "geometri-023",
+   "q": "Bir paralelkenarın bir açısı 70° ise ardışık (komşu) açısı kaç derecedir?",
+   "choices": [
+    "20",
+    "90",
+    "70",
+    "110"
+   ],
+   "answer": 3,
+   "explanation": "Paralelkenarda komşu açılar 180°'ye tamamlanır: 110°."
+  },
+  {
+   "id": "geometri-024",
+   "q": "Bir kürenin yarıçapı 2 katına çıkarılırsa hacmi kaç kat artar?",
+   "choices": [
+    "6",
+    "8",
+    "2",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "Hacim r³ ile orantılıdır; 2³ = 8 kat artar."
+  },
+  {
+   "id": "geometri-025",
+   "q": "Bir dik üçgende hipotenüs 10 cm, bir dik kenar 6 cm ise diğer dik kenar kaç cm'dir?",
+   "choices": [
+    "4",
+    "16",
+    "7",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "√(100 − 36) = √64 = 8 cm (6-8-10 üçgeni)."
+  },
+  {
+   "id": "geometri-026",
+   "q": "Beşgenin iç açılarının toplamı kaç derecedir?",
+   "choices": [
+    "450",
+    "720",
+    "360",
+    "540"
+   ],
+   "answer": 3,
+   "explanation": "(n−2) x 180 = 3 x 180 = 540°."
+  },
+  {
+   "id": "geometri-027",
+   "q": "Bir dikdörtgenin alanı 48 cm², uzun kenarı 8 cm'dir. Kısa kenarı kaç cm'dir?",
+   "choices": [
+    "8",
+    "6",
+    "12",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "48 / 8 = 6 cm."
+  },
+  {
+   "id": "geometri-028",
+   "q": "Ters açılarla ilgili olarak hangisi doğrudur?",
+   "choices": [
+    "Ters açıların toplamı 90°'dir",
+    "Ters açıların toplamı 180°'dir",
+    "Ters açılar daima diktir",
+    "Ters açılar birbirine eşittir"
+   ],
+   "answer": 3,
+   "explanation": "Kesişen iki doğruda ters açılar birbirine eşittir."
+  },
+  {
+   "id": "geometri-029",
+   "q": "Bir üçgenin çevresi 24 cm, iki kenarı 9 cm ve 7 cm'dir. Üçüncü kenar kaç cm'dir?",
+   "choices": [
+    "6",
+    "8",
+    "7",
+    "10"
+   ],
+   "answer": 1,
+   "explanation": "24 − 9 − 7 = 8 cm."
+  },
+  {
+   "id": "geometri-030",
+   "q": "Bir dairenin alanı 36π cm² ise yarıçapı kaç cm'dir?",
+   "choices": [
+    "12",
+    "6",
+    "18",
+    "36"
+   ],
+   "answer": 1,
+   "explanation": "πr² = 36π ise r² = 36, r = 6 cm."
+  }
+ ]
+}

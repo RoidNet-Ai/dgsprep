@@ -1,0 +1,40 @@
+{
+ "categories": [
+  {
+   "id": "turkce-anlam",
+   "count": 30,
+   "titleKey": "subTurkceAnlam",
+   "icon": "text_fields"
+  },
+  {
+   "id": "paragraf",
+   "count": 31,
+   "titleKey": "subParagraf",
+   "icon": "article"
+  },
+  {
+   "id": "sozel-mantik",
+   "count": 31,
+   "titleKey": "subSozelMantik",
+   "icon": "psychology"
+  },
+  {
+   "id": "mat-temel",
+   "count": 30,
+   "titleKey": "subMatTemel",
+   "icon": "calculate"
+  },
+  {
+   "id": "mat-problemler",
+   "count": 31,
+   "titleKey": "subMatProblemler",
+   "icon": "functions"
+  },
+  {
+   "id": "geometri",
+   "count": 30,
+   "titleKey": "subGeometri",
+   "icon": "architecture"
+  }
+ ]
+}

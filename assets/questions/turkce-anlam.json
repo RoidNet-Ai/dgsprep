@@ -1,0 +1,364 @@
+{
+ "questions": [
+  {
+   "id": "turkce-anlam-001",
+   "q": "\"Bu karar, şirketin geleceği açısından bir dönüm noktası oldu.\" cümlesinde \"dönüm noktası\" sözüyle anlatılmak istenen nedir?",
+   "choices": [
+    "Geçici bir duraklama dönemi",
+    "Küçük ve önemsiz bir değişiklik",
+    "Uzun süredir beklenen sıradan bir olay",
+    "Yeni bir başlangıcın habercisi olan önemli değişim"
+   ],
+   "answer": 3,
+   "explanation": "Dönüm noktası, bir gelişmede gidişatı değiştiren önemli evre anlamında mecazdır."
+  },
+  {
+   "id": "turkce-anlam-002",
+   "q": "Aşağıdaki cümlelerin hangisinde \"ağır\" sözcüğü mecaz anlamıyla kullanılmıştır?",
+   "choices": [
+    "Toplantıda ağır bir hava vardı, kimse konuşmadı.",
+    "Bu çanta içindeki kitaplar yüzünden çok ağır.",
+    "Ağır eşyaları alt kata merdivenle indirdik.",
+    "Yük ağır olduğu için arabayı iki kişi itti."
+   ],
+   "answer": 0,
+   "explanation": "İkinci cümlede \"ağır\" sözcüğü ortamın kasvetli olması anlamında mecazdır."
+  },
+  {
+   "id": "turkce-anlam-003",
+   "q": "\"gül\" sözcüğü aşağıdaki cümlelerin hangisinde eş sesli (sesteş) anlamıyla kullanılmıştır?",
+   "choices": [
+    "Onun hâline bakınca gül geldi içimden.",
+    "Vazodaki güller bir hafta dayandı.",
+    "Bahçedeki gül sabah açmıştı.",
+    "Anneme bir demet gül aldım."
+   ],
+   "answer": 0,
+   "explanation": "Son cümledeki \"gül\" gülmek eyleminden türemiş sesteştir; ilk üçündeki \"gül\" çiçek adıdır."
+  },
+  {
+   "id": "turkce-anlam-004",
+   "q": "\"sıcak\" sözcüğü aşağıdaki cümlelerin hangisinde gerçek anlamının dışında kullanılmıştır?",
+   "choices": [
+    "Sıcak hava öğleden sonra bunaltıcıydı.",
+    "Kışın sıcak bir odada oturmayı sever.",
+    "Çorba sıcak olduğu için bekletip içti.",
+    "İki ülke arasında sıcak ilişkiler kuruldu."
+   ],
+   "answer": 3,
+   "explanation": "Üçüncü cümlede \"sıcak\" samimi, içten anlamıyla mecazdır."
+  },
+  {
+   "id": "turkce-anlam-005",
+   "q": "\"el\" sözcüğü aşağıdaki cümlelerin hangisinde \"yabancı\" anlamında kullanılmıştır?",
+   "choices": [
+    "Elindeki kitabı masaya bıraktı.",
+    "Eline sağlık, yemek çok güzel olmuş.",
+    "El emeği göz nuru bir halıydı bu.",
+    "Köye el geldiği pek görülmemişti."
+   ],
+   "answer": 3,
+   "explanation": "İkinci cümlede \"el\" yabancı kişi anlamındadır."
+  },
+  {
+   "id": "turkce-anlam-006",
+   "q": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük soyut bir anlam taşımaktadır?",
+   "choices": [
+    "Güzel bir manzara karşısında oturduk.",
+    "Masadaki güzel tabağı annesine verdi.",
+    "Güzellik göreceli bir kavramdır aslında.",
+    "Bahçedeki güller sabah açmıştı."
+   ],
+   "answer": 2,
+   "explanation": "\"Güzellik\" duyularla algılanamayan soyut bir kavramdır."
+  },
+  {
+   "id": "turkce-anlam-007",
+   "q": "\"derin\" sözcüğü aşağıdakilerin hangisinde mecaz anlamıyla kullanılmıştır?",
+   "choices": [
+    "Gölün derin yerlerinde balık azdı.",
+    "Kuyu derin olduğu için kova dibe ulaşmadı.",
+    "Derin bir çukur kazıp temeli attılar.",
+    "Konuşması derin düşüncelere sevk etti bizi."
+   ],
+   "answer": 3,
+   "explanation": "Üçüncü cümlede \"derin\" anlam bakımından yoğun, düşündürücü anlamındadır."
+  },
+  {
+   "id": "turkce-anlam-008",
+   "q": "\"boş\" sözcüğü aşağıdaki cümlelerin hangisinde gerçek anlamıyla kullanılmıştır?",
+   "choices": [
+    "Boş hayaller kurmak zaman kaybıdır.",
+    "Oda boş olduğu için hemen yerleştik.",
+    "Boş konuşup durma, işine bak.",
+    "Boş vaatlerle kimseyi kandıramazsın."
+   ],
+   "answer": 1,
+   "explanation": "İkinci cümlede \"boş\" içi dolu olmayan anlamında gerçek anlamındadır."
+  },
+  {
+   "id": "turkce-anlam-009",
+   "q": "Aşağıdaki altı çizili sözcüklerden hangisi cümleye \"pek çok, çok sayıda\" anlamı katmaktadır?",
+   "choices": [
+    "Kırkıncı sayfada önemli bir bilgi var.",
+    "Sınavda kırk öğrenci başarılı oldu.",
+    "Saat tam kırkta toplantı başladı.",
+    "Kırk yıllık dostum, hatırımı kırmaz."
+   ],
+   "answer": 3,
+   "explanation": "İkinci cümlede \"kırk\" çokluk bildiren mecaz bir kullanımdır."
+  },
+  {
+   "id": "turkce-anlam-010",
+   "q": "\"düşmek\" sözcüğü aşağıdaki cümlelerin hangisinde \"hatırlamak, akla gelmek\" anlamında kullanılmıştır?",
+   "choices": [
+    "Fiyatlar bu ay belirgin şekilde düştü.",
+    "Merdivenden düşüp ayağını incitti.",
+    "Yapraklar sonbaharda yere düşer.",
+    "Eski günler aklıma düştü birden."
+   ],
+   "answer": 3,
+   "explanation": "İkinci cümlede \"düşmek\" akla gelmek anlamında mecazdır."
+  },
+  {
+   "id": "turkce-anlam-011",
+   "q": "Aşağıdaki cümlelerin hangisinde terim anlamlı bir sözcük kullanılmıştır?",
+   "choices": [
+    "Bu hikâyenin konusu savaş yıllarında geçiyor.",
+    "Fizikte ivme, hızın zamana göre değişimidir.",
+    "Konuşmasında konuyu fazla uzattı.",
+    "Romanın konusu herkesi derinden etkiledi."
+   ],
+   "answer": 1,
+   "explanation": "Üçüncü cümledeki \"ivme\" fiziğe özgü terim anlamlı bir sözcüktür."
+  },
+  {
+   "id": "turkce-anlam-012",
+   "q": "\"yüz\" sözcüğü aşağıdaki cümlelerin hangisinde deyim içinde kullanılmıştır?",
+   "choices": [
+    "Yüz metre mesafe kalınca hızlandı.",
+    "Yüzünü soğuk suyla yıkayıp uyandı.",
+    "Yüzündeki tebessüm herkesi rahatlattı.",
+    "Bu olaydan sonra yüzüme bakamaz oldu."
+   ],
+   "answer": 3,
+   "explanation": "\"Yüzüne bakamamak\" utanç bildiren bir deyimdir."
+  },
+  {
+   "id": "turkce-anlam-013",
+   "q": "\"tatlı\" sözcüğü aşağıdakilerin hangisinde mecaz anlamıyla kullanılmıştır?",
+   "choices": [
+    "Bu elma beklediğimden daha tatlı çıktı.",
+    "Çaya iki kaşık şeker attı, tatlı oldu.",
+    "Tatlı olarak kadayıf ikram edildi.",
+    "Tatlı diliyle herkesi ikna edebilirdi."
+   ],
+   "answer": 3,
+   "explanation": "Üçüncü cümlede \"tatlı dil\" güler yüzlü, yumuşak konuşma anlamındadır."
+  },
+  {
+   "id": "turkce-anlam-014",
+   "q": "Aşağıdaki cümlelerin hangisinde \"ekmek\" sözcüğü \"geçim, kazanç\" anlamında kullanılmıştır?",
+   "choices": [
+    "Fırından taze ekmek alıp eve döndü.",
+    "Bu iş onun ekmek teknesi sayılır.",
+    "Kahvaltıda ekmek üstüne peynir koydu.",
+    "Ekmeği ikiye bölüp arkadaşıyla paylaştı."
+   ],
+   "answer": 1,
+   "explanation": "\"Ekmek teknesi\" geçim kaynağı anlamında mecazdır."
+  },
+  {
+   "id": "turkce-anlam-015",
+   "q": "\"göz\" sözcüğü aşağıdaki cümlelerin hangisinde \"pınar, kaynak\" anlamında kullanılmıştır?",
+   "choices": [
+    "Gözünü kitaptan ayırmadan okudu.",
+    "Gözü yaşlı bir şekilde anlatıyordu.",
+    "Herkesin gözü onun üzerindeydi.",
+    "Dağın eteğinde berrak bir göze vardı."
+   ],
+   "answer": 3,
+   "explanation": "İkinci cümlede \"göze\" su kaynağı anlamındadır."
+  },
+  {
+   "id": "turkce-anlam-016",
+   "q": "Aşağıdaki cümlelerin hangisinde nitel anlamlı bir sözcük kullanılmıştır?",
+   "choices": [
+    "Yorgun bir ifadeyle içeri girdi.",
+    "Bahçede üç elma ağacı var.",
+    "Sınavdan yetmiş puan aldı.",
+    "Toplantı iki saat sürdü."
+   ],
+   "answer": 0,
+   "explanation": "\"Yorgun\" bir nitelik bildirir; nicel anlam sayılabilen ölçüde olmayı gerektirir."
+  },
+  {
+   "id": "turkce-anlam-017",
+   "q": "\"uzun\" sözcüğü aşağıdakilerin hangisinde mecaz anlamıyla kullanılmıştır?",
+   "choices": [
+    "Uzun sözün kısası, projeyi erteledik.",
+    "Masada uzun bir tahta parçası duruyordu.",
+    "Uzun boyuyla hemen fark ediliyordu.",
+    "Uzun bir yolculuğun ardından eve vardı."
+   ],
+   "answer": 0,
+   "explanation": "\"Uzun sözün kısası\" kalıplaşmış bir sözdür; \"uzun\" burada mecazdır."
+  },
+  {
+   "id": "turkce-anlam-018",
+   "q": "\"kalem\" sözcüğü aşağıdaki cümlelerin hangisinde \"yazarlık, yazı işi\" anlamında kullanılmıştır?",
+   "choices": [
+    "Kalemi kuvvetli bir yazardı o.",
+    "Bu kalem artık yazmıyor, değiştir.",
+    "Kurşun kalemi kalemtraşla açtı.",
+    "Kalemini masanın üstünde unutmuş."
+   ],
+   "answer": 0,
+   "explanation": "Üçüncü cümlede \"kalem\" yazma yeteneği, üslup gücü anlamındadır."
+  },
+  {
+   "id": "turkce-anlam-019",
+   "q": "Aşağıdaki cümlelerin hangisinde eş anlamlı sözcükler birlikte kullanılmıştır?",
+   "choices": [
+    "Yalan dolanla bir yere varılmaz.",
+    "Akşam olunca eve döndüler.",
+    "Kitabı dikkatle okuyup not aldı.",
+    "Çocuk bahçede koşup oynuyordu."
+   ],
+   "answer": 0,
+   "explanation": "\"Yalan\" ve \"dolan\" yakın anlamlı sözcüklerin birlikte kullanılmasıdır."
+  },
+  {
+   "id": "turkce-anlam-020",
+   "q": "\"Beklenen misafir nihayet teşrif etti.\" cümlesindeki \"teşrif etmek\" sözünün anlamı nedir?",
+   "choices": [
+    "Geç kalmak, oyalanmak",
+    "Gelip bir yeri şereflendirmek, gelmek",
+    "Sessizce ayrılmak",
+    "Daveti geri çevirmek"
+   ],
+   "answer": 1,
+   "explanation": "Teşrif etmek, gelmek anlamında kullanılan kibar bir sözdür."
+  },
+  {
+   "id": "turkce-anlam-021",
+   "q": "Aşağıdaki cümlelerin hangisinde karşıt anlamlı sözcükler bir arada kullanılmıştır?",
+   "choices": [
+    "Sabah erkenden yola çıktılar.",
+    "Gece gündüz demeden çalıştı.",
+    "Bahçedeki çiçekler açmaya başladı.",
+    "Kapıyı yavaşça açıp içeri girdi."
+   ],
+   "answer": 1,
+   "explanation": "\"Gece\" ile \"gündüz\" karşıt anlamlı sözcüklerdir."
+  },
+  {
+   "id": "turkce-anlam-022",
+   "q": "\"açık\" sözcüğü aşağıdaki cümlelerin hangisinde \"dürüst, içten\" anlamında kullanılmıştır?",
+   "choices": [
+    "Açık renk duvarlar odayı ferah gösteriyor.",
+    "Açık alanda piknik yapmaya karar verdik.",
+    "Pencere açık kaldığı için oda serinledi.",
+    "Konuşmasında açık bir dille anlattı her şeyi."
+   ],
+   "answer": 3,
+   "explanation": "Üçüncü cümlede \"açık\" içten, net, dürüst anlamındadır."
+  },
+  {
+   "id": "turkce-anlam-023",
+   "q": "\"yaprak\" sözcüğü aşağıdaki cümlelerin hangisinde gerçek anlamının dışında kullanılmıştır?",
+   "choices": [
+    "Gülün yaprakları yere dökülmüştü.",
+    "Rüzgâr yaprakları sokağa savurdu.",
+    "Defterden bir yaprak koparıp not aldı.",
+    "Ağacın yaprakları sararmaya başladı."
+   ],
+   "answer": 2,
+   "explanation": "İkinci cümlede \"yaprak\" kağıt, sayfa anlamındadır."
+  },
+  {
+   "id": "turkce-anlam-024",
+   "q": "\"Bu olay bardağı taşıran son damla oldu.\" cümlesindeki deyimin anlamı nedir?",
+   "choices": [
+    "Sabır sınırını aşan son davranış",
+    "Beklenmedik bir iyi haber",
+    "Herkesi şaşırtan bir başarı",
+    "Küçük ama sevindirici bir gelişme"
+   ],
+   "answer": 0,
+   "explanation": "\"Bardağı taşıran son damla\" sabrın tükendiği son olayı anlatır."
+  },
+  {
+   "id": "turkce-anlam-025",
+   "q": "Aşağıdaki cümlelerin hangisinde \"güneş\" sözcüğü mecaz anlamıyla kullanılmıştır?",
+   "choices": [
+    "Annemiz evin güneşiydi, her yeri aydınlatırdı.",
+    "Güneş öğle vakti tepede parlıyordu.",
+    "Bulutlar güneşi tamamen kapladı.",
+    "Güneş batınca hava serinledi."
+   ],
+   "answer": 0,
+   "explanation": "Üçüncü cümlede \"güneş\" sevilen, merkez kişi anlamında mecazdır."
+  },
+  {
+   "id": "turkce-anlam-026",
+   "q": "\"ekmek parası\" sözüyle anlatılmak istenen nedir?",
+   "choices": [
+    "Günlük harçlık miktarı",
+    "Sadece ekmek almaya yeten para",
+    "Birikmiş büyük servet",
+    "Geçimi sağlayacak kazanç"
+   ],
+   "answer": 3,
+   "explanation": "\"Ekmek parası\" temel geçimi sağlayan kazanç demektir."
+  },
+  {
+   "id": "turkce-anlam-027",
+   "q": "Aşağıdaki cümlelerin hangisinde somut anlamlı bir sözcük kullanılmıştır?",
+   "choices": [
+    "Mutluluk parayla satın alınmaz.",
+    "Dürüstlük her kapıyı açar.",
+    "Özgürlük insanın doğal hakkıdır.",
+    "Masadaki elmayı alıp ısırdı."
+   ],
+   "answer": 3,
+   "explanation": "\"Elma\" duyularla algılanabilen somut bir varlıktır."
+  },
+  {
+   "id": "turkce-anlam-028",
+   "q": "\"kol\" sözcüğü aşağıdaki cümlelerin hangisinde \"bölüm, branş\" anlamında kullanılmıştır?",
+   "choices": [
+    "Kolunu kapıya çarpıp incitti.",
+    "Kollarını sıvayıp işe koyuldu.",
+    "Çocuk annesinin koluna girdi.",
+    "Sendikanın eğitim kolu toplandı."
+   ],
+   "answer": 3,
+   "explanation": "İkinci cümlede \"kol\" bir kuruluşun bölümü anlamındadır."
+  },
+  {
+   "id": "turkce-anlam-029",
+   "q": "\"baş\" sözcüğü aşağıdaki cümlelerin hangisinde \"önder, yönetici\" anlamında kullanılmıştır?",
+   "choices": [
+    "Başını çevirip pencereden baktı.",
+    "Suyun başı kalabalık olunca bekledi.",
+    "Başı ağrıdığı için erken yattı.",
+    "Kervanın başını deneyimli bir rehber çekiyordu."
+   ],
+   "answer": 3,
+   "explanation": "İkinci cümlede \"baş\" öncü, yönetici kişi anlamındadır."
+  },
+  {
+   "id": "turkce-anlam-030",
+   "q": "Aşağıdaki cümlelerin hangisinde \"acı\" sözcüğü mecaz anlamıyla kullanılmıştır?",
+   "choices": [
+    "Dişi acıyınca hekime başvurdu.",
+    "Kaybettiği arkadaşının acısı hâlâ taze.",
+    "Acı ilacı düzenli içmesi gerekiyordu.",
+    "Acı biber yemekleri yakıcı yaptı."
+   ],
+   "answer": 1,
+   "explanation": "Üçüncü cümlede \"acı\" ruhsal üzüntü, elem anlamındadır."
+  }
+ ]
+}

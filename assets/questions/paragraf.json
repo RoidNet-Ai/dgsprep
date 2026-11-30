@@ -1,0 +1,376 @@
+{
+ "questions": [
+  {
+   "id": "paragraf-001",
+   "q": "Teknoloji, iletişimi hızlandırdı; ancak derinliği de azalttı. Kısa mesajlar, emojiler ve anlık bildirimler, uzun ve düşünceli konuşmaların yerini almaya başladı. İnsanlar artık birbirlerini dinlemek yerine, bir sonraki mesajı bekliyor.\nBu parçada asıl anlatılmak istenen nedir?",
+   "choices": [
+    "Teknolojinin iletişimi hızlandırırken niteliğini düşürdüğü",
+    "İnsanların teknolojiyi hiç kullanmaması gerektiği",
+    "Kısa mesajların mektuptan daha yararlı olduğu",
+    "Teknolojinin hayatı her yönden kolaylaştırdığı"
+   ],
+   "answer": 0,
+   "explanation": "Parça, hız kazancına karşılık iletişim derinliğinin kaybolduğu eleştirisini taşıyor."
+  },
+  {
+   "id": "paragraf-002",
+   "q": "Okuma alışkanlığı, çocuklarda empati gelişimini destekler. Roman kahramanlarının duygularını takip eden çocuk, gerçek hayatta da başkalarının bakış açısını anlamada daha başarılı olur. Bu nedenle edebiyat, yalnızca bir ders değil, bir yaşam becerisidir.\nBu parçaya göre edebiyatın çocuk gelişimindeki rolü nedir?",
+   "choices": [
+    "Empati becerisini güçlendiren bir yaşam becerisi kazandırması",
+    "Çocukları sosyal ortamlardan uzaklaştırması",
+    "Çocukların ders notlarını yükseltmesi",
+    "Yalnızca okul başarısını artırması"
+   ],
+   "answer": 0,
+   "explanation": "Parçada edebiyatın empati yoluyla yaşam becerisi kazandırdığı vurgulanıyor."
+  },
+  {
+   "id": "paragraf-003",
+   "q": "Şehirlerde yeşil alanların azalması, yalnızca estetik bir kayıp değildir. Araştırmalar, parklara ve ağaçlara erişimi olan insanların stres düzeylerinin daha düşük olduğunu gösteriyor. Yeşil alan, kentlinin ruhsal sağlığı için altyapı kadar gereklidir.\nParçanın ana düşüncesi nedir?",
+   "choices": [
+    "Araştırmaların şehirleşmeyi desteklediği",
+    "Stresin yalnızca yeşil alanla azaltılabileceği",
+    "Yeşil alanların kent sakinlerinin ruhsal sağlığı için zorunlu bir ihtiyaç olduğu",
+    "Şehirlerin estetik açıdan daha güzel tasarlanması gerektiği"
+   ],
+   "answer": 2,
+   "explanation": "Parça, yeşil alanın estetik değerinin ötesinde ruhsal sağlık için gerekliliğini savunur."
+  },
+  {
+   "id": "paragraf-004",
+   "q": "Başarılı insanların ortak özelliği, yetenekten çok sürekliliktir. Küçük ama düzenli adımlar, aralıklı büyük çabalardan daha kalıcı sonuç verir. Bir günde on saat çalışıp bir hafta bırakmaktansa, her gün bir saat çalışmak daha verimlidir.\nBu parçada vurgulanan düşünce nedir?",
+   "choices": [
+    "Yeteneğin başarı için yeterli olduğu",
+    "Günde on saat çalışmanın gerekliliği",
+    "Düzenli çabanın aralıklı yoğun çabalardan daha etkili olduğu",
+    "Başarının şansa bağlı olduğu"
+   ],
+   "answer": 2,
+   "explanation": "Parça, süreklilik ve düzenli çalışmanın önemini vurguluyor."
+  },
+  {
+   "id": "paragraf-005",
+   "q": "Dijital çağda bilgiye ulaşmak kolaylaştı; ama doğru bilgiye ulaşmak zorlaştı. Herkes içerik üretebildiği için güvenilir kaynağı ayırt etmek, okuryazarlığın yeni biçimi hâline geldi. Eleştirel düşünme, bu yüzden okulların en temel kazanımı olmalıdır.\nBu parçadan çıkarılabilecek sonuç nedir?",
+   "choices": [
+    "İnternetteki bilgilerin tamamı yanlıştır",
+    "İçerik üretmek tamamen yasaklanmalıdır",
+    "Okullar artık gereksiz hâle gelmiştir",
+    "Günümüzde eleştirel düşünme becerisinin önemi artmıştır"
+   ],
+   "answer": 3,
+   "explanation": "Parça, bilgi bolluğunda güvenilirliği ayırt etme becerisinin gerekliliğini sonuç olarak sunuyor."
+  },
+  {
+   "id": "paragraf-006",
+   "q": "Bir dili öğrenmenin en etkili yolu, o dili günlük yaşamın parçası hâline getirmektir. Dilbilgisi kurallarını ezberlemek tek başına yeterli değildir; dili duymak, konuşmak ve hata yapmaktan korkmamak gerekir. Hata, öğrenmenin doğal bir basamağıdır.\nParçaya göre dil öğreniminde belirleyici olan nedir?",
+   "choices": [
+    "Dilbilgisi kurallarının eksiksiz ezberlenmesi",
+    "Yalnızca yazılı kaynaklarla çalışılması",
+    "Dilin günlük yaşamda aktif olarak kullanılması",
+    "Hata yapmaktan tamamen kaçınılması"
+   ],
+   "answer": 2,
+   "explanation": "Parça, aktif kullanımın ve hata korkusunun aşılmasının önemini belirtiyor."
+  },
+  {
+   "id": "paragraf-007",
+   "q": "Uyku, öğrenmenin görünmez ortağıdır. Gün içinde edinilen bilgiler, derin uyku sırasında belleğe yerleşir. Bu nedenle sınavdan önce sabahlamak, bilgiyi korumak yerine onu riske atmak demektir.\nBu parçada uykunun öğrenmeyle ilişkisi nasıl açıklanmaktadır?",
+   "choices": [
+    "Uykunun sınav kaygısını artırdığı",
+    "Uykunun öğrenmeyi yavaşlattığı",
+    "Uykunun öğrenilen bilgilerin kalıcılaşmasında rol oynadığı",
+    "Az uyumanın hafızayı güçlendirdiği"
+   ],
+   "answer": 2,
+   "explanation": "Parça, derin uykunun bilgileri belleğe yerleştirdiğini söylüyor."
+  },
+  {
+   "id": "paragraf-008",
+   "q": "Kütüphaneler yalnızca kitap deposu değildir; sessiz çalışma alanları, atölyeler ve topluluk buluşmalarıyla kentin sosyal dokusunun parçasıdır. İnternet çağında bile kütüphane, erişimi olmayanlar için bilgiye açılan ücretsiz kapıdır.\nParçada kütüphanelerin hangi işlevi özellikle vurgulanmaktadır?",
+   "choices": [
+    "Sadece öğrencilere hizmet vermeleri",
+    "Toplumsal yaşama katkı sağlayan çok işlevli alanlar olmaları",
+    "Yalnızca eski kitapları saklamaları",
+    "İnternetin yerini tamamen almaları"
+   ],
+   "answer": 1,
+   "explanation": "Parça, kütüphanelerin kitap ötesindeki sosyal işlevlerini öne çıkarıyor."
+  },
+  {
+   "id": "paragraf-009",
+   "q": "Reklamlar, ihtiyacımız olmayan ürünleri bile arzulanır kılar. Bunu, ürünü değil duyguyu satarak yaparlar: mutluluk, statü, ait olma hissi. Bilinçli tüketici, satın aldığı şeyin ürün mü yoksa bir duygu vaadi mi olduğunu sorgular.\nParçanın yazarına göre reklamların temel stratejisi nedir?",
+   "choices": [
+    "Tüketiciye doğru bilgi vermek",
+    "Sadece kaliteli ürünleri tanıtmak",
+    "Fiyatları düşük göstermek",
+    "Ürün yerine duyguları pazarlamak"
+   ],
+   "answer": 3,
+   "explanation": "Yazar, reklamların duygu satışı üzerine kurulu olduğunu savunuyor."
+  },
+  {
+   "id": "paragraf-010",
+   "q": "İklim değişikliği, gelecek kuşakların sorunu değil; bugünün gerçeğidir. Kuraklık, sel ve aşırı hava olayları artık haberlerin sıradan başlıkları hâline geldi. Çözüm, bireysel küçük adımların yanında sistemli ve kararlı politikalar gerektirir.\nBu parçada altı çizilen düşünce nedir?",
+   "choices": [
+    "Haberlerin iklim konusunu abarttığı",
+    "İklim değişikliğinin yalnızca geleceği ilgilendirdiği",
+    "İklim değişikliğiyle mücadelede hem bireysel hem kurumsal çaba gerektiği",
+    "Bireysel çabaların tek başına yeterli olduğu"
+   ],
+   "answer": 2,
+   "explanation": "Parça, çözümün iki düzeyde (birey ve politika) gerektiğini belirtiyor."
+  },
+  {
+   "id": "paragraf-011",
+   "q": "Sporun çocuklara kazandırdığı en değerli şey kupa değil, yenilgiyle baş etme becerisidir. Kaybetmeyi öğrenen çocuk, hayatın diğer alanlarında da pes etmek yerine yeniden denemeyi bilir.\nBu parçaya göre sporun çocuk gelişimine asıl katkısı nedir?",
+   "choices": [
+    "Yenilgiyi kabullenip tekrar deneme alışkanlığı kazandırması",
+    "Çocukları profesyonel sporcu yapması",
+    "Rekabet duygusunu tamamen yok etmesi",
+    "Ders başarısını doğrudan yükseltmesi"
+   ],
+   "answer": 0,
+   "explanation": "Parçada asıl kazanımın yenilgiyle baş etme olduğu söyleniyor."
+  },
+  {
+   "id": "paragraf-012",
+   "q": "Bir fikri savunmanın en sağlam yolu, karşı görüşü iyi bilmekten geçer. Kendi tezine güvenen kişi, karşı kanıtları incelemekten çekinmez; çünkü sağlam düşünce, sorgulamadan güçlenerek çıkar.\nParçaya göre karşı görüşü incelemenin yararı nedir?",
+   "choices": [
+    "Tartışmadan kaçınmayı öğretmesi",
+    "Karşı tarafı ikna etmeyi garantilemesi",
+    "Kendi tezinden vazgeçilmesine yol açması",
+    "Kendi düşüncesinin sağlamlığını sınamayı sağlaması"
+   ],
+   "answer": 3,
+   "explanation": "Parça, karşı görüşü bilmenin kendi tezini güçlendirdiğini savunuyor."
+  },
+  {
+   "id": "paragraf-013",
+   "q": "Şehir yaşamının hızı, insanları birbirine yabancılaştırıyor. Apartmanda yıllarca yan yana yaşayıp birbirini tanımayan komşular, modern kentin sıradan manzarası oldu. Oysa dayanışma, kenti yaşanır kılan görünmez altyapıdır.\nParçada \"görünmez altyapı\" sözüyle ne anlatılmak istenmiştir?",
+   "choices": [
+    "Komşuluk ilişkilerinin kent yaşamının temel bir öğesi olduğu",
+    "Apartmanlarda güvenlik önlemlerinin yetersizliği",
+    "Kentin yol ve su şebekesinin yenilenmesi gerektiği",
+    "Kentin betonlaşmasının hız kazanması"
+   ],
+   "answer": 0,
+   "explanation": "Mecaz, dayanışmanın kent yaşamını ayakta tutan temel olduğunu anlatıyor."
+  },
+  {
+   "id": "paragraf-014",
+   "q": "Bazı insanlar kitapları bir kez okur, bazıları defalarca. İkinci okumada metin değişmez; değişen okurdur. Hayat tecrübesi arttıkça aynı satırlar yeni anlamlar kazanır.\nBu parçadan çıkarılabilecek yargı nedir?",
+   "choices": [
+    "Aynı kitabın farklı dönemlerde farklı anlamlar taşıyabileceği",
+    "Kitapların bir kez okunmasının yeterli olduğu",
+    "Okumanın yaşla birlikte azaldığı",
+    "Eski kitapların yenilerinden üstün olduğu"
+   ],
+   "answer": 0,
+   "explanation": "Parça, okurun değişimiyle metnin anlamının da değiştiğini anlatıyor."
+  },
+  {
+   "id": "paragraf-015",
+   "q": "Gönüllülük, yalnızca yardım edilene değil, yardım edene de kazandırır. Araştırmalar, düzenli gönüllülük yapanların yaşam doyumlarının daha yüksek olduğunu ortaya koyuyor. Vermek, görünüşte kaybettirir; gerçekte çoğaltır.\nParçanın son cümlesinde anlatılmak istenen nedir?",
+   "choices": [
+    "Vermenin kişiyi yoksullaştırdığı",
+    "Gönüllülüğün maddi kayıplara yol açtığı",
+    "Araştırmaların gönüllülüğü desteklemediği",
+    "Yardım etmenin kişiye ruhsal kazanç sağladığı"
+   ],
+   "answer": 3,
+   "explanation": "Son cümle, vermenin kişiye doyum ve mutluluk olarak döndüğünü mecazla anlatıyor."
+  },
+  {
+   "id": "paragraf-016",
+   "q": "Bilim insanı, kesinlikten çok şüpheyle beslenir. Bir kuram, onu çürütmeye adanmış sayısız sınavdan sağ çıktıkça güven kazanır. Bilimde \"kesin doğru\" yoktur; bugüne dek çürütülememiş açıklamalar vardır.\nParçada bilimsel bilginin hangi özelliği vurgulanmaktadır?",
+   "choices": [
+    "Sürekli sınanabilir ve değişebilir olması",
+    "Yalnızca uzmanların anlayabileceği olması",
+    "Tartışmaya kapalı ve kesin olması",
+    "Deneye ihtiyaç duymaması"
+   ],
+   "answer": 0,
+   "explanation": "Parça, bilimsel bilginin sınanabilirliğini ve geçiciliğini vurguluyor."
+  },
+  {
+   "id": "paragraf-017",
+   "q": "Sosyal medyada beğeni sayısı, çoğu zaman içeriğin niteliğini değil, duygusal etkisini ölçer. Öfke ve şaşkınlık uyandıran paylaşımlar daha hızlı yayılır. Bu yüzden \"çok konuşulan\" ile \"değerli olan\" çoğu kez aynı şey değildir.\nParçaya göre beğeni sayıları neyi gösterir?",
+   "choices": [
+    "Yazarın uzmanlık düzeyini",
+    "İçeriğin duygusal etki gücünü, mutlaka niteliğini değil",
+    "İçeriğin bilimsel doğruluğunu",
+    "Paylaşımın kalıcı değerini"
+   ],
+   "answer": 1,
+   "explanation": "Parça, beğeninin nitelikten çok duygusal etkiyi yansıttığını söylüyor."
+  },
+  {
+   "id": "paragraf-018",
+   "q": "Tarım, yalnızca toprağı işlemek değildir; suyu, iklimi ve pazarı birlikte okumaktır. Bilgiyle tarım yapan çiftçi, gelenekle yetinen çiftçiden her koşulda bir adım öndedir.\nBu parçada çiftçiliğin hangi yönü öne çıkarılmaktadır?",
+   "choices": [
+    "Yalnızca fiziksel güç istemesi",
+    "Pazardan tamamen bağımsız olması",
+    "Geleneksel yöntemlerin üstünlüğü",
+    "Çok yönlü bilgi gerektiren bir uğraş olması"
+   ],
+   "answer": 3,
+   "explanation": "Parça, tarımın su-iklim-pazar bilgisini birlikte gerektirdiğini söylüyor."
+  },
+  {
+   "id": "paragraf-019",
+   "q": "Erken kalkmak başarının garantisi değildir; önemli olan uyanık saatlerin nasıl kullanıldığıdır. Kimi insan sabah verimlidir, kimi gece. Kendi biyolojik ritmini tanıyan, gününü ona göre planlar.\nParçanın ana düşüncesi nedir?",
+   "choices": [
+    "Uyku düzeninin başarıyla ilgisiz olduğu",
+    "Verimliliğin kişinin kendi ritmine uygun planlamayla sağlandığı",
+    "Gece çalışmanın zararlı olduğu",
+    "Erken kalkanın her zaman başarılı olduğu"
+   ],
+   "answer": 1,
+   "explanation": "Parça, kişisel ritmi tanıyıp planlamanın önemini savunuyor."
+  },
+  {
+   "id": "paragraf-020",
+   "q": "Müzeler, tarihin sessiz tanıklarını bugüne taşır. Bir toplum, geçmişini müzelerinde sakladıkça kimliğini geleceğe aktarır. Müzeyi korumak, hafızayı korumaktır.\nParçada müzelerin toplum için önemi nasıl açıklanmaktadır?",
+   "choices": [
+    "Eski eşyaları depolamaları",
+    "Turizm gelirini artırmaları",
+    "Yalnızca araştırmacılara hizmet vermeleri",
+    "Kültürel kimliğin kuşaktan kuşağa aktarılmasını sağlamaları"
+   ],
+   "answer": 3,
+   "explanation": "Parça, müzelerin kimlik ve hafıza aktarımındaki rolünü vurguluyor."
+  },
+  {
+   "id": "paragraf-021",
+   "q": "Dinleme, iletişimin yarısıdır; ama en ihmal edilen yarısı. İyi bir dinleyici, cevap hazırlamak için değil, anlamak için dinler. Bu fark, ilişkilerin kalitesini belirler.\nParçaya göre iyi dinlemeyi kötü dinlemeden ayıran nedir?",
+   "choices": [
+    "Hiç konuşmamak",
+    "Karşıdakini onaylamak",
+    "Konuyu çabuk değiştirmek",
+    "Cevap vermek yerine anlamaya odaklanması"
+   ],
+   "answer": 3,
+   "explanation": "Parça, anlamak için dinlemenin ayırt edici özellik olduğunu söylüyor."
+  },
+  {
+   "id": "paragraf-022",
+   "q": "Trafik kazalarının büyük bölümü insan hatasından kaynaklanır. Hız tutkusu, dikkatsizlik ve kurallara saygısızlık, her yıl binlerce yaşamı karartır. En gelişmiş güvenlik sistemi bile sorumlu sürücünün yerini tutamaz.\nParçanın ana düşüncesi nedir?",
+   "choices": [
+    "Hız limitlerinin kaldırılması gerektiği",
+    "Kazaların önlenmesinde sürücü sorumluluğunun belirleyici olduğu",
+    "Güvenlik sistemlerinin gereksiz olduğu",
+    "Kazaların kaçınılmaz olduğu"
+   ],
+   "answer": 1,
+   "explanation": "Parça, insan hatasının ve sorumluluğun altını çiziyor."
+  },
+  {
+   "id": "paragraf-023",
+   "q": "Bir ülkenin kalkınması, ürettiği bilgiyle ölçülür. Hammadde satan ekonomiler kırılgan; bilgi üreten ekonomiler dirençlidir. Bu yüzden eğitime yapılan yatırım, geleceğe yapılan en kârlı yatırımdır.\nParçadan çıkarılabilecek sonuç nedir?",
+   "choices": [
+    "Kalkınmanın yalnızca sanayiye bağlı olduğu",
+    "Bilginin ekonomiyle ilgisiz olduğu",
+    "Eğitim yatırımının ekonomik direnç için temel olduğu",
+    "Hammadde satışının en kârlı yol olduğu"
+   ],
+   "answer": 2,
+   "explanation": "Parça, bilgi üretimini eğitim yatırımına bağlıyor."
+  },
+  {
+   "id": "paragraf-024",
+   "q": "Sanat, insana kendini tanıma aynasıdır. Bir tablo, bir şiir ya da bir melodi; insanın söze dökemediği duyguları görünür kılar. Sanatsız kalan toplum, iç sesinden yoksun kalır.\nParçada sanatın işlevi nasıl tanımlanmaktadır?",
+   "choices": [
+    "İnsanın duygularını dışavurmasına aracılık etmesi",
+    "Günlük sorunları unutturması",
+    "Maddi kazanç sağlaması",
+    "Toplumu eğlendirmesi"
+   ],
+   "answer": 0,
+   "explanation": "Parça, sanatın içsel duyguları görünür kıldığını söylüyor."
+  },
+  {
+   "id": "paragraf-025",
+   "q": "Başarıya giden yolda yetenek bir bilet, çalışma ise yolculuğun kendisidir. Bileti olup trene binmeyen, istasyonda kalır.\nBu parçadaki benzetmeyle ne anlatılmak istenmiştir?",
+   "choices": [
+    "Başarının tamamen şansa bağlı olduğu",
+    "Yeteneğin tek başına yeterli olmadığı, çalışmanın asıl belirleyici olduğu",
+    "Yeteneğin gereksiz olduğu",
+    "Çalışmanın yetenek olmadan anlamsız olduğu"
+   ],
+   "answer": 1,
+   "explanation": "Benzetme, yeteneğin potansiyel, çalışmanın ise gerçekleştirici olduğunu anlatıyor."
+  },
+  {
+   "id": "paragraf-026",
+   "q": "Yerel yönetimlerin en görünmez ama en hayati hizmeti altyapıdır. Kimsenin fark etmediği kanalizasyon, arızalandığı gün kentin gündemine oturur. İyi yönetim, sorun çıkmadan önce bakım yapan yönetimdir.\nParçada vurgulanan yönetim anlayışı nedir?",
+   "choices": [
+    "Arıza sonrası hızlı müdahale edilmesi",
+    "Yalnızca görünür yatırımlara öncelik verilmesi",
+    "Sorunlar ortaya çıkmadan önleyici bakım yapılması",
+    "Altyapının özel sektöre devredilmesi"
+   ],
+   "answer": 2,
+   "explanation": "Parça, önleyici yönetim anlayışını övüyor."
+  },
+  {
+   "id": "paragraf-027",
+   "q": "Bilgi çağında öğretmenin rolü, bilgiyi aktaran değil, öğrenmeyi öğreten kişiye dönüşmektedir. Ezberlenen bilgi unutulur; öğrenme becerisi kazanan öğrenci ise hayat boyu kendi öğretmenidir.\nParçaya göre çağdaş öğretmenin asıl görevi nedir?",
+   "choices": [
+    "Disiplini sağlamak",
+    "Öğrenciye öğrenme becerisi kazandırmak",
+    "Sınav başarısını yükseltmek",
+    "Müfredatı eksiksiz bitirmek"
+   ],
+   "answer": 1,
+   "explanation": "Parça, öğretmenin bilgi aktarıcıdan öğrenme rehberine dönüşümünü anlatıyor."
+  },
+  {
+   "id": "paragraf-028",
+   "q": "Geri dönüşüm, bireysel bir tercih değil, toplumsal bir sorumluluktur. Her atık, doğaya ya bir yük ya bir kaynak olarak döner. Seçimi yapan, çöpü atarken birkaç saniye ayıran herkestir.\nParçada geri dönüşümün kimin sorumluluğu olduğu söylenmektedir?",
+   "choices": [
+    "Her bireyin günlük seçimleriyle katıldığı toplumsal bir sorumluluk",
+    "Yalnızca belediyelerin sorumluluğu",
+    "Sadece sanayinin görevi",
+    "Gönüllü kuruluşların işi"
+   ],
+   "answer": 0,
+   "explanation": "Parça, sorumluluğun her bireye ait olduğunu vurguluyor."
+  },
+  {
+   "id": "paragraf-029",
+   "q": "Tarih, ezberlenecek tarihler listesi değil; neden-sonuç ilişkilerinin bütünüdür. Olayları bağlamlarıyla kavrayan kişi, bugünü de daha sağlıklı okur.\nParçaya göre tarih öğrenmenin yararı nedir?",
+   "choices": [
+    "Günümüz olaylarını daha doğru yorumlama becerisi kazandırması",
+    "Geçmişe özlem duyurması",
+    "Ezber yeteneğini geliştirmesi",
+    "Meslek seçiminde yardımcı olması"
+   ],
+   "answer": 0,
+   "explanation": "Parça, tarihsel düşünmenin bugünü anlamayı kolaylaştırdığını söylüyor."
+  },
+  {
+   "id": "paragraf-030",
+   "q": "Bütçe yapmak, parayı kısmak değil, öncelikleri netleştirmektir. Nereye harcadığını bilen kişi, aynı gelirle daha çok biriktirir; çünkü savurganlık çoğu zaman fark edilmez bir alışkanlıktır.\nParçada savurganlığın özelliği olarak ne vurgulanmaktadır?",
+   "choices": [
+    "Çoğu zaman farkında olunmadan sürdürülen bir alışkanlık olması",
+    "Yalnızca lüks harcamalardan kaynaklanması",
+    "Yalnızca yüksek gelirlilerde görülmesi",
+    "Tamamen engellenemez bir durum olması"
+   ],
+   "answer": 0,
+   "explanation": "Parça, savurganlığın fark edilmeyen alışkanlık olduğunu belirtiyor."
+  },
+  {
+   "id": "paragraf-031",
+   "q": "Ekip çalışmasında en zor sınav, başarının paylaşılmasıdır. Başarısızlıkta suçlu aramak kolay, başarıda \"biz\" demek erdemdir. Gerçek lider, övgüyü ekibe dağıtan kişidir.\nParçada liderliğin hangi özelliği övülmektedir?",
+   "choices": [
+    "Hataları hızla düzeltmesi",
+    "Başarının övgüsünü ekiple paylaşması",
+    "Kararları tek başına alması",
+    "Çalışanları yakından denetlemesi"
+   ],
+   "answer": 1,
+   "explanation": "Parça, övgüyü paylaşan lideri erdemli sayıyor."
+  }
+ ]
+}

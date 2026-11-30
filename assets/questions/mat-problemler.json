@@ -1,0 +1,376 @@
+{
+ "questions": [
+  {
+   "id": "mat-problemler-001",
+   "q": "Bir otobüs 240 km yolu 4 saatte alıyor. Aynı hızla 360 km yolu kaç saatte alır?",
+   "choices": [
+    "6",
+    "7",
+    "5",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "Hız 240/4 = 60 km/saat; 360/60 = 6 saat."
+  },
+  {
+   "id": "mat-problemler-002",
+   "q": "Ali 12 yaşındadır, babası Ali'nin yaşının 3 katı yaşındadır. 6 yıl sonra babası kaç yaşında olur?",
+   "choices": [
+    "42",
+    "48",
+    "40",
+    "36"
+   ],
+   "answer": 0,
+   "explanation": "Baba 36 yaşında; 6 yıl sonra 42."
+  },
+  {
+   "id": "mat-problemler-003",
+   "q": "Bir işi 4 işçi 12 günde bitiriyor. Aynı işi 6 işçi kaç günde bitirir?",
+   "choices": [
+    "18",
+    "10",
+    "8",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "Ters orantı: 4 x 12 = 6 x g ise g = 8 gün."
+  },
+  {
+   "id": "mat-problemler-004",
+   "q": "Bir ürün 200 TL'ye alınıp %25 kârla satılıyor. Satış fiyatı kaç TL'dir?",
+   "choices": [
+    "225",
+    "250",
+    "275",
+    "240"
+   ],
+   "answer": 1,
+   "explanation": "200 x 1,25 = 250 TL."
+  },
+  {
+   "id": "mat-problemler-005",
+   "q": "Bir sınıfta 18 kız, 12 erkek öğrenci vardır. Kız öğrencilerin tüm sınıfa oranı nedir?",
+   "choices": [
+    "2/3",
+    "3/5",
+    "3/2",
+    "2/5"
+   ],
+   "answer": 1,
+   "explanation": "Toplam 30 öğrenci; 18/30 = 3/5."
+  },
+  {
+   "id": "mat-problemler-006",
+   "q": "Bir havuzu bir musluk 6 saatte, diğeri 3 saatte dolduruyor. İkisi birlikte havuzu kaç saatte doldurur?",
+   "choices": [
+    "3",
+    "9",
+    "4",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "1/6 + 1/3 = 1/2; havuz 2 saatte dolar."
+  },
+  {
+   "id": "mat-problemler-007",
+   "q": "%30 indirimle 140 TL'ye satılan ürünün indirimsiz fiyatı kaç TL'dir?",
+   "choices": [
+    "180",
+    "200",
+    "210",
+    "182"
+   ],
+   "answer": 1,
+   "explanation": "Fiyatın %70'i 140 ise tam fiyat 140/0,7 = 200 TL."
+  },
+  {
+   "id": "mat-problemler-008",
+   "q": "Bir aracın deposu 50 litre benzin alıyor. Araç 100 km'de 8 litre tüketiyor. Tam depoyla kaç km yol gider?",
+   "choices": [
+    "580",
+    "625",
+    "800",
+    "400"
+   ],
+   "answer": 1,
+   "explanation": "50/8 x 100 = 625 km."
+  },
+  {
+   "id": "mat-problemler-009",
+   "q": "Kümesteki tavuk ve koyunların toplam sayısı 30, ayak sayısı 84'tür. Koyun sayısı kaçtır?",
+   "choices": [
+    "18",
+    "10",
+    "15",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "2t + 4k = 84, t + k = 30 ise k = 12, t = 18."
+  },
+  {
+   "id": "mat-problemler-010",
+   "q": "Bir işçi saatte 12 TL kazanıyor. Günde 8 saat çalışırsa 5 iş gününde kaç TL kazanır?",
+   "choices": [
+    "96",
+    "480",
+    "520",
+    "400"
+   ],
+   "answer": 1,
+   "explanation": "12 x 8 x 5 = 480 TL."
+  },
+  {
+   "id": "mat-problemler-011",
+   "q": "Ayşe parasının 2/5'ini kitaba, kalanın 1/3'ünü kaleme harcıyor. Kaleme ayırdığı para toplam parasının kaçta kaçıdır?",
+   "choices": [
+    "1/3",
+    "1/5",
+    "3/5",
+    "2/15"
+   ],
+   "answer": 1,
+   "explanation": "Kalan 3/5; bunun 1/3'ü 3/5 x 1/3 = 1/5."
+  },
+  {
+   "id": "mat-problemler-012",
+   "q": "İki şehir arası 450 km'dir. Aynı anda birbirlerine doğru 70 ve 80 km/saat hızla hareket eden iki araç kaç saat sonra karşılaşır?",
+   "choices": [
+    "3",
+    "3,5",
+    "4",
+    "2,5"
+   ],
+   "answer": 0,
+   "explanation": "Yaklaşma hızı 150 km/saat; 450/150 = 3 saat."
+  },
+  {
+   "id": "mat-problemler-013",
+   "q": "Bir annenin yaşı 40, kızının yaşı 10'dur. Kaç yıl önce annenin yaşı kızının yaşının 4 katıydı?",
+   "choices": [
+    "0",
+    "4",
+    "2",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "x yıl önce: 40 − x = 4(10 − x) ise 40 − x = 40 − 4x, 3x = 0, x = 0; yani şu an 4 katıdır."
+  },
+  {
+   "id": "mat-problemler-014",
+   "q": "Bir çiftçi 120 kg elmanın 3/8'ini sattı. Geriye kaç kg elması kaldı?",
+   "choices": [
+    "80",
+    "45",
+    "75",
+    "60"
+   ],
+   "answer": 2,
+   "explanation": "Sattığı 120 x 3/8 = 45 kg; kalan 120 − 45 = 75 kg."
+  },
+  {
+   "id": "mat-problemler-015",
+   "q": "Bir ürünün fiyatı önce %20 artırılıp sonra %20 azaltılıyor. Son fiyat, ilk fiyatın yüzde kaçıdır?",
+   "choices": [
+    "98",
+    "104",
+    "100",
+    "96"
+   ],
+   "answer": 3,
+   "explanation": "1,20 x 0,80 = 0,96; yani %96'sıdır."
+  },
+  {
+   "id": "mat-problemler-016",
+   "q": "Bir sınıftaki öğrencilerin %40'ı gözlüklüdür. Sınıfta 12 gözlüklü öğrenci varsa sınıf mevcudu kaçtır?",
+   "choices": [
+    "28",
+    "24",
+    "30",
+    "36"
+   ],
+   "answer": 2,
+   "explanation": "0,40 x X = 12 ise X = 30."
+  },
+  {
+   "id": "mat-problemler-017",
+   "q": "Bir musluk dakikada 4 litre su akıtıyor. 240 litrelik depoyu kaç dakikada doldurur?",
+   "choices": [
+    "55",
+    "60",
+    "80",
+    "40"
+   ],
+   "answer": 1,
+   "explanation": "240 / 4 = 60 dakika."
+  },
+  {
+   "id": "mat-problemler-018",
+   "q": "Saatte 90 km hızla giden tren, 270 km'lik yolda 15 dakikalık bir mola veriyor. Yolculuk toplam kaç saat sürer?",
+   "choices": [
+    "3,5",
+    "3",
+    "4",
+    "3,25"
+   ],
+   "answer": 3,
+   "explanation": "Sürüş 270/90 = 3 saat; mola 0,25 saat; toplam 3,25 saat."
+  },
+  {
+   "id": "mat-problemler-019",
+   "q": "Bir mağaza 60 TL'ye aldığı ürünü 75 TL'ye satıyor. Kâr oranı yüzde kaçtır?",
+   "choices": [
+    "20",
+    "25",
+    "30",
+    "15"
+   ],
+   "answer": 1,
+   "explanation": "Kâr 15 TL; 15/60 = %25."
+  },
+  {
+   "id": "mat-problemler-020",
+   "q": "Ardışık iki çift sayının toplamı 54'tür. Büyük sayı kaçtır?",
+   "choices": [
+    "24",
+    "30",
+    "26",
+    "28"
+   ],
+   "answer": 3,
+   "explanation": "x + (x+2) = 54 ise x = 26; büyük sayı 28."
+  },
+  {
+   "id": "mat-problemler-021",
+   "q": "Bir kitabın 2/7'si okunmuştur. Geriye 150 sayfa kaldığına göre kitap kaç sayfadır?",
+   "choices": [
+    "200",
+    "210",
+    "250",
+    "175"
+   ],
+   "answer": 1,
+   "explanation": "Kalan 5/7 = 150 ise tamamı 150 x 7/5 = 210 sayfa."
+  },
+  {
+   "id": "mat-problemler-022",
+   "q": "Bir işi Ali tek başına 10 günde, Veli tek başına 15 günde bitiriyor. İkisi birlikte kaç günde bitirir?",
+   "choices": [
+    "8",
+    "12,5",
+    "5",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "1/10 + 1/15 = 5/30 = 1/6; iş 6 günde biter."
+  },
+  {
+   "id": "mat-problemler-023",
+   "q": "Bir sayının %15'i 45'tir. Bu sayının %60'ı kaçtır?",
+   "choices": [
+    "150",
+    "180",
+    "135",
+    "300"
+   ],
+   "answer": 1,
+   "explanation": "Sayı 45/0,15 = 300; %60'ı 180."
+  },
+  {
+   "id": "mat-problemler-024",
+   "q": "Bir taksinin açılış ücreti 10 TL, km başına 5 TL'dir. 8 km'lik yolculuk kaç TL tutar?",
+   "choices": [
+    "40",
+    "45",
+    "50",
+    "80"
+   ],
+   "answer": 2,
+   "explanation": "10 + 8 x 5 = 50 TL."
+  },
+  {
+   "id": "mat-problemler-025",
+   "q": "Bir bahçenin 1/3'üne domates, kalan kısmın 1/2'sine biber ekiliyor. Bibere ayrılan kısım bahçenin kaçta kaçıdır?",
+   "choices": [
+    "1/3",
+    "1/2",
+    "1/6",
+    "2/3"
+   ],
+   "answer": 0,
+   "explanation": "Kalan 2/3; bunun yarısı 2/3 x 1/2 = 1/3."
+  },
+  {
+   "id": "mat-problemler-026",
+   "q": "Bir öğrenci ilk sınavdan 70, ikinci sınavdan 80 almıştır. Ortalamasının 85 olması için üçüncü sınavdan kaç almalıdır?",
+   "choices": [
+    "100",
+    "95",
+    "90",
+    "105"
+   ],
+   "answer": 3,
+   "explanation": "(70 + 80 + x)/3 = 85 ise 150 + x = 255, x = 105."
+  },
+  {
+   "id": "mat-problemler-027",
+   "q": "Bir depodaki suyun 2/5'i kullanılıyor. Depoda 90 litre su kaldığına göre deponun kapasitesi kaç litredir?",
+   "choices": [
+    "135",
+    "120",
+    "150",
+    "225"
+   ],
+   "answer": 2,
+   "explanation": "Kalan 3/5 = 90 litre; tamamı 90 x 5/3 = 150 litre."
+  },
+  {
+   "id": "mat-problemler-028",
+   "q": "Bir tiyatroda 25 sıra, her sırada 18 koltuk vardır. 300 bilet satıldığına göre kaç koltuk boş kalır?",
+   "choices": [
+    "150",
+    "100",
+    "120",
+    "200"
+   ],
+   "answer": 0,
+   "explanation": "Toplam 25 x 18 = 450 koltuk; 450 − 300 = 150 boş koltuk."
+  },
+  {
+   "id": "mat-problemler-029",
+   "q": "Bir yatırımcı 1000 TL'sini yıllık %10 basit faizle 2 yıl değerlendiriyor. Toplam kaç TL faiz kazanır?",
+   "choices": [
+    "100",
+    "210",
+    "300",
+    "200"
+   ],
+   "answer": 3,
+   "explanation": "1000 x 0,10 x 2 = 200 TL faiz."
+  },
+  {
+   "id": "mat-problemler-030",
+   "q": "Bir markette 5 kg pirinç 180 TL'dir. 8 kg pirinç kaç TL'dir?",
+   "choices": [
+    "300",
+    "288",
+    "270",
+    "240"
+   ],
+   "answer": 1,
+   "explanation": "kg fiyatı 36 TL; 8 x 36 = 288 TL."
+  },
+  {
+   "id": "mat-problemler-031",
+   "q": "Bir otobüsteki yolcuların 3/4'ü ilk durakta iniyor, 9 yolcu kalıyor. Başlangıçta kaç yolcu vardı?",
+   "choices": [
+    "30",
+    "36",
+    "27",
+    "45"
+   ],
+   "answer": 1,
+   "explanation": "Kalan 1/4 = 9 ise başlangıç 9 x 4 = 36 yolcu."
+  }
+ ]
+}
