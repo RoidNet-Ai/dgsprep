@@ -1,4 +1,4 @@
-package com.roidnet.letprep
+package com.roidnet.dgsprep
 
 import io.flutter.embedding.android.FlutterActivity
 
