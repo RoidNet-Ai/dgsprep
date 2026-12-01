@@ -9,3 +9,5 @@ DGS Hazırlık helps you review for Türkiye’s Dikey Geçiş Sınavı (DGS), r
 Exam structure follows the ÖSYM DGS guide: one 150-minute session, 120 questions (60 verbal, 60 quantitative). Verify the current kılavuz at osym.gov.tr.
 
 Not affiliated with ÖSYM or the Republic of Türkiye. Practice questions only.
+
+Contains ads (Google AdMob), which may use your device advertising ID.
