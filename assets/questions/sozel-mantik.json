@@ -14,7 +14,7 @@
   },
   {
    "id": "sozel-mantik-002",
-   "q": "Bir grupta Ayşe, Fatma, Zeynep ve Elif vardır. Ayşe, Fatma'dan uzundur. Zeynep, Ayşe'den kısadır ama Elif'ten uzundur. Buna göre en kısa kimdir?",
+   "q": "Bir grupta Ayşe, Fatma, Zeynep ve Elif vardır. Ayşe, Fatma'dan uzundur. Zeynep, Ayşe'den kısadır ama Fatma'dan uzundur. Elif, Fatma'dan kısadır. Buna göre en kısa kimdir?",
    "choices": [
     "Elif",
     "Zeynep",
@@ -22,7 +22,7 @@
     "Ayşe"
    ],
    "answer": 0,
-   "explanation": "Ayşe > Zeynep > Elif. Fatma'nın yeri Ayşe'den kısa olarak biliniyor ama Elif'le ilişkisi belirsiz. Kesin bilinen: Elif, Zeynep'ten kısa; Ayşe ve Zeynep'ten kısa. En kısa olabilecek tek kesin aday Elif'tir."
+   "explanation": "Ayşe > Zeynep > Fatma > Elif. Zeynep Fatma'dan, Fatma da Elif'ten uzundur; bu yüzden en kısa Elif'tir."
   },
   {
    "id": "sozel-mantik-003",

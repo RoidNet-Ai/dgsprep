@@ -22,7 +22,7 @@
     "Yük ağır olduğu için arabayı iki kişi itti."
    ],
    "answer": 0,
-   "explanation": "İkinci cümlede \"ağır\" sözcüğü ortamın kasvetli olması anlamında mecazdır."
+   "explanation": "Doğru seçenekte \"ağır\" sözcüğü ortamın kasvetli olması anlamında mecazdır."
   },
   {
    "id": "turkce-anlam-003",
@@ -34,7 +34,7 @@
     "Anneme bir demet gül aldım."
    ],
    "answer": 0,
-   "explanation": "Son cümledeki \"gül\" gülmek eyleminden türemiş sesteştir; ilk üçündeki \"gül\" çiçek adıdır."
+   "explanation": "Doğru seçenekteki \"gül\" gülmek eyleminden türemiş sesteştir; diğer üç seçenekteki \"gül\" çiçek adıdır."
   },
   {
    "id": "turkce-anlam-004",
@@ -46,7 +46,7 @@
     "İki ülke arasında sıcak ilişkiler kuruldu."
    ],
    "answer": 3,
-   "explanation": "Üçüncü cümlede \"sıcak\" samimi, içten anlamıyla mecazdır."
+   "explanation": "Doğru seçenekte \"sıcak\" samimi, içten anlamıyla mecazdır."
   },
   {
    "id": "turkce-anlam-005",
@@ -58,7 +58,7 @@
     "Köye el geldiği pek görülmemişti."
    ],
    "answer": 3,
-   "explanation": "İkinci cümlede \"el\" yabancı kişi anlamındadır."
+   "explanation": "Doğru seçenekte \"el\" yabancı kişi anlamındadır."
   },
   {
    "id": "turkce-anlam-006",
@@ -82,7 +82,7 @@
     "Konuşması derin düşüncelere sevk etti bizi."
    ],
    "answer": 3,
-   "explanation": "Üçüncü cümlede \"derin\" anlam bakımından yoğun, düşündürücü anlamındadır."
+   "explanation": "Doğru seçenekte \"derin\" anlam bakımından yoğun, düşündürücü anlamındadır."
   },
   {
    "id": "turkce-anlam-008",
@@ -106,7 +106,7 @@
     "Kırk yıllık dostum, hatırımı kırmaz."
    ],
    "answer": 3,
-   "explanation": "İkinci cümlede \"kırk\" çokluk bildiren mecaz bir kullanımdır."
+   "explanation": "Doğru seçenekte \"kırk\" çokluk bildiren mecaz bir kullanımdır."
   },
   {
    "id": "turkce-anlam-010",
@@ -118,7 +118,7 @@
     "Eski günler aklıma düştü birden."
    ],
    "answer": 3,
-   "explanation": "İkinci cümlede \"düşmek\" akla gelmek anlamında mecazdır."
+   "explanation": "Doğru seçenekte \"düşmek\" akla gelmek anlamında mecazdır."
   },
   {
    "id": "turkce-anlam-011",
@@ -130,7 +130,7 @@
     "Romanın konusu herkesi derinden etkiledi."
    ],
    "answer": 1,
-   "explanation": "Üçüncü cümledeki \"ivme\" fiziğe özgü terim anlamlı bir sözcüktür."
+   "explanation": "Doğru seçenekteki \"ivme\" fiziğe özgü terim anlamlı bir sözcüktür."
   },
   {
    "id": "turkce-anlam-012",
@@ -154,7 +154,7 @@
     "Tatlı diliyle herkesi ikna edebilirdi."
    ],
    "answer": 3,
-   "explanation": "Üçüncü cümlede \"tatlı dil\" güler yüzlü, yumuşak konuşma anlamındadır."
+   "explanation": "Doğru seçenekte \"tatlı dil\" güler yüzlü, yumuşak konuşma anlamındadır."
   },
   {
    "id": "turkce-anlam-014",
@@ -178,7 +178,7 @@
     "Dağın eteğinde berrak bir göze vardı."
    ],
    "answer": 3,
-   "explanation": "İkinci cümlede \"göze\" su kaynağı anlamındadır."
+   "explanation": "Doğru seçenekte \"göze\" su kaynağı anlamındadır."
   },
   {
    "id": "turkce-anlam-016",
@@ -214,7 +214,7 @@
     "Kalemini masanın üstünde unutmuş."
    ],
    "answer": 0,
-   "explanation": "Üçüncü cümlede \"kalem\" yazma yeteneği, üslup gücü anlamındadır."
+   "explanation": "Doğru seçenekte \"kalem\" yazma yeteneği, üslup gücü anlamındadır."
   },
   {
    "id": "turkce-anlam-019",
@@ -262,7 +262,7 @@
     "Konuşmasında açık bir dille anlattı her şeyi."
    ],
    "answer": 3,
-   "explanation": "Üçüncü cümlede \"açık\" içten, net, dürüst anlamındadır."
+   "explanation": "Doğru seçenekte \"açık\" içten, net, dürüst anlamındadır."
   },
   {
    "id": "turkce-anlam-023",
@@ -274,7 +274,7 @@
     "Ağacın yaprakları sararmaya başladı."
    ],
    "answer": 2,
-   "explanation": "İkinci cümlede \"yaprak\" kağıt, sayfa anlamındadır."
+   "explanation": "Doğru seçenekte \"yaprak\" kağıt, sayfa anlamındadır."
   },
   {
    "id": "turkce-anlam-024",
@@ -298,7 +298,7 @@
     "Güneş batınca hava serinledi."
    ],
    "answer": 0,
-   "explanation": "Üçüncü cümlede \"güneş\" sevilen, merkez kişi anlamında mecazdır."
+   "explanation": "Doğru seçenekte \"güneş\" sevilen, merkez kişi anlamında mecazdır."
   },
   {
    "id": "turkce-anlam-026",
@@ -334,7 +334,7 @@
     "Sendikanın eğitim kolu toplandı."
    ],
    "answer": 3,
-   "explanation": "İkinci cümlede \"kol\" bir kuruluşun bölümü anlamındadır."
+   "explanation": "Doğru seçenekte \"kol\" bir kuruluşun bölümü anlamındadır."
   },
   {
    "id": "turkce-anlam-029",
@@ -346,7 +346,7 @@
     "Kervanın başını deneyimli bir rehber çekiyordu."
    ],
    "answer": 3,
-   "explanation": "İkinci cümlede \"baş\" öncü, yönetici kişi anlamındadır."
+   "explanation": "Doğru seçenekte \"baş\" öncü, yönetici kişi anlamındadır."
   },
   {
    "id": "turkce-anlam-030",
@@ -358,7 +358,7 @@
     "Acı biber yemekleri yakıcı yaptı."
    ],
    "answer": 1,
-   "explanation": "Üçüncü cümlede \"acı\" ruhsal üzüntü, elem anlamındadır."
+   "explanation": "Doğru seçenekte \"acı\" ruhsal üzüntü, elem anlamındadır."
   }
  ]
 }

@@ -146,15 +146,15 @@
   },
   {
    "id": "mat-problemler-013",
-   "q": "Bir annenin yaşı 40, kızının yaşı 10'dur. Kaç yıl önce annenin yaşı kızının yaşının 4 katıydı?",
+   "q": "Bir annenin yaşı 38, kızının yaşı 8'dir. Kaç yıl sonra annenin yaşı kızının yaşının 3 katı olur?",
    "choices": [
-    "0",
-    "4",
-    "2",
-    "5"
+    "5",
+    "6",
+    "7",
+    "9"
    ],
-   "answer": 0,
-   "explanation": "x yıl önce: 40 − x = 4(10 − x) ise 40 − x = 40 − 4x, 3x = 0, x = 0; yani şu an 4 katıdır."
+   "answer": 2,
+   "explanation": "x yıl sonra: 38 + x = 3(8 + x) ise 38 + x = 24 + 3x, 14 = 2x, x = 7."
   },
   {
    "id": "mat-problemler-014",
@@ -302,15 +302,15 @@
   },
   {
    "id": "mat-problemler-026",
-   "q": "Bir öğrenci ilk sınavdan 70, ikinci sınavdan 80 almıştır. Ortalamasının 85 olması için üçüncü sınavdan kaç almalıdır?",
+   "q": "Bir öğrenci ilk sınavdan 70, ikinci sınavdan 80 almıştır. Ortalamasının 80 olması için üçüncü sınavdan kaç almalıdır?",
    "choices": [
     "100",
     "95",
     "90",
-    "105"
+    "85"
    ],
-   "answer": 3,
-   "explanation": "(70 + 80 + x)/3 = 85 ise 150 + x = 255, x = 105."
+   "answer": 2,
+   "explanation": "(70 + 80 + x)/3 = 80 ise 150 + x = 240, x = 90."
   },
   {
    "id": "mat-problemler-027",
