@@ -38,7 +38,7 @@ class S {
     'timeLeft': {'en': 'Time left', 'ar': 'الوقت المتبقي'},
     'scoreContext': {'en': 'Score = number correct. The real exam has 100 questions: 50 verbal and 50 quantitative.', 'ar': 'النتيجة = عدد الإجابات الصحيحة. الامتحان الحقيقي 100 سؤال: 50 لفظياً و50 كمياً.'},
     'bandBelow': {'en': 'Keep drilling - review the rationale in your weak banks.', 'ar': 'واصل التدريب - راجع التعليل في أقسامك الضعيفة.'},
-    'bandAverage': {'en': 'Solid base. Push consistency above 80%.', 'ar': 'قاعدة جيدة. استهدف ثباتاً فوق 80%.'},
+    'bandAverage': {'en': 'Solid base. Push consistency above 80%.', 'ar': 'قاعدة جيدة. استهدف ثباتاً فوق 80 بالمئة.'},
     'bandAbove': {'en': 'Strong performance. Keep practicing under time.', 'ar': 'أداء قوي. واصل التدريب مع المؤقت.'},
     'history': {'en': 'Recent mock scores', 'ar': 'نتائج الاختبارات الأخيرة'},
     'noHistory': {'en': 'No mocks yet. Your scores will appear here.', 'ar': 'لا اختبارات بعد. ستظهر نتائجك هنا.'},
