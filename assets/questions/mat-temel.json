@@ -359,6 +359,1446 @@
    ],
    "answer": 1,
    "explanation": "4,8 ÷ 0,4 = 48 ÷ 4 = 12."
+  },
+  {
+   "id": "mat-temel-031",
+   "q": "140 sayısının %30'si kaçtır?",
+   "choices": [
+    "98",
+    "420",
+    "72",
+    "42"
+   ],
+   "answer": 3,
+   "explanation": "140 x 30/100 = 42."
+  },
+  {
+   "id": "mat-temel-032",
+   "q": "3 + 6 x 6 işleminin sonucu kaçtır?",
+   "choices": [
+    "45",
+    "24",
+    "39",
+    "54"
+   ],
+   "answer": 2,
+   "explanation": "Önce çarpma: 6x6 = 36; 3 + 36 = 39."
+  },
+  {
+   "id": "mat-temel-033",
+   "q": "√2025 işleminin sonucu kaçtır?",
+   "choices": [
+    "43",
+    "47",
+    "45",
+    "1012"
+   ],
+   "answer": 2,
+   "explanation": "√2025 = 45, çünkü 45² = 2025."
+  },
+  {
+   "id": "mat-temel-034",
+   "q": "2/3 + 1/5 işleminin sonucu kaçtır?",
+   "choices": [
+    "3/8",
+    "13/16",
+    "13/15",
+    "14/15"
+   ],
+   "answer": 2,
+   "explanation": "Paydalar eşitlenir: 10/15 + 3/15 = 13/15 = 13/15."
+  },
+  {
+   "id": "mat-temel-035",
+   "q": "Toplamları 114 olan üç ardışık tam sayının en büyüğü kaçtır?",
+   "choices": [
+    "39",
+    "38",
+    "40",
+    "57"
+   ],
+   "answer": 0,
+   "explanation": "Orta sayı 114/3 = 38; en büyük 38+1 = 39."
+  },
+  {
+   "id": "mat-temel-036",
+   "q": "2 + 3 x 8 işleminin sonucu kaçtır?",
+   "choices": [
+    "29",
+    "40",
+    "14",
+    "26"
+   ],
+   "answer": 3,
+   "explanation": "Önce çarpma: 3x8 = 24; 2 + 24 = 26."
+  },
+  {
+   "id": "mat-temel-037",
+   "q": "7 + 7 x 3 işleminin sonucu kaçtır?",
+   "choices": [
+    "35",
+    "52",
+    "42",
+    "28"
+   ],
+   "answer": 3,
+   "explanation": "Önce çarpma: 7x3 = 21; 7 + 21 = 28."
+  },
+  {
+   "id": "mat-temel-038",
+   "q": "3^4 . 3^2 işleminin sonucu kaçtır?",
+   "choices": [
+    "2187",
+    "6561",
+    "90",
+    "729"
+   ],
+   "answer": 3,
+   "explanation": "Tabanlar aynıysa üsler toplanır: 3^(4+2) = 3^6 = 729."
+  },
+  {
+   "id": "mat-temel-039",
+   "q": "221 sayısının 8 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "27",
+    "6",
+    "5",
+    "3"
+   ],
+   "answer": 2,
+   "explanation": "221 = 8x27 + 5; kalan 5."
+  },
+  {
+   "id": "mat-temel-040",
+   "q": "4:5 oranında paylaştırılan 90 sayısında birinci pay kaçtır?",
+   "choices": [
+    "44",
+    "50",
+    "45",
+    "40"
+   ],
+   "answer": 3,
+   "explanation": "Toplam pay 9; bir pay 10; birinci pay 4x10 = 40."
+  },
+  {
+   "id": "mat-temel-041",
+   "q": "160 sayısının %20'si kaçtır?",
+   "choices": [
+    "128",
+    "320",
+    "32",
+    "52"
+   ],
+   "answer": 2,
+   "explanation": "160 x 20/100 = 32."
+  },
+  {
+   "id": "mat-temel-042",
+   "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+   "choices": [
+    "117",
+    "67",
+    "69",
+    "45"
+   ],
+   "answer": 1,
+   "explanation": "67 yalnızca 1 ve kendisine bölünür; diğerleri çarpanlarına ayrılabilir."
+  },
+  {
+   "id": "mat-temel-043",
+   "q": "7 + 3 x 3 işleminin sonucu kaçtır?",
+   "choices": [
+    "19",
+    "30",
+    "24",
+    "16"
+   ],
+   "answer": 3,
+   "explanation": "Önce çarpma: 3x3 = 9; 7 + 9 = 16."
+  },
+  {
+   "id": "mat-temel-044",
+   "q": "22 ve 8 sayılarının EKOK'u kaçtır?",
+   "choices": [
+    "88",
+    "22",
+    "2",
+    "176"
+   ],
+   "answer": 0,
+   "explanation": "EKOK = 22x8/EBOB(2) = 88."
+  },
+  {
+   "id": "mat-temel-045",
+   "q": "29, 59, 67 ve 85 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "62",
+    "80",
+    "57",
+    "60"
+   ],
+   "answer": 3,
+   "explanation": "Toplam 240; 240/4 = 60."
+  },
+  {
+   "id": "mat-temel-046",
+   "q": "4/5 + 1/11 işleminin sonucu kaçtır?",
+   "choices": [
+    "5/16",
+    "49/56",
+    "50/55",
+    "49/55"
+   ],
+   "answer": 3,
+   "explanation": "Paydalar eşitlenir: 44/55 + 5/55 = 49/55 = 49/55."
+  },
+  {
+   "id": "mat-temel-047",
+   "q": "69 sayısının 5 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "3",
+    "13",
+    "4",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "69 = 5x13 + 4; kalan 4."
+  },
+  {
+   "id": "mat-temel-048",
+   "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+   "choices": [
+    "109",
+    "75",
+    "57",
+    "60"
+   ],
+   "answer": 0,
+   "explanation": "109 yalnızca 1 ve kendisine bölünür; diğerleri çarpanlarına ayrılabilir."
+  },
+  {
+   "id": "mat-temel-049",
+   "q": "2^3 . 2^3 işleminin sonucu kaçtır?",
+   "choices": [
+    "512",
+    "128",
+    "16",
+    "64"
+   ],
+   "answer": 3,
+   "explanation": "Tabanlar aynıysa üsler toplanır: 2^(3+3) = 2^6 = 64."
+  },
+  {
+   "id": "mat-temel-050",
+   "q": "58 ve 14 sayılarının EBOB'u kaçtır?",
+   "choices": [
+    "2",
+    "1",
+    "406",
+    "14"
+   ],
+   "answer": 0,
+   "explanation": "Ortak bölenlerin en büyüğü 2; 406 EKOK'tur."
+  },
+  {
+   "id": "mat-temel-051",
+   "q": "35, 38, 25 ve 50 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "37",
+    "34",
+    "42",
+    "39"
+   ],
+   "answer": 0,
+   "explanation": "Toplam 148; 148/4 = 37."
+  },
+  {
+   "id": "mat-temel-052",
+   "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+   "choices": [
+    "89",
+    "100",
+    "91",
+    "105"
+   ],
+   "answer": 0,
+   "explanation": "89 yalnızca 1 ve kendisine bölünür; diğerleri çarpanlarına ayrılabilir."
+  },
+  {
+   "id": "mat-temel-053",
+   "q": "4:5 oranında paylaştırılan 45 sayısında birinci pay kaçtır?",
+   "choices": [
+    "25",
+    "20",
+    "22",
+    "24"
+   ],
+   "answer": 1,
+   "explanation": "Toplam pay 9; bir pay 5; birinci pay 4x5 = 20."
+  },
+  {
+   "id": "mat-temel-054",
+   "q": "480 sayısının %10'si kaçtır?",
+   "choices": [
+    "48",
+    "432",
+    "480",
+    "58"
+   ],
+   "answer": 0,
+   "explanation": "480 x 10/100 = 48."
+  },
+  {
+   "id": "mat-temel-055",
+   "q": "523 sayısının rakamları toplamı kaçtır?",
+   "choices": [
+    "20",
+    "13",
+    "10",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "5+2+3 = 10."
+  },
+  {
+   "id": "mat-temel-056",
+   "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+   "choices": [
+    "28",
+    "32",
+    "54",
+    "59"
+   ],
+   "answer": 3,
+   "explanation": "59 yalnızca 1 ve kendisine bölünür; diğerleri çarpanlarına ayrılabilir."
+  },
+  {
+   "id": "mat-temel-057",
+   "q": "7 + 8 x 5 işleminin sonucu kaçtır?",
+   "choices": [
+    "47",
+    "75",
+    "55",
+    "61"
+   ],
+   "answer": 0,
+   "explanation": "Önce çarpma: 8x5 = 40; 7 + 40 = 47."
+  },
+  {
+   "id": "mat-temel-058",
+   "q": "82 ve 80 sayılarının EBOB'u kaçtır?",
+   "choices": [
+    "1",
+    "3280",
+    "80",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "Ortak bölenlerin en büyüğü 2; 3280 EKOK'tur."
+  },
+  {
+   "id": "mat-temel-059",
+   "q": "6/11 + 7/10 işleminin sonucu kaçtır?",
+   "choices": [
+    "137/111",
+    "13/21",
+    "138/110",
+    "137/110"
+   ],
+   "answer": 3,
+   "explanation": "Paydalar eşitlenir: 60/110 + 77/110 = 137/110 = 137/110."
+  },
+  {
+   "id": "mat-temel-060",
+   "q": "500 sayısının %80'si kaçtır?",
+   "choices": [
+    "100",
+    "4000",
+    "480",
+    "400"
+   ],
+   "answer": 3,
+   "explanation": "500 x 80/100 = 400."
+  },
+  {
+   "id": "mat-temel-061",
+   "q": "7/4 + 5/6 işleminin sonucu kaçtır?",
+   "choices": [
+    "31/12",
+    "62/24",
+    "12/10",
+    "42/20"
+   ],
+   "answer": 0,
+   "explanation": "Paydalar eşitlenir: 42/24 + 20/24 = 62/24 = 31/12."
+  },
+  {
+   "id": "mat-temel-062",
+   "q": "5:7 oranında paylaştırılan 144 sayısında birinci pay kaçtır?",
+   "choices": [
+    "60",
+    "65",
+    "84",
+    "72"
+   ],
+   "answer": 0,
+   "explanation": "Toplam pay 12; bir pay 12; birinci pay 5x12 = 60."
+  },
+  {
+   "id": "mat-temel-063",
+   "q": "57, 22, 62 ve 35 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "46",
+    "41",
+    "44",
+    "49"
+   ],
+   "answer": 2,
+   "explanation": "Toplam 176; 176/4 = 44."
+  },
+  {
+   "id": "mat-temel-064",
+   "q": "4 + 3 x 6 işleminin sonucu kaçtır?",
+   "choices": [
+    "25",
+    "42",
+    "22",
+    "18"
+   ],
+   "answer": 2,
+   "explanation": "Önce çarpma: 3x6 = 18; 4 + 18 = 22."
+  },
+  {
+   "id": "mat-temel-065",
+   "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+   "choices": [
+    "46",
+    "54",
+    "83",
+    "25"
+   ],
+   "answer": 2,
+   "explanation": "83 yalnızca 1 ve kendisine bölünür; diğerleri çarpanlarına ayrılabilir."
+  },
+  {
+   "id": "mat-temel-066",
+   "q": "89 sayısının 5 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "1",
+    "3",
+    "17",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "89 = 5x17 + 4; kalan 4."
+  },
+  {
+   "id": "mat-temel-067",
+   "q": "√225 işleminin sonucu kaçtır?",
+   "choices": [
+    "13",
+    "17",
+    "112",
+    "15"
+   ],
+   "answer": 3,
+   "explanation": "√225 = 15, çünkü 15² = 225."
+  },
+  {
+   "id": "mat-temel-068",
+   "q": "1:4 oranında paylaştırılan 50 sayısında birinci pay kaçtır?",
+   "choices": [
+    "25",
+    "11",
+    "10",
+    "40"
+   ],
+   "answer": 2,
+   "explanation": "Toplam pay 5; bir pay 10; birinci pay 1x10 = 10."
+  },
+  {
+   "id": "mat-temel-069",
+   "q": "√1024 işleminin sonucu kaçtır?",
+   "choices": [
+    "512",
+    "32",
+    "34",
+    "30"
+   ],
+   "answer": 1,
+   "explanation": "√1024 = 32, çünkü 32² = 1024."
+  },
+  {
+   "id": "mat-temel-070",
+   "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+   "choices": [
+    "32",
+    "31",
+    "112",
+    "110"
+   ],
+   "answer": 1,
+   "explanation": "31 yalnızca 1 ve kendisine bölünür; diğerleri çarpanlarına ayrılabilir."
+  },
+  {
+   "id": "mat-temel-071",
+   "q": "5^4 . 5^3 işleminin sonucu kaçtır?",
+   "choices": [
+    "750",
+    "390625",
+    "78125",
+    "244140625"
+   ],
+   "answer": 2,
+   "explanation": "Tabanlar aynıysa üsler toplanır: 5^(4+3) = 5^7 = 78125."
+  },
+  {
+   "id": "mat-temel-072",
+   "q": "616 sayısının rakamları toplamı kaçtır?",
+   "choices": [
+    "26",
+    "16",
+    "11",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "6+1+6 = 13."
+  },
+  {
+   "id": "mat-temel-073",
+   "q": "√1600 işleminin sonucu kaçtır?",
+   "choices": [
+    "40",
+    "800",
+    "42",
+    "38"
+   ],
+   "answer": 0,
+   "explanation": "√1600 = 40, çünkü 40² = 1600."
+  },
+  {
+   "id": "mat-temel-074",
+   "q": "863 sayısının rakamları toplamı kaçtır?",
+   "choices": [
+    "17",
+    "20",
+    "15",
+    "34"
+   ],
+   "answer": 0,
+   "explanation": "8+6+3 = 17."
+  },
+  {
+   "id": "mat-temel-075",
+   "q": "26, 76, 25 ve 25 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "35",
+    "40",
+    "43",
+    "38"
+   ],
+   "answer": 3,
+   "explanation": "Toplam 152; 152/4 = 38."
+  },
+  {
+   "id": "mat-temel-076",
+   "q": "354 sayısının 9 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "6",
+    "4",
+    "3",
+    "39"
+   ],
+   "answer": 2,
+   "explanation": "354 = 9x39 + 3; kalan 3."
+  },
+  {
+   "id": "mat-temel-077",
+   "q": "3:5 oranında paylaştırılan 40 sayısında birinci pay kaçtır?",
+   "choices": [
+    "15",
+    "20",
+    "25",
+    "18"
+   ],
+   "answer": 0,
+   "explanation": "Toplam pay 8; bir pay 5; birinci pay 3x5 = 15."
+  },
+  {
+   "id": "mat-temel-078",
+   "q": "51, 28, 74 ve 83 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "64",
+    "56",
+    "59",
+    "61"
+   ],
+   "answer": 2,
+   "explanation": "Toplam 236; 236/4 = 59."
+  },
+  {
+   "id": "mat-temel-079",
+   "q": "7 + 3 x 6 işleminin sonucu kaçtır?",
+   "choices": [
+    "25",
+    "60",
+    "28",
+    "27"
+   ],
+   "answer": 0,
+   "explanation": "Önce çarpma: 3x6 = 18; 7 + 18 = 25."
+  },
+  {
+   "id": "mat-temel-080",
+   "q": "6/5 + 3/8 işleminin sonucu kaçtır?",
+   "choices": [
+    "63/40",
+    "9/13",
+    "63/41",
+    "64/40"
+   ],
+   "answer": 0,
+   "explanation": "Paydalar eşitlenir: 48/40 + 15/40 = 63/40 = 63/40."
+  },
+  {
+   "id": "mat-temel-081",
+   "q": "560 sayısının rakamları toplamı kaçtır?",
+   "choices": [
+    "9",
+    "14",
+    "11",
+    "22"
+   ],
+   "answer": 2,
+   "explanation": "5+6+0 = 11."
+  },
+  {
+   "id": "mat-temel-082",
+   "q": "5 + 2 x 8 işleminin sonucu kaçtır?",
+   "choices": [
+    "56",
+    "23",
+    "18",
+    "21"
+   ],
+   "answer": 3,
+   "explanation": "Önce çarpma: 2x8 = 16; 5 + 16 = 21."
+  },
+  {
+   "id": "mat-temel-083",
+   "q": "88 ve 6 sayılarının EBOB'u kaçtır?",
+   "choices": [
+    "6",
+    "1",
+    "264",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "Ortak bölenlerin en büyüğü 2; 264 EKOK'tur."
+  },
+  {
+   "id": "mat-temel-084",
+   "q": "180 sayısının %80'si kaçtır?",
+   "choices": [
+    "224",
+    "144",
+    "36",
+    "1440"
+   ],
+   "answer": 1,
+   "explanation": "180 x 80/100 = 144."
+  },
+  {
+   "id": "mat-temel-085",
+   "q": "320 sayısının %30'si kaçtır?",
+   "choices": [
+    "126",
+    "960",
+    "96",
+    "224"
+   ],
+   "answer": 2,
+   "explanation": "320 x 30/100 = 96."
+  },
+  {
+   "id": "mat-temel-086",
+   "q": "15 ve 12 sayılarının EKOK'u kaçtır?",
+   "choices": [
+    "15",
+    "60",
+    "3",
+    "180"
+   ],
+   "answer": 1,
+   "explanation": "EKOK = 15x12/EBOB(3) = 60."
+  },
+  {
+   "id": "mat-temel-087",
+   "q": "3 + 3 x 8 işleminin sonucu kaçtır?",
+   "choices": [
+    "17",
+    "27",
+    "48",
+    "30"
+   ],
+   "answer": 1,
+   "explanation": "Önce çarpma: 3x8 = 24; 3 + 24 = 27."
+  },
+  {
+   "id": "mat-temel-088",
+   "q": "360 sayısının %75'si kaçtır?",
+   "choices": [
+    "345",
+    "270",
+    "90",
+    "2700"
+   ],
+   "answer": 1,
+   "explanation": "360 x 75/100 = 270."
+  },
+  {
+   "id": "mat-temel-089",
+   "q": "2^4 . 2^2 işleminin sonucu kaçtır?",
+   "choices": [
+    "20",
+    "128",
+    "64",
+    "256"
+   ],
+   "answer": 2,
+   "explanation": "Tabanlar aynıysa üsler toplanır: 2^(4+2) = 2^6 = 64."
+  },
+  {
+   "id": "mat-temel-090",
+   "q": "24 ve 10 sayılarının EKOK'u kaçtır?",
+   "choices": [
+    "240",
+    "120",
+    "2",
+    "24"
+   ],
+   "answer": 1,
+   "explanation": "EKOK = 24x10/EBOB(2) = 120."
+  },
+  {
+   "id": "mat-temel-091",
+   "q": "250 sayısının %20'si kaçtır?",
+   "choices": [
+    "50",
+    "500",
+    "70",
+    "200"
+   ],
+   "answer": 0,
+   "explanation": "250 x 20/100 = 50."
+  },
+  {
+   "id": "mat-temel-092",
+   "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+   "choices": [
+    "49",
+    "82",
+    "109",
+    "18"
+   ],
+   "answer": 2,
+   "explanation": "109 yalnızca 1 ve kendisine bölünür; diğerleri çarpanlarına ayrılabilir."
+  },
+  {
+   "id": "mat-temel-093",
+   "q": "Toplamları 66 olan üç ardışık tam sayının en büyüğü kaçtır?",
+   "choices": [
+    "23",
+    "24",
+    "22",
+    "33"
+   ],
+   "answer": 0,
+   "explanation": "Orta sayı 66/3 = 22; en büyük 22+1 = 23."
+  },
+  {
+   "id": "mat-temel-094",
+   "q": "597 sayısının rakamları toplamı kaçtır?",
+   "choices": [
+    "19",
+    "42",
+    "21",
+    "24"
+   ],
+   "answer": 2,
+   "explanation": "5+9+7 = 21."
+  },
+  {
+   "id": "mat-temel-095",
+   "q": "8 + 8 x 7 işleminin sonucu kaçtır?",
+   "choices": [
+    "71",
+    "72",
+    "112",
+    "64"
+   ],
+   "answer": 3,
+   "explanation": "Önce çarpma: 8x7 = 56; 8 + 56 = 64."
+  },
+  {
+   "id": "mat-temel-096",
+   "q": "8 + 4 x 7 işleminin sonucu kaçtır?",
+   "choices": [
+    "39",
+    "36",
+    "40",
+    "84"
+   ],
+   "answer": 1,
+   "explanation": "Önce çarpma: 4x7 = 28; 8 + 28 = 36."
+  },
+  {
+   "id": "mat-temel-097",
+   "q": "532 sayısının rakamları toplamı kaçtır?",
+   "choices": [
+    "10",
+    "20",
+    "13",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "5+3+2 = 10."
+  },
+  {
+   "id": "mat-temel-098",
+   "q": "3 + 8 x 7 işleminin sonucu kaçtır?",
+   "choices": [
+    "77",
+    "31",
+    "67",
+    "59"
+   ],
+   "answer": 3,
+   "explanation": "Önce çarpma: 8x7 = 56; 3 + 56 = 59."
+  },
+  {
+   "id": "mat-temel-099",
+   "q": "816 sayısının rakamları toplamı kaçtır?",
+   "choices": [
+    "15",
+    "18",
+    "30",
+    "13"
+   ],
+   "answer": 0,
+   "explanation": "8+1+6 = 15."
+  },
+  {
+   "id": "mat-temel-100",
+   "q": "5^4 . 5^2 işleminin sonucu kaçtır?",
+   "choices": [
+    "15625",
+    "78125",
+    "390625",
+    "650"
+   ],
+   "answer": 0,
+   "explanation": "Tabanlar aynıysa üsler toplanır: 5^(4+2) = 5^6 = 15625."
+  },
+  {
+   "id": "mat-temel-101",
+   "q": "240 sayısının %25'si kaçtır?",
+   "choices": [
+    "180",
+    "85",
+    "60",
+    "600"
+   ],
+   "answer": 2,
+   "explanation": "240 x 25/100 = 60."
+  },
+  {
+   "id": "mat-temel-102",
+   "q": "6/11 + 1/9 işleminin sonucu kaçtır?",
+   "choices": [
+    "66/99",
+    "65/99",
+    "7/20",
+    "65/100"
+   ],
+   "answer": 1,
+   "explanation": "Paydalar eşitlenir: 54/99 + 11/99 = 65/99 = 65/99."
+  },
+  {
+   "id": "mat-temel-103",
+   "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+   "choices": [
+    "69",
+    "28",
+    "101",
+    "111"
+   ],
+   "answer": 2,
+   "explanation": "101 yalnızca 1 ve kendisine bölünür; diğerleri çarpanlarına ayrılabilir."
+  },
+  {
+   "id": "mat-temel-104",
+   "q": "√784 işleminin sonucu kaçtır?",
+   "choices": [
+    "28",
+    "30",
+    "392",
+    "26"
+   ],
+   "answer": 0,
+   "explanation": "√784 = 28, çünkü 28² = 784."
+  },
+  {
+   "id": "mat-temel-105",
+   "q": "15, 59, 20 ve 86 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "60",
+    "45",
+    "47",
+    "42"
+   ],
+   "answer": 1,
+   "explanation": "Toplam 180; 180/4 = 45."
+  },
+  {
+   "id": "mat-temel-106",
+   "q": "732 sayısının rakamları toplamı kaçtır?",
+   "choices": [
+    "12",
+    "15",
+    "10",
+    "24"
+   ],
+   "answer": 0,
+   "explanation": "7+3+2 = 12."
+  },
+  {
+   "id": "mat-temel-107",
+   "q": "5/8 + 7/5 işleminin sonucu kaçtır?",
+   "choices": [
+    "81/40",
+    "82/40",
+    "81/41",
+    "12/13"
+   ],
+   "answer": 0,
+   "explanation": "Paydalar eşitlenir: 25/40 + 56/40 = 81/40 = 81/40."
+  },
+  {
+   "id": "mat-temel-108",
+   "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+   "choices": [
+    "48",
+    "93",
+    "99",
+    "11"
+   ],
+   "answer": 3,
+   "explanation": "11 yalnızca 1 ve kendisine bölünür; diğerleri çarpanlarına ayrılabilir."
+  },
+  {
+   "id": "mat-temel-109",
+   "q": "√625 işleminin sonucu kaçtır?",
+   "choices": [
+    "25",
+    "23",
+    "27",
+    "312"
+   ],
+   "answer": 0,
+   "explanation": "√625 = 25, çünkü 25² = 625."
+  },
+  {
+   "id": "mat-temel-110",
+   "q": "160 sayısının %80'si kaçtır?",
+   "choices": [
+    "1280",
+    "128",
+    "32",
+    "208"
+   ],
+   "answer": 1,
+   "explanation": "160 x 80/100 = 128."
+  },
+  {
+   "id": "mat-temel-111",
+   "q": "42, 56, 66 ve 84 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "64",
+    "59",
+    "67",
+    "62"
+   ],
+   "answer": 3,
+   "explanation": "Toplam 248; 248/4 = 62."
+  },
+  {
+   "id": "mat-temel-112",
+   "q": "√576 işleminin sonucu kaçtır?",
+   "choices": [
+    "288",
+    "22",
+    "26",
+    "24"
+   ],
+   "answer": 3,
+   "explanation": "√576 = 24, çünkü 24² = 576."
+  },
+  {
+   "id": "mat-temel-113",
+   "q": "7 + 3 x 5 işleminin sonucu kaçtır?",
+   "choices": [
+    "25",
+    "22",
+    "50",
+    "26"
+   ],
+   "answer": 1,
+   "explanation": "Önce çarpma: 3x5 = 15; 7 + 15 = 22."
+  },
+  {
+   "id": "mat-temel-114",
+   "q": "1/10 + 5/6 işleminin sonucu kaçtır?",
+   "choices": [
+    "14/15",
+    "6/16",
+    "56/60",
+    "6/50"
+   ],
+   "answer": 0,
+   "explanation": "Paydalar eşitlenir: 6/60 + 50/60 = 56/60 = 14/15."
+  },
+  {
+   "id": "mat-temel-115",
+   "q": "273 sayısının 8 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "34",
+    "7",
+    "1",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "273 = 8x34 + 1; kalan 1."
+  },
+  {
+   "id": "mat-temel-116",
+   "q": "500 sayısının %60'si kaçtır?",
+   "choices": [
+    "360",
+    "3000",
+    "200",
+    "300"
+   ],
+   "answer": 3,
+   "explanation": "500 x 60/100 = 300."
+  },
+  {
+   "id": "mat-temel-117",
+   "q": "√256 işleminin sonucu kaçtır?",
+   "choices": [
+    "18",
+    "128",
+    "14",
+    "16"
+   ],
+   "answer": 3,
+   "explanation": "√256 = 16, çünkü 16² = 256."
+  },
+  {
+   "id": "mat-temel-118",
+   "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+   "choices": [
+    "108",
+    "63",
+    "41",
+    "80"
+   ],
+   "answer": 2,
+   "explanation": "41 yalnızca 1 ve kendisine bölünür; diğerleri çarpanlarına ayrılabilir."
+  },
+  {
+   "id": "mat-temel-119",
+   "q": "38, 79, 14 ve 13 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "33",
+    "38",
+    "48",
+    "36"
+   ],
+   "answer": 3,
+   "explanation": "Toplam 144; 144/4 = 36."
+  },
+  {
+   "id": "mat-temel-120",
+   "q": "5/3 + 2/7 işleminin sonucu kaçtır?",
+   "choices": [
+    "41/22",
+    "7/10",
+    "41/21",
+    "42/21"
+   ],
+   "answer": 2,
+   "explanation": "Paydalar eşitlenir: 35/21 + 6/21 = 41/21 = 41/21."
+  },
+  {
+   "id": "mat-temel-121",
+   "q": "5 + 2 x 7 işleminin sonucu kaçtır?",
+   "choices": [
+    "21",
+    "19",
+    "49",
+    "17"
+   ],
+   "answer": 1,
+   "explanation": "Önce çarpma: 2x7 = 14; 5 + 14 = 19."
+  },
+  {
+   "id": "mat-temel-122",
+   "q": "6 + 3 x 4 işleminin sonucu kaçtır?",
+   "choices": [
+    "36",
+    "18",
+    "22",
+    "21"
+   ],
+   "answer": 1,
+   "explanation": "Önce çarpma: 3x4 = 12; 6 + 12 = 18."
+  },
+  {
+   "id": "mat-temel-123",
+   "q": "1/8 + 4/11 işleminin sonucu kaçtır?",
+   "choices": [
+    "43/88",
+    "44/88",
+    "43/89",
+    "5/19"
+   ],
+   "answer": 0,
+   "explanation": "Paydalar eşitlenir: 11/88 + 32/88 = 43/88 = 43/88."
+  },
+  {
+   "id": "mat-temel-124",
+   "q": "160 sayısının %30'si kaçtır?",
+   "choices": [
+    "480",
+    "78",
+    "112",
+    "48"
+   ],
+   "answer": 3,
+   "explanation": "160 x 30/100 = 48."
+  },
+  {
+   "id": "mat-temel-125",
+   "q": "1:4 oranında paylaştırılan 25 sayısında birinci pay kaçtır?",
+   "choices": [
+    "20",
+    "6",
+    "5",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "Toplam pay 5; bir pay 5; birinci pay 1x5 = 5."
+  },
+  {
+   "id": "mat-temel-126",
+   "q": "450 sayısının %15'si kaçtır?",
+   "choices": [
+    "383",
+    "67",
+    "82",
+    "675"
+   ],
+   "answer": 1,
+   "explanation": "450 x 15/100 = 67."
+  },
+  {
+   "id": "mat-temel-127",
+   "q": "8 + 3 x 6 işleminin sonucu kaçtır?",
+   "choices": [
+    "26",
+    "66",
+    "29",
+    "30"
+   ],
+   "answer": 0,
+   "explanation": "Önce çarpma: 3x6 = 18; 8 + 18 = 26."
+  },
+  {
+   "id": "mat-temel-128",
+   "q": "7/3 + 4/9 işleminin sonucu kaçtır?",
+   "choices": [
+    "11/12",
+    "75/27",
+    "63/12",
+    "25/9"
+   ],
+   "answer": 3,
+   "explanation": "Paydalar eşitlenir: 63/27 + 12/27 = 75/27 = 25/9."
+  },
+  {
+   "id": "mat-temel-129",
+   "q": "3^4 . 3^3 işleminin sonucu kaçtır?",
+   "choices": [
+    "531441",
+    "108",
+    "2187",
+    "6561"
+   ],
+   "answer": 2,
+   "explanation": "Tabanlar aynıysa üsler toplanır: 3^(4+3) = 3^7 = 2187."
+  },
+  {
+   "id": "mat-temel-130",
+   "q": "912 sayısının rakamları toplamı kaçtır?",
+   "choices": [
+    "15",
+    "24",
+    "12",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "9+1+2 = 12."
+  },
+  {
+   "id": "mat-temel-131",
+   "q": "13, 48, 44 ve 51 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "36",
+    "52",
+    "39",
+    "41"
+   ],
+   "answer": 2,
+   "explanation": "Toplam 156; 156/4 = 39."
+  },
+  {
+   "id": "mat-temel-132",
+   "q": "180 sayısının %25'si kaçtır?",
+   "choices": [
+    "45",
+    "450",
+    "135",
+    "70"
+   ],
+   "answer": 0,
+   "explanation": "180 x 25/100 = 45."
+  },
+  {
+   "id": "mat-temel-133",
+   "q": "2^4 . 2^3 işleminin sonucu kaçtır?",
+   "choices": [
+    "24",
+    "256",
+    "4096",
+    "128"
+   ],
+   "answer": 3,
+   "explanation": "Tabanlar aynıysa üsler toplanır: 2^(4+3) = 2^7 = 128."
+  },
+  {
+   "id": "mat-temel-134",
+   "q": "450 sayısının %80'si kaçtır?",
+   "choices": [
+    "3600",
+    "360",
+    "90",
+    "440"
+   ],
+   "answer": 1,
+   "explanation": "450 x 80/100 = 360."
+  },
+  {
+   "id": "mat-temel-135",
+   "q": "140 sayısının %80'si kaçtır?",
+   "choices": [
+    "192",
+    "1120",
+    "28",
+    "112"
+   ],
+   "answer": 3,
+   "explanation": "140 x 80/100 = 112."
+  },
+  {
+   "id": "mat-temel-136",
+   "q": "5^3 . 5^3 işleminin sonucu kaçtır?",
+   "choices": [
+    "250",
+    "78125",
+    "15625",
+    "1953125"
+   ],
+   "answer": 2,
+   "explanation": "Tabanlar aynıysa üsler toplanır: 5^(3+3) = 5^6 = 15625."
+  },
+  {
+   "id": "mat-temel-137",
+   "q": "2 + 8 x 4 işleminin sonucu kaçtır?",
+   "choices": [
+    "20",
+    "40",
+    "42",
+    "34"
+   ],
+   "answer": 3,
+   "explanation": "Önce çarpma: 8x4 = 32; 2 + 32 = 34."
+  },
+  {
+   "id": "mat-temel-138",
+   "q": "18 ve 22 sayılarının EKOK'u kaçtır?",
+   "choices": [
+    "22",
+    "198",
+    "2",
+    "396"
+   ],
+   "answer": 1,
+   "explanation": "EKOK = 18x22/EBOB(2) = 198."
+  },
+  {
+   "id": "mat-temel-139",
+   "q": "88, 22, 56 ve 78 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "58",
+    "66",
+    "61",
+    "63"
+   ],
+   "answer": 2,
+   "explanation": "Toplam 244; 244/4 = 61."
+  },
+  {
+   "id": "mat-temel-140",
+   "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+   "choices": [
+    "65",
+    "93",
+    "106",
+    "23"
+   ],
+   "answer": 3,
+   "explanation": "23 yalnızca 1 ve kendisine bölünür; diğerleri çarpanlarına ayrılabilir."
+  },
+  {
+   "id": "mat-temel-141",
+   "q": "400 sayısının %75'si kaçtır?",
+   "choices": [
+    "100",
+    "300",
+    "375",
+    "3000"
+   ],
+   "answer": 1,
+   "explanation": "400 x 75/100 = 300."
+  },
+  {
+   "id": "mat-temel-142",
+   "q": "6 ve 32 sayılarının EBOB'u kaçtır?",
+   "choices": [
+    "6",
+    "1",
+    "96",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "Ortak bölenlerin en büyüğü 2; 96 EKOK'tur."
+  },
+  {
+   "id": "mat-temel-143",
+   "q": "7 + 4 x 6 işleminin sonucu kaçtır?",
+   "choices": [
+    "31",
+    "66",
+    "34",
+    "35"
+   ],
+   "answer": 0,
+   "explanation": "Önce çarpma: 4x6 = 24; 7 + 24 = 31."
+  },
+  {
+   "id": "mat-temel-144",
+   "q": "360 sayısının %25'si kaçtır?",
+   "choices": [
+    "90",
+    "115",
+    "270",
+    "900"
+   ],
+   "answer": 0,
+   "explanation": "360 x 25/100 = 90."
+  },
+  {
+   "id": "mat-temel-145",
+   "q": "160 sayısının %40'si kaçtır?",
+   "choices": [
+    "96",
+    "640",
+    "64",
+    "104"
+   ],
+   "answer": 2,
+   "explanation": "160 x 40/100 = 64."
+  },
+  {
+   "id": "mat-temel-146",
+   "q": "198 sayısının 5 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "4",
+    "3",
+    "39",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "198 = 5x39 + 3; kalan 3."
+  },
+  {
+   "id": "mat-temel-147",
+   "q": "1/7 + 7/11 işleminin sonucu kaçtır?",
+   "choices": [
+    "60/78",
+    "61/77",
+    "60/77",
+    "8/18"
+   ],
+   "answer": 2,
+   "explanation": "Paydalar eşitlenir: 11/77 + 49/77 = 60/77 = 60/77."
+  },
+  {
+   "id": "mat-temel-148",
+   "q": "320 sayısının 6 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "53",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "320 = 6x53 + 2; kalan 2."
+  },
+  {
+   "id": "mat-temel-149",
+   "q": "72 ve 69 sayılarının EBOB'u kaçtır?",
+   "choices": [
+    "1",
+    "3",
+    "1656",
+    "69"
+   ],
+   "answer": 1,
+   "explanation": "Ortak bölenlerin en büyüğü 3; 1656 EKOK'tur."
+  },
+  {
+   "id": "mat-temel-150",
+   "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+   "choices": [
+    "75",
+    "115",
+    "103",
+    "40"
+   ],
+   "answer": 2,
+   "explanation": "103 yalnızca 1 ve kendisine bölünür; diğerleri çarpanlarına ayrılabilir."
   }
  ]
 }

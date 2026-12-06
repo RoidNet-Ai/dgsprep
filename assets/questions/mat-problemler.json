@@ -371,6 +371,1446 @@
    ],
    "answer": 1,
    "explanation": "Kalan 1/4 = 9 ise başlangıç 9 x 4 = 36 yolcu."
+  },
+  {
+   "id": "mat-problemler-032",
+   "q": "5000 TL, yıllık %50 basit faizle 3 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "7500",
+    "12500",
+    "2500",
+    "10000"
+   ],
+   "answer": 0,
+   "explanation": "Faiz = 5000x50/100x3 = 7500 TL."
+  },
+  {
+   "id": "mat-problemler-033",
+   "q": "Ali 12 yaşındadır, babası Ali'nin yaşının 4 katı yaşındadır. 2 yıl sonra babası kaç yaşında olur?",
+   "choices": [
+    "14",
+    "50",
+    "54",
+    "48"
+   ],
+   "answer": 1,
+   "explanation": "Baba 12x4 = 48 yaşında; 2 yıl sonra 48+2 = 50."
+  },
+  {
+   "id": "mat-problemler-034",
+   "q": "240 TL'lik bir ürüne %20 indirim yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "192",
+    "212",
+    "220",
+    "288"
+   ],
+   "answer": 0,
+   "explanation": "İndirim 240x20/100 = 48; yeni fiyat 240-48 = 192 TL."
+  },
+  {
+   "id": "mat-problemler-035",
+   "q": "Bir işi Ahmet 12 günde, Mehmet 6 günde bitiriyor. İkisi birlikte aynı işi kaç günde bitirir?",
+   "choices": [
+    "9",
+    "18",
+    "6",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "Günlük iş: 1/12 + 1/6 = 1/4; iş 4 günde biter."
+  },
+  {
+   "id": "mat-problemler-036",
+   "q": "Bir sınıftaki 12 erkek öğrencinin not ortalaması 50, 30 kız öğrencinin ortalaması 64'dir. Sınıfın ortalaması kaçtır?",
+   "choices": [
+    "60",
+    "62",
+    "57",
+    "50"
+   ],
+   "answer": 0,
+   "explanation": "Toplam puan 12x50 + 30x64 = 2520; 2520/42 = 60."
+  },
+  {
+   "id": "mat-problemler-037",
+   "q": "Bir sınıftaki 20 erkek öğrencinin not ortalaması 50, 30 kız öğrencinin ortalaması 60'dir. Sınıfın ortalaması kaçtır?",
+   "choices": [
+    "55",
+    "56",
+    "58",
+    "50"
+   ],
+   "answer": 1,
+   "explanation": "Toplam puan 20x50 + 30x60 = 2800; 2800/50 = 56."
+  },
+  {
+   "id": "mat-problemler-038",
+   "q": "Bir işi Ahmet 12 günde, Mehmet 24 günde bitiriyor. İkisi birlikte aynı işi kaç günde bitirir?",
+   "choices": [
+    "12",
+    "8",
+    "36",
+    "18"
+   ],
+   "answer": 1,
+   "explanation": "Günlük iş: 1/12 + 1/24 = 1/8; iş 8 günde biter."
+  },
+  {
+   "id": "mat-problemler-039",
+   "q": "160 TL'lik bir ürüne %50 indirim yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "240",
+    "80",
+    "110",
+    "130"
+   ],
+   "answer": 1,
+   "explanation": "İndirim 160x50/100 = 80; yeni fiyat 160-80 = 80 TL."
+  },
+  {
+   "id": "mat-problemler-040",
+   "q": "Bir musluk boş havuzu 10 saatte dolduruyor. Aynı musluk 30 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
+   "choices": [
+    "3/30",
+    "10/30",
+    "3/10",
+    "1/10"
+   ],
+   "answer": 2,
+   "explanation": "Saatte 1/10'si dolar; 30 saatte 30/10 = 3/10 dolar."
+  },
+  {
+   "id": "mat-problemler-041",
+   "q": "Ali 13 yaşındadır, babası Ali'nin yaşının 4 katı yaşındadır. 10 yıl sonra babası kaç yaşında olur?",
+   "choices": [
+    "23",
+    "62",
+    "66",
+    "52"
+   ],
+   "answer": 1,
+   "explanation": "Baba 13x4 = 52 yaşında; 10 yıl sonra 52+10 = 62."
+  },
+  {
+   "id": "mat-problemler-042",
+   "q": "4000 TL, yıllık %50 basit faizle 1 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "2050",
+    "4000",
+    "2000",
+    "6000"
+   ],
+   "answer": 2,
+   "explanation": "Faiz = 4000x50/100x1 = 2000 TL."
+  },
+  {
+   "id": "mat-problemler-043",
+   "q": "Bir işi Ahmet 12 günde, Mehmet 4 günde bitiriyor. İkisi birlikte aynı işi kaç günde bitirir?",
+   "choices": [
+    "4",
+    "3",
+    "8",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "Günlük iş: 1/12 + 1/4 = 1/3; iş 3 günde biter."
+  },
+  {
+   "id": "mat-problemler-044",
+   "q": "Ardışık üç sayının toplamı 78 ise en küçük sayı kaçtır?",
+   "choices": [
+    "25",
+    "27",
+    "24",
+    "26"
+   ],
+   "answer": 0,
+   "explanation": "Ortanca 78/3 = 26; en küçük 26-1 = 25."
+  },
+  {
+   "id": "mat-problemler-045",
+   "q": "Ali 11 yaşındadır, babası Ali'nin yaşının 5 katı yaşındadır. 6 yıl sonra babası kaç yaşında olur?",
+   "choices": [
+    "17",
+    "55",
+    "61",
+    "66"
+   ],
+   "answer": 2,
+   "explanation": "Baba 11x5 = 55 yaşında; 6 yıl sonra 55+6 = 61."
+  },
+  {
+   "id": "mat-problemler-046",
+   "q": "62 yumurta, her biri 5 yumurta alan kutulara dolduruluyor. 12 kutu tam doldurulduğunda kaç yumurta artar?",
+   "choices": [
+    "12",
+    "7",
+    "2",
+    "3"
+   ],
+   "answer": 2,
+   "explanation": "12x5 = 60; 62-60 = 2 artar."
+  },
+  {
+   "id": "mat-problemler-047",
+   "q": "Ardışık üç sayının toplamı 123 ise en küçük sayı kaçtır?",
+   "choices": [
+    "42",
+    "41",
+    "39",
+    "40"
+   ],
+   "answer": 3,
+   "explanation": "Ortanca 123/3 = 41; en küçük 41-1 = 40."
+  },
+  {
+   "id": "mat-problemler-048",
+   "q": "Ardışık üç sayının toplamı 42 ise en küçük sayı kaçtır?",
+   "choices": [
+    "15",
+    "13",
+    "14",
+    "12"
+   ],
+   "answer": 1,
+   "explanation": "Ortanca 42/3 = 14; en küçük 14-1 = 13."
+  },
+  {
+   "id": "mat-problemler-049",
+   "q": "500 TL'ye alınan bir ürün %10 kârla kaç TL'ye satılır?",
+   "choices": [
+    "540",
+    "5500",
+    "510",
+    "550"
+   ],
+   "answer": 3,
+   "explanation": "Kâr 500x10/100 = 50; satış 500+50 = 550 TL."
+  },
+  {
+   "id": "mat-problemler-050",
+   "q": "480 TL'lik bir ürüne %25 indirim yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "600",
+    "360",
+    "455",
+    "385"
+   ],
+   "answer": 1,
+   "explanation": "İndirim 480x25/100 = 120; yeni fiyat 480-120 = 360 TL."
+  },
+  {
+   "id": "mat-problemler-051",
+   "q": "Ardışık üç sayının toplamı 129 ise en küçük sayı kaçtır?",
+   "choices": [
+    "43",
+    "44",
+    "41",
+    "42"
+   ],
+   "answer": 3,
+   "explanation": "Ortanca 129/3 = 43; en küçük 43-1 = 42."
+  },
+  {
+   "id": "mat-problemler-052",
+   "q": "280 TL, 3:4 oranında iki kişiye paylaştırılıyor. Çok alan kaç TL alır?",
+   "choices": [
+    "120",
+    "160",
+    "140",
+    "163"
+   ],
+   "answer": 1,
+   "explanation": "Bir pay 280/7 = 40; çok alan 4x40 = 160 TL."
+  },
+  {
+   "id": "mat-problemler-053",
+   "q": "400 TL'ye alınan bir ürün %30 kârla kaç TL'ye satılır?",
+   "choices": [
+    "5200",
+    "490",
+    "430",
+    "520"
+   ],
+   "answer": 3,
+   "explanation": "Kâr 400x30/100 = 120; satış 400+120 = 520 TL."
+  },
+  {
+   "id": "mat-problemler-054",
+   "q": "480 TL'lik bir ürüne %30 indirim yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "450",
+    "336",
+    "624",
+    "366"
+   ],
+   "answer": 1,
+   "explanation": "İndirim 480x30/100 = 144; yeni fiyat 480-144 = 336 TL."
+  },
+  {
+   "id": "mat-problemler-055",
+   "q": "Bir musluk boş havuzu 6 saatte dolduruyor. Aynı musluk 18 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
+   "choices": [
+    "6/18",
+    "3/6",
+    "3/18",
+    "1/6"
+   ],
+   "answer": 1,
+   "explanation": "Saatte 1/6'si dolar; 18 saatte 18/6 = 3/6 dolar."
+  },
+  {
+   "id": "mat-problemler-056",
+   "q": "Bir işi Ahmet 6 günde, Mehmet 12 günde bitiriyor. İkisi birlikte aynı işi kaç günde bitirir?",
+   "choices": [
+    "4",
+    "6",
+    "9",
+    "18"
+   ],
+   "answer": 0,
+   "explanation": "Günlük iş: 1/6 + 1/12 = 1/4; iş 4 günde biter."
+  },
+  {
+   "id": "mat-problemler-057",
+   "q": "360 TL, 2:7 oranında iki kişiye paylaştırılıyor. Çok alan kaç TL alır?",
+   "choices": [
+    "80",
+    "280",
+    "180",
+    "282"
+   ],
+   "answer": 1,
+   "explanation": "Bir pay 360/9 = 40; çok alan 7x40 = 280 TL."
+  },
+  {
+   "id": "mat-problemler-058",
+   "q": "2500 TL, yıllık %50 basit faizle 3 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "6250",
+    "5000",
+    "3750",
+    "1250"
+   ],
+   "answer": 2,
+   "explanation": "Faiz = 2500x50/100x3 = 3750 TL."
+  },
+  {
+   "id": "mat-problemler-059",
+   "q": "Uzun kenarı 8 m, kısa kenarı 2 m olan dikdörtgen bahçenin etrafına 3 sıra tel çekilecektir. Kaç m tel gerekir?",
+   "choices": [
+    "40",
+    "16",
+    "60",
+    "20"
+   ],
+   "answer": 2,
+   "explanation": "Çevre 2(8+2) = 20 m; 3 sıra için 20x3 = 60 m."
+  },
+  {
+   "id": "mat-problemler-060",
+   "q": "Ali 8 yaşındadır, babası Ali'nin yaşının 3 katı yaşındadır. 10 yıl sonra babası kaç yaşında olur?",
+   "choices": [
+    "34",
+    "37",
+    "24",
+    "18"
+   ],
+   "answer": 0,
+   "explanation": "Baba 8x3 = 24 yaşında; 10 yıl sonra 24+10 = 34."
+  },
+  {
+   "id": "mat-problemler-061",
+   "q": "5000 TL, yıllık %20 basit faizle 1 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "1020",
+    "6000",
+    "1000",
+    "2000"
+   ],
+   "answer": 2,
+   "explanation": "Faiz = 5000x20/100x1 = 1000 TL."
+  },
+  {
+   "id": "mat-problemler-062",
+   "q": "Bir musluk boş havuzu 4 saatte dolduruyor. Aynı musluk 12 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
+   "choices": [
+    "1/4",
+    "3/12",
+    "4/12",
+    "3/4"
+   ],
+   "answer": 3,
+   "explanation": "Saatte 1/4'si dolar; 12 saatte 12/4 = 3/4 dolar."
+  },
+  {
+   "id": "mat-problemler-063",
+   "q": "Bir musluk boş havuzu 8 saatte dolduruyor. Aynı musluk 24 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
+   "choices": [
+    "8/24",
+    "3/24",
+    "3/8",
+    "1/8"
+   ],
+   "answer": 2,
+   "explanation": "Saatte 1/8'si dolar; 24 saatte 24/8 = 3/8 dolar."
+  },
+  {
+   "id": "mat-problemler-064",
+   "q": "Bir musluk boş havuzu 4 saatte dolduruyor. Aynı musluk 8 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
+   "choices": [
+    "4/8",
+    "1/4",
+    "2/4",
+    "2/8"
+   ],
+   "answer": 2,
+   "explanation": "Saatte 1/4'si dolar; 8 saatte 8/4 = 2/4 dolar."
+  },
+  {
+   "id": "mat-problemler-065",
+   "q": "Ali 9 yaşındadır, babası Ali'nin yaşının 4 katı yaşındadır. 10 yıl sonra babası kaç yaşında olur?",
+   "choices": [
+    "50",
+    "46",
+    "19",
+    "36"
+   ],
+   "answer": 1,
+   "explanation": "Baba 9x4 = 36 yaşında; 10 yıl sonra 36+10 = 46."
+  },
+  {
+   "id": "mat-problemler-066",
+   "q": "Uzun kenarı 9 m, kısa kenarı 2 m olan dikdörtgen bahçenin etrafına 3 sıra tel çekilecektir. Kaç m tel gerekir?",
+   "choices": [
+    "44",
+    "66",
+    "22",
+    "18"
+   ],
+   "answer": 1,
+   "explanation": "Çevre 2(9+2) = 22 m; 3 sıra için 22x3 = 66 m."
+  },
+  {
+   "id": "mat-problemler-067",
+   "q": "Bir araç 200 km yolu 4 saatte alıyor. Aynı hızla 400 km yolu kaç saatte alır?",
+   "choices": [
+    "7",
+    "8",
+    "9",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "Hız 200/4 = 50 km/saat; 400/50 = 8 saat."
+  },
+  {
+   "id": "mat-problemler-068",
+   "q": "2500 TL, yıllık %20 basit faizle 1 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "1000",
+    "500",
+    "3000",
+    "520"
+   ],
+   "answer": 1,
+   "explanation": "Faiz = 2500x20/100x1 = 500 TL."
+  },
+  {
+   "id": "mat-problemler-069",
+   "q": "Bir sınıftaki 15 erkek öğrencinin not ortalaması 40, 10 kız öğrencinin ortalaması 70'dir. Sınıfın ortalaması kaçtır?",
+   "choices": [
+    "55",
+    "52",
+    "54",
+    "40"
+   ],
+   "answer": 1,
+   "explanation": "Toplam puan 15x40 + 10x70 = 1300; 1300/25 = 52."
+  },
+  {
+   "id": "mat-problemler-070",
+   "q": "Ardışık üç sayının toplamı 66 ise en küçük sayı kaçtır?",
+   "choices": [
+    "21",
+    "23",
+    "22",
+    "20"
+   ],
+   "answer": 0,
+   "explanation": "Ortanca 66/3 = 22; en küçük 22-1 = 21."
+  },
+  {
+   "id": "mat-problemler-071",
+   "q": "2500 TL, yıllık %25 basit faizle 2 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "1250",
+    "1875",
+    "625",
+    "3750"
+   ],
+   "answer": 0,
+   "explanation": "Faiz = 2500x25/100x2 = 1250 TL."
+  },
+  {
+   "id": "mat-problemler-072",
+   "q": "Bir musluk boş havuzu 6 saatte dolduruyor. Aynı musluk 12 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
+   "choices": [
+    "2/12",
+    "1/6",
+    "6/12",
+    "2/6"
+   ],
+   "answer": 3,
+   "explanation": "Saatte 1/6'si dolar; 12 saatte 12/6 = 2/6 dolar."
+  },
+  {
+   "id": "mat-problemler-073",
+   "q": "50 TL, 2:3 oranında iki kişiye paylaştırılıyor. Çok alan kaç TL alır?",
+   "choices": [
+    "30",
+    "20",
+    "32",
+    "25"
+   ],
+   "answer": 0,
+   "explanation": "Bir pay 50/5 = 10; çok alan 3x10 = 30 TL."
+  },
+  {
+   "id": "mat-problemler-074",
+   "q": "2000 TL, yıllık %10 basit faizle 3 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "600",
+    "2600",
+    "200",
+    "800"
+   ],
+   "answer": 0,
+   "explanation": "Faiz = 2000x10/100x3 = 600 TL."
+  },
+  {
+   "id": "mat-problemler-075",
+   "q": "5000 TL, yıllık %10 basit faizle 3 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "500",
+    "1500",
+    "6500",
+    "2000"
+   ],
+   "answer": 1,
+   "explanation": "Faiz = 5000x10/100x3 = 1500 TL."
+  },
+  {
+   "id": "mat-problemler-076",
+   "q": "Bir araç 400 km yolu 5 saatte alıyor. Aynı hızla 160 km yolu kaç saatte alır?",
+   "choices": [
+    "1",
+    "5",
+    "3",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "Hız 400/5 = 80 km/saat; 160/80 = 2 saat."
+  },
+  {
+   "id": "mat-problemler-077",
+   "q": "Bir musluk boş havuzu 12 saatte dolduruyor. Aynı musluk 24 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
+   "choices": [
+    "1/12",
+    "12/24",
+    "2/12",
+    "2/24"
+   ],
+   "answer": 2,
+   "explanation": "Saatte 1/12'si dolar; 24 saatte 24/12 = 2/12 dolar."
+  },
+  {
+   "id": "mat-problemler-078",
+   "q": "92 yumurta, her biri 5 yumurta alan kutulara dolduruluyor. 18 kutu tam doldurulduğunda kaç yumurta artar?",
+   "choices": [
+    "2",
+    "18",
+    "7",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "18x5 = 90; 92-90 = 2 artar."
+  },
+  {
+   "id": "mat-problemler-079",
+   "q": "Ardışık üç sayının toplamı 90 ise en küçük sayı kaçtır?",
+   "choices": [
+    "31",
+    "30",
+    "29",
+    "28"
+   ],
+   "answer": 2,
+   "explanation": "Ortanca 90/3 = 30; en küçük 30-1 = 29."
+  },
+  {
+   "id": "mat-problemler-080",
+   "q": "160 TL, 3:5 oranında iki kişiye paylaştırılıyor. Çok alan kaç TL alır?",
+   "choices": [
+    "80",
+    "103",
+    "100",
+    "60"
+   ],
+   "answer": 2,
+   "explanation": "Bir pay 160/8 = 20; çok alan 5x20 = 100 TL."
+  },
+  {
+   "id": "mat-problemler-081",
+   "q": "35 yumurta, her biri 4 yumurta alan kutulara dolduruluyor. 8 kutu tam doldurulduğunda kaç yumurta artar?",
+   "choices": [
+    "3",
+    "8",
+    "1",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "8x4 = 32; 35-32 = 3 artar."
+  },
+  {
+   "id": "mat-problemler-082",
+   "q": "Bir araç 200 km yolu 2 saatte alıyor. Aynı hızla 600 km yolu kaç saatte alır?",
+   "choices": [
+    "6",
+    "7",
+    "2",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "Hız 200/2 = 100 km/saat; 600/100 = 6 saat."
+  },
+  {
+   "id": "mat-problemler-083",
+   "q": "120 TL'lik bir ürüne %25 indirim yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "90",
+    "115",
+    "150",
+    "95"
+   ],
+   "answer": 0,
+   "explanation": "İndirim 120x25/100 = 30; yeni fiyat 120-30 = 90 TL."
+  },
+  {
+   "id": "mat-problemler-084",
+   "q": "Ardışık üç sayının toplamı 81 ise en küçük sayı kaçtır?",
+   "choices": [
+    "25",
+    "26",
+    "27",
+    "28"
+   ],
+   "answer": 1,
+   "explanation": "Ortanca 81/3 = 27; en küçük 27-1 = 26."
+  },
+  {
+   "id": "mat-problemler-085",
+   "q": "2000 TL, yıllık %25 basit faizle 1 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "525",
+    "1000",
+    "500",
+    "2500"
+   ],
+   "answer": 2,
+   "explanation": "Faiz = 2000x25/100x1 = 500 TL."
+  },
+  {
+   "id": "mat-problemler-086",
+   "q": "2000 TL, yıllık %50 basit faizle 3 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "1000",
+    "5000",
+    "4000",
+    "3000"
+   ],
+   "answer": 3,
+   "explanation": "Faiz = 2000x50/100x3 = 3000 TL."
+  },
+  {
+   "id": "mat-problemler-087",
+   "q": "Uzun kenarı 10 m, kısa kenarı 2 m olan dikdörtgen bahçenin etrafına 3 sıra tel çekilecektir. Kaç m tel gerekir?",
+   "choices": [
+    "20",
+    "24",
+    "48",
+    "72"
+   ],
+   "answer": 3,
+   "explanation": "Çevre 2(10+2) = 24 m; 3 sıra için 24x3 = 72 m."
+  },
+  {
+   "id": "mat-problemler-088",
+   "q": "84 yumurta, her biri 5 yumurta alan kutulara dolduruluyor. 16 kutu tam doldurulduğunda kaç yumurta artar?",
+   "choices": [
+    "16",
+    "9",
+    "1",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "16x5 = 80; 84-80 = 4 artar."
+  },
+  {
+   "id": "mat-problemler-089",
+   "q": "Uzun kenarı 10 m, kısa kenarı 3 m olan dikdörtgen bahçenin etrafına 3 sıra tel çekilecektir. Kaç m tel gerekir?",
+   "choices": [
+    "78",
+    "30",
+    "26",
+    "52"
+   ],
+   "answer": 0,
+   "explanation": "Çevre 2(10+3) = 26 m; 3 sıra için 26x3 = 78 m."
+  },
+  {
+   "id": "mat-problemler-090",
+   "q": "240 TL'lik bir ürüne %30 indirim yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "312",
+    "210",
+    "168",
+    "198"
+   ],
+   "answer": 2,
+   "explanation": "İndirim 240x30/100 = 72; yeni fiyat 240-72 = 168 TL."
+  },
+  {
+   "id": "mat-problemler-091",
+   "q": "Bir sınıftaki 15 erkek öğrencinin not ortalaması 40, 10 kız öğrencinin ortalaması 50'dir. Sınıfın ortalaması kaçtır?",
+   "choices": [
+    "45",
+    "46",
+    "40",
+    "44"
+   ],
+   "answer": 3,
+   "explanation": "Toplam puan 15x40 + 10x50 = 1100; 1100/25 = 44."
+  },
+  {
+   "id": "mat-problemler-092",
+   "q": "300 TL'lik bir ürüne %25 indirim yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "275",
+    "375",
+    "225",
+    "250"
+   ],
+   "answer": 2,
+   "explanation": "İndirim 300x25/100 = 75; yeni fiyat 300-75 = 225 TL."
+  },
+  {
+   "id": "mat-problemler-093",
+   "q": "39 yumurta, her biri 4 yumurta alan kutulara dolduruluyor. 9 kutu tam doldurulduğunda kaç yumurta artar?",
+   "choices": [
+    "7",
+    "3",
+    "9",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "9x4 = 36; 39-36 = 3 artar."
+  },
+  {
+   "id": "mat-problemler-094",
+   "q": "Ardışık üç sayının toplamı 63 ise en küçük sayı kaçtır?",
+   "choices": [
+    "22",
+    "21",
+    "20",
+    "19"
+   ],
+   "answer": 2,
+   "explanation": "Ortanca 63/3 = 21; en küçük 21-1 = 20."
+  },
+  {
+   "id": "mat-problemler-095",
+   "q": "Bir araç 150 km yolu 3 saatte alıyor. Aynı hızla 400 km yolu kaç saatte alır?",
+   "choices": [
+    "7",
+    "8",
+    "3",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "Hız 150/3 = 50 km/saat; 400/50 = 8 saat."
+  },
+  {
+   "id": "mat-problemler-096",
+   "q": "Bir musluk boş havuzu 8 saatte dolduruyor. Aynı musluk 16 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
+   "choices": [
+    "1/8",
+    "2/16",
+    "2/8",
+    "8/16"
+   ],
+   "answer": 2,
+   "explanation": "Saatte 1/8'si dolar; 16 saatte 16/8 = 2/8 dolar."
+  },
+  {
+   "id": "mat-problemler-097",
+   "q": "2500 TL, yıllık %25 basit faizle 1 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "650",
+    "625",
+    "1250",
+    "3125"
+   ],
+   "answer": 1,
+   "explanation": "Faiz = 2500x25/100x1 = 625 TL."
+  },
+  {
+   "id": "mat-problemler-098",
+   "q": "360 TL'lik bir ürüne %30 indirim yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "282",
+    "252",
+    "330",
+    "468"
+   ],
+   "answer": 1,
+   "explanation": "İndirim 360x30/100 = 108; yeni fiyat 360-108 = 252 TL."
+  },
+  {
+   "id": "mat-problemler-099",
+   "q": "120 TL'lik bir ürüne %50 indirim yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "70",
+    "60",
+    "180",
+    "110"
+   ],
+   "answer": 1,
+   "explanation": "İndirim 120x50/100 = 60; yeni fiyat 120-60 = 60 TL."
+  },
+  {
+   "id": "mat-problemler-100",
+   "q": "5000 TL, yıllık %20 basit faizle 2 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "3000",
+    "1000",
+    "2000",
+    "7000"
+   ],
+   "answer": 2,
+   "explanation": "Faiz = 5000x20/100x2 = 2000 TL."
+  },
+  {
+   "id": "mat-problemler-101",
+   "q": "Ardışık üç sayının toplamı 60 ise en küçük sayı kaçtır?",
+   "choices": [
+    "21",
+    "20",
+    "19",
+    "18"
+   ],
+   "answer": 2,
+   "explanation": "Ortanca 60/3 = 20; en küçük 20-1 = 19."
+  },
+  {
+   "id": "mat-problemler-102",
+   "q": "180 TL, 4:5 oranında iki kişiye paylaştırılıyor. Çok alan kaç TL alır?",
+   "choices": [
+    "90",
+    "104",
+    "80",
+    "100"
+   ],
+   "answer": 3,
+   "explanation": "Bir pay 180/9 = 20; çok alan 5x20 = 100 TL."
+  },
+  {
+   "id": "mat-problemler-103",
+   "q": "Bir sınıftaki 12 erkek öğrencinin not ortalaması 40, 30 kız öğrencinin ortalaması 82'dir. Sınıfın ortalaması kaçtır?",
+   "choices": [
+    "40",
+    "72",
+    "70",
+    "61"
+   ],
+   "answer": 2,
+   "explanation": "Toplam puan 12x40 + 30x82 = 2940; 2940/42 = 70."
+  },
+  {
+   "id": "mat-problemler-104",
+   "q": "Bir araç 300 km yolu 5 saatte alıyor. Aynı hızla 480 km yolu kaç saatte alır?",
+   "choices": [
+    "9",
+    "5",
+    "8",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "Hız 300/5 = 60 km/saat; 480/60 = 8 saat."
+  },
+  {
+   "id": "mat-problemler-105",
+   "q": "160 TL'lik bir ürüne %15 indirim yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "151",
+    "145",
+    "136",
+    "184"
+   ],
+   "answer": 2,
+   "explanation": "İndirim 160x15/100 = 24; yeni fiyat 160-24 = 136 TL."
+  },
+  {
+   "id": "mat-problemler-106",
+   "q": "125 TL, 2:3 oranında iki kişiye paylaştırılıyor. Çok alan kaç TL alır?",
+   "choices": [
+    "62",
+    "77",
+    "75",
+    "50"
+   ],
+   "answer": 2,
+   "explanation": "Bir pay 125/5 = 25; çok alan 3x25 = 75 TL."
+  },
+  {
+   "id": "mat-problemler-107",
+   "q": "5000 TL, yıllık %10 basit faizle 1 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "510",
+    "5500",
+    "500",
+    "1000"
+   ],
+   "answer": 2,
+   "explanation": "Faiz = 5000x10/100x1 = 500 TL."
+  },
+  {
+   "id": "mat-problemler-108",
+   "q": "Bir araç 80 km yolu 2 saatte alıyor. Aynı hızla 240 km yolu kaç saatte alır?",
+   "choices": [
+    "5",
+    "6",
+    "7",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "Hız 80/2 = 40 km/saat; 240/40 = 6 saat."
+  },
+  {
+   "id": "mat-problemler-109",
+   "q": "Ardışık üç sayının toplamı 147 ise en küçük sayı kaçtır?",
+   "choices": [
+    "48",
+    "47",
+    "50",
+    "49"
+   ],
+   "answer": 0,
+   "explanation": "Ortanca 147/3 = 49; en küçük 49-1 = 48."
+  },
+  {
+   "id": "mat-problemler-110",
+   "q": "Bir araç 120 km yolu 2 saatte alıyor. Aynı hızla 360 km yolu kaç saatte alır?",
+   "choices": [
+    "7",
+    "2",
+    "6",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "Hız 120/2 = 60 km/saat; 360/60 = 6 saat."
+  },
+  {
+   "id": "mat-problemler-111",
+   "q": "Uzun kenarı 9 m, kısa kenarı 6 m olan dikdörtgen bahçenin etrafına 3 sıra tel çekilecektir. Kaç m tel gerekir?",
+   "choices": [
+    "30",
+    "90",
+    "60",
+    "54"
+   ],
+   "answer": 1,
+   "explanation": "Çevre 2(9+6) = 30 m; 3 sıra için 30x3 = 90 m."
+  },
+  {
+   "id": "mat-problemler-112",
+   "q": "Bir araç 400 km yolu 4 saatte alıyor. Aynı hızla 200 km yolu kaç saatte alır?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "Hız 400/4 = 100 km/saat; 200/100 = 2 saat."
+  },
+  {
+   "id": "mat-problemler-113",
+   "q": "2500 TL, yıllık %20 basit faizle 2 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "1000",
+    "3500",
+    "1500",
+    "500"
+   ],
+   "answer": 0,
+   "explanation": "Faiz = 2500x20/100x2 = 1000 TL."
+  },
+  {
+   "id": "mat-problemler-114",
+   "q": "Uzun kenarı 12 m, kısa kenarı 5 m olan dikdörtgen bahçenin etrafına 3 sıra tel çekilecektir. Kaç m tel gerekir?",
+   "choices": [
+    "102",
+    "68",
+    "34",
+    "60"
+   ],
+   "answer": 0,
+   "explanation": "Çevre 2(12+5) = 34 m; 3 sıra için 34x3 = 102 m."
+  },
+  {
+   "id": "mat-problemler-115",
+   "q": "Ali 9 yaşındadır, babası Ali'nin yaşının 3 katı yaşındadır. 10 yıl sonra babası kaç yaşında olur?",
+   "choices": [
+    "19",
+    "27",
+    "37",
+    "40"
+   ],
+   "answer": 2,
+   "explanation": "Baba 9x3 = 27 yaşında; 10 yıl sonra 27+10 = 37."
+  },
+  {
+   "id": "mat-problemler-116",
+   "q": "Ardışık üç sayının toplamı 36 ise en küçük sayı kaçtır?",
+   "choices": [
+    "13",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "Ortanca 36/3 = 12; en küçük 12-1 = 11."
+  },
+  {
+   "id": "mat-problemler-117",
+   "q": "Ali 13 yaşındadır, babası Ali'nin yaşının 4 katı yaşındadır. 6 yıl sonra babası kaç yaşında olur?",
+   "choices": [
+    "19",
+    "62",
+    "58",
+    "52"
+   ],
+   "answer": 2,
+   "explanation": "Baba 13x4 = 52 yaşında; 6 yıl sonra 52+6 = 58."
+  },
+  {
+   "id": "mat-problemler-118",
+   "q": "Bir araç 100 km yolu 2 saatte alıyor. Aynı hızla 400 km yolu kaç saatte alır?",
+   "choices": [
+    "9",
+    "8",
+    "7",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "Hız 100/2 = 50 km/saat; 400/50 = 8 saat."
+  },
+  {
+   "id": "mat-problemler-119",
+   "q": "Ardışık üç sayının toplamı 141 ise en küçük sayı kaçtır?",
+   "choices": [
+    "45",
+    "47",
+    "48",
+    "46"
+   ],
+   "answer": 3,
+   "explanation": "Ortanca 141/3 = 47; en küçük 47-1 = 46."
+  },
+  {
+   "id": "mat-problemler-120",
+   "q": "Bir sınıftaki 15 erkek öğrencinin not ortalaması 40, 20 kız öğrencinin ortalaması 82'dir. Sınıfın ortalaması kaçtır?",
+   "choices": [
+    "61",
+    "66",
+    "64",
+    "40"
+   ],
+   "answer": 2,
+   "explanation": "Toplam puan 15x40 + 20x82 = 2240; 2240/35 = 64."
+  },
+  {
+   "id": "mat-problemler-121",
+   "q": "Uzun kenarı 5 m, kısa kenarı 3 m olan dikdörtgen bahçenin etrafına 3 sıra tel çekilecektir. Kaç m tel gerekir?",
+   "choices": [
+    "16",
+    "48",
+    "15",
+    "32"
+   ],
+   "answer": 1,
+   "explanation": "Çevre 2(5+3) = 16 m; 3 sıra için 16x3 = 48 m."
+  },
+  {
+   "id": "mat-problemler-122",
+   "q": "1000 TL, yıllık %50 basit faizle 1 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "1500",
+    "500",
+    "1000",
+    "550"
+   ],
+   "answer": 1,
+   "explanation": "Faiz = 1000x50/100x1 = 500 TL."
+  },
+  {
+   "id": "mat-problemler-123",
+   "q": "Bir sınıftaki 10 erkek öğrencinin not ortalaması 50, 30 kız öğrencinin ortalaması 82'dir. Sınıfın ortalaması kaçtır?",
+   "choices": [
+    "66",
+    "50",
+    "76",
+    "74"
+   ],
+   "answer": 3,
+   "explanation": "Toplam puan 10x50 + 30x82 = 2960; 2960/40 = 74."
+  },
+  {
+   "id": "mat-problemler-124",
+   "q": "120 TL'lik bir ürüne %10 indirim yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "108",
+    "118",
+    "132",
+    "110"
+   ],
+   "answer": 0,
+   "explanation": "İndirim 120x10/100 = 12; yeni fiyat 120-12 = 108 TL."
+  },
+  {
+   "id": "mat-problemler-125",
+   "q": "225 TL, 2:7 oranında iki kişiye paylaştırılıyor. Çok alan kaç TL alır?",
+   "choices": [
+    "112",
+    "177",
+    "175",
+    "50"
+   ],
+   "answer": 2,
+   "explanation": "Bir pay 225/9 = 25; çok alan 7x25 = 175 TL."
+  },
+  {
+   "id": "mat-problemler-126",
+   "q": "500 TL'ye alınan bir ürün %30 kârla kaç TL'ye satılır?",
+   "choices": [
+    "620",
+    "530",
+    "6500",
+    "650"
+   ],
+   "answer": 3,
+   "explanation": "Kâr 500x30/100 = 150; satış 500+150 = 650 TL."
+  },
+  {
+   "id": "mat-problemler-127",
+   "q": "Ali 8 yaşındadır, babası Ali'nin yaşının 3 katı yaşındadır. 5 yıl sonra babası kaç yaşında olur?",
+   "choices": [
+    "29",
+    "13",
+    "24",
+    "32"
+   ],
+   "answer": 0,
+   "explanation": "Baba 8x3 = 24 yaşında; 5 yıl sonra 24+5 = 29."
+  },
+  {
+   "id": "mat-problemler-128",
+   "q": "Uzun kenarı 8 m, kısa kenarı 6 m olan dikdörtgen bahçenin etrafına 3 sıra tel çekilecektir. Kaç m tel gerekir?",
+   "choices": [
+    "48",
+    "28",
+    "84",
+    "56"
+   ],
+   "answer": 2,
+   "explanation": "Çevre 2(8+6) = 28 m; 3 sıra için 28x3 = 84 m."
+  },
+  {
+   "id": "mat-problemler-129",
+   "q": "33 yumurta, her biri 5 yumurta alan kutulara dolduruluyor. 6 kutu tam doldurulduğunda kaç yumurta artar?",
+   "choices": [
+    "8",
+    "3",
+    "6",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "6x5 = 30; 33-30 = 3 artar."
+  },
+  {
+   "id": "mat-problemler-130",
+   "q": "Bir sınıftaki 20 erkek öğrencinin not ortalaması 50, 10 kız öğrencinin ortalaması 80'dir. Sınıfın ortalaması kaçtır?",
+   "choices": [
+    "50",
+    "60",
+    "62",
+    "65"
+   ],
+   "answer": 1,
+   "explanation": "Toplam puan 20x50 + 10x80 = 1800; 1800/30 = 60."
+  },
+  {
+   "id": "mat-problemler-131",
+   "q": "Ali 10 yaşındadır, babası Ali'nin yaşının 3 katı yaşındadır. 6 yıl sonra babası kaç yaşında olur?",
+   "choices": [
+    "36",
+    "39",
+    "30",
+    "16"
+   ],
+   "answer": 0,
+   "explanation": "Baba 10x3 = 30 yaşında; 6 yıl sonra 30+6 = 36."
+  },
+  {
+   "id": "mat-problemler-132",
+   "q": "Ali 8 yaşındadır, babası Ali'nin yaşının 3 katı yaşındadır. 4 yıl sonra babası kaç yaşında olur?",
+   "choices": [
+    "28",
+    "12",
+    "24",
+    "31"
+   ],
+   "answer": 0,
+   "explanation": "Baba 8x3 = 24 yaşında; 4 yıl sonra 24+4 = 28."
+  },
+  {
+   "id": "mat-problemler-133",
+   "q": "63 yumurta, her biri 4 yumurta alan kutulara dolduruluyor. 15 kutu tam doldurulduğunda kaç yumurta artar?",
+   "choices": [
+    "7",
+    "15",
+    "3",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "15x4 = 60; 63-60 = 3 artar."
+  },
+  {
+   "id": "mat-problemler-134",
+   "q": "Uzun kenarı 12 m, kısa kenarı 4 m olan dikdörtgen bahçenin etrafına 3 sıra tel çekilecektir. Kaç m tel gerekir?",
+   "choices": [
+    "48",
+    "96",
+    "32",
+    "64"
+   ],
+   "answer": 1,
+   "explanation": "Çevre 2(12+4) = 32 m; 3 sıra için 32x3 = 96 m."
+  },
+  {
+   "id": "mat-problemler-135",
+   "q": "Ardışık üç sayının toplamı 39 ise en küçük sayı kaçtır?",
+   "choices": [
+    "14",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 2,
+   "explanation": "Ortanca 39/3 = 13; en küçük 13-1 = 12."
+  },
+  {
+   "id": "mat-problemler-136",
+   "q": "Bir işi Ahmet 8 günde, Mehmet 24 günde bitiriyor. İkisi birlikte aynı işi kaç günde bitirir?",
+   "choices": [
+    "16",
+    "8",
+    "6",
+    "32"
+   ],
+   "answer": 2,
+   "explanation": "Günlük iş: 1/8 + 1/24 = 1/6; iş 6 günde biter."
+  },
+  {
+   "id": "mat-problemler-137",
+   "q": "400 TL'ye alınan bir ürün %40 kârla kaç TL'ye satılır?",
+   "choices": [
+    "520",
+    "560",
+    "5600",
+    "440"
+   ],
+   "answer": 1,
+   "explanation": "Kâr 400x40/100 = 160; satış 400+160 = 560 TL."
+  },
+  {
+   "id": "mat-problemler-138",
+   "q": "Ali 13 yaşındadır, babası Ali'nin yaşının 3 katı yaşındadır. 5 yıl sonra babası kaç yaşında olur?",
+   "choices": [
+    "39",
+    "47",
+    "44",
+    "18"
+   ],
+   "answer": 2,
+   "explanation": "Baba 13x3 = 39 yaşında; 5 yıl sonra 39+5 = 44."
+  },
+  {
+   "id": "mat-problemler-139",
+   "q": "90 TL, 2:7 oranında iki kişiye paylaştırılıyor. Çok alan kaç TL alır?",
+   "choices": [
+    "72",
+    "20",
+    "70",
+    "45"
+   ],
+   "answer": 2,
+   "explanation": "Bir pay 90/9 = 10; çok alan 7x10 = 70 TL."
+  },
+  {
+   "id": "mat-problemler-140",
+   "q": "Ardışık üç sayının toplamı 126 ise en küçük sayı kaçtır?",
+   "choices": [
+    "41",
+    "40",
+    "43",
+    "42"
+   ],
+   "answer": 0,
+   "explanation": "Ortanca 126/3 = 42; en küçük 42-1 = 41."
+  },
+  {
+   "id": "mat-problemler-141",
+   "q": "Bir araç 400 km yolu 4 saatte alıyor. Aynı hızla 800 km yolu kaç saatte alır?",
+   "choices": [
+    "9",
+    "8",
+    "4",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "Hız 400/4 = 100 km/saat; 800/100 = 8 saat."
+  },
+  {
+   "id": "mat-problemler-142",
+   "q": "Uzun kenarı 11 m, kısa kenarı 10 m olan dikdörtgen bahçenin etrafına 3 sıra tel çekilecektir. Kaç m tel gerekir?",
+   "choices": [
+    "110",
+    "42",
+    "84",
+    "126"
+   ],
+   "answer": 3,
+   "explanation": "Çevre 2(11+10) = 42 m; 3 sıra için 42x3 = 126 m."
+  },
+  {
+   "id": "mat-problemler-143",
+   "q": "Ali 14 yaşındadır, babası Ali'nin yaşının 5 katı yaşındadır. 4 yıl sonra babası kaç yaşında olur?",
+   "choices": [
+    "18",
+    "70",
+    "74",
+    "79"
+   ],
+   "answer": 2,
+   "explanation": "Baba 14x5 = 70 yaşında; 4 yıl sonra 70+4 = 74."
+  },
+  {
+   "id": "mat-problemler-144",
+   "q": "Bir araç 200 km yolu 4 saatte alıyor. Aynı hızla 300 km yolu kaç saatte alır?",
+   "choices": [
+    "6",
+    "4",
+    "7",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "Hız 200/4 = 50 km/saat; 300/50 = 6 saat."
+  },
+  {
+   "id": "mat-problemler-145",
+   "q": "Bir araç 360 km yolu 4 saatte alıyor. Aynı hızla 180 km yolu kaç saatte alır?",
+   "choices": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "Hız 360/4 = 90 km/saat; 180/90 = 2 saat."
+  },
+  {
+   "id": "mat-problemler-146",
+   "q": "Uzun kenarı 14 m, kısa kenarı 5 m olan dikdörtgen bahçenin etrafına 3 sıra tel çekilecektir. Kaç m tel gerekir?",
+   "choices": [
+    "76",
+    "114",
+    "70",
+    "38"
+   ],
+   "answer": 1,
+   "explanation": "Çevre 2(14+5) = 38 m; 3 sıra için 38x3 = 114 m."
+  },
+  {
+   "id": "mat-problemler-147",
+   "q": "Bir sınıftaki 12 erkek öğrencinin not ortalaması 50, 20 kız öğrencinin ortalaması 66'dir. Sınıfın ortalaması kaçtır?",
+   "choices": [
+    "50",
+    "58",
+    "62",
+    "60"
+   ],
+   "answer": 3,
+   "explanation": "Toplam puan 12x50 + 20x66 = 1920; 1920/32 = 60."
+  },
+  {
+   "id": "mat-problemler-148",
+   "q": "Ali 11 yaşındadır, babası Ali'nin yaşının 4 katı yaşındadır. 6 yıl sonra babası kaç yaşında olur?",
+   "choices": [
+    "17",
+    "44",
+    "54",
+    "50"
+   ],
+   "answer": 3,
+   "explanation": "Baba 11x4 = 44 yaşında; 6 yıl sonra 44+6 = 50."
+  },
+  {
+   "id": "mat-problemler-149",
+   "q": "Ardışık üç sayının toplamı 114 ise en küçük sayı kaçtır?",
+   "choices": [
+    "37",
+    "36",
+    "38",
+    "39"
+   ],
+   "answer": 0,
+   "explanation": "Ortanca 114/3 = 38; en küçük 38-1 = 37."
+  },
+  {
+   "id": "mat-problemler-150",
+   "q": "1000 TL, yıllık %20 basit faizle 1 yıllığına bankaya yatırılıyor. Vade sonunda kaç TL faiz getirir?",
+   "choices": [
+    "200",
+    "1200",
+    "400",
+    "220"
+   ],
+   "answer": 0,
+   "explanation": "Faiz = 1000x20/100x1 = 200 TL."
+  },
+  {
+   "id": "mat-problemler-151",
+   "q": "320 TL, 3:5 oranında iki kişiye paylaştırılıyor. Çok alan kaç TL alır?",
+   "choices": [
+    "203",
+    "160",
+    "120",
+    "200"
+   ],
+   "answer": 3,
+   "explanation": "Bir pay 320/8 = 40; çok alan 5x40 = 200 TL."
   }
  ]
 }

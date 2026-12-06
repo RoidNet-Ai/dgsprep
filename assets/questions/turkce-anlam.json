@@ -359,6 +359,366 @@
    ],
    "answer": 1,
    "explanation": "Doğru seçenekte \"acı\" ruhsal üzüntü, elem anlamındadır."
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde \"ağır\" sözcüğü gerçek anlamıyla kullanılmıştır?",
+   "choices": [
+    "Ağır bir sorumluluk üstlendi.",
+    "Ağır bir sitemle karşılaştı.",
+    "Ağır bir yenilgi aldılar.",
+    "Koliyi ağır olduğu için taşıyamadım."
+   ],
+   "answer": 3,
+   "explanation": "Sadece son cümlede \"ağır\" sözcüğü tartıda çok gelme anlamıyla, gerçek anlamıyla kullanılmıştır; diğerlerinde mecazdır.",
+   "id": "turkce-anlam-031"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde \"sıcak\" sözcüğü mecaz anlamıyla kullanılmıştır?",
+   "choices": [
+    "Sıcak sudan elini yaktı.",
+    "Sıcak bir karşılama ile ağırlandık.",
+    "Sıcak hava bugün herkesi bunaltıyor.",
+    "Sıcak çorba içmek iyi geldi."
+   ],
+   "answer": 1,
+   "explanation": "Karşılama bir duygu davranışıdır; burada \"sıcak\" içten, samimi anlamıyla mecazdır. Diğerlerinde gerçek ısı anlamı vardır.",
+   "id": "turkce-anlam-032"
+  },
+  {
+   "q": "\"Elindeki fırsatı kaçırmamak için hemen başvurdu.\" Bu cümlede \"fırsatı kaçırmamak\" ne anlama gelmektedir?",
+   "choices": [
+    "Bulunmamasından endişe etmek",
+    "Yararlanılacak durumu yitirmemek",
+    "Acele etmeye mecbur kalmak",
+    "Kaybettiği bir şeyi aramak"
+   ],
+   "answer": 1,
+   "explanation": "\"Fırsatı kaçırmamak\" deyimi, elverişli durumu yitirmemek, ondan yararlanmaya devam etmek anlamına gelir.",
+   "id": "turkce-anlam-033"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde bir yargı kesin olarak doğrulanmamıştır?",
+   "choices": [
+    "Toplantı cuma günü yapılacak.",
+    "Sınava giren herkes başarılı olmuş.",
+    "Yarın yağmur yağabilir.",
+    "Maç ikinci yarıda 2-1 bitti."
+   ],
+   "answer": 2,
+   "explanation": "\"Yağabilir\" ifadesi olasılık bildirir; diğer cümlelerde yargılar kesin biçimde bildirilmektedir.",
+   "id": "turkce-anlam-034"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde sebep-sonuç ilişkisi vardır?",
+   "choices": [
+    "Kütüphaneye gidip kitap aldı.",
+    "Yağmur yağınca yollar kayganlaştı.",
+    "Ders çalışırken müzik dinliyor.",
+    "Sabah erken kalkıp yürüyüşe çıktı."
+   ],
+   "answer": 1,
+   "explanation": "\"Yağmur yağınca\" bağlacı, yolların kayganlaşmasının sebebini gösterir; diğer cümlelerde yalnızca ardışık eylemler vardır.",
+   "id": "turkce-anlam-035"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde \"kırmak\" sözcüğü \"üzmek\" anlamında kullanılmıştır?",
+   "choices": [
+    "Cama vurup onu kırdı.",
+    "Rekoru kırmak için çok çalıştı.",
+    "O sözleriyle arkadaşını kırdı.",
+    "Kalemi iki parçaya kırdı."
+   ],
+   "answer": 2,
+   "explanation": "Üçüncü cümlede \"kırmak\" üzmek, gücendirmek anlamındadır; diğerlerinde parçalamak veya rekoru geçmek anlamındadır.",
+   "id": "turkce-anlam-036"
+  },
+  {
+   "q": "\"Bu yıl kuraklık nedeniyle buğday üretimi azaldı.\" Bu cümlede altı çizili \"azaldı\" sözcüğünün eş anlamlısı aşağıdakilerden hangisidir?",
+   "choices": [
+    "çöktü",
+    "düştü",
+    "kırıldı",
+    "eridi"
+   ],
+   "answer": 1,
+   "explanation": "Üretimin miktar olarak azalması \"düştü\" sözcüğüyle de anlatılabilir; diğerleri bu bağlamda aynı anlamı vermez.",
+   "id": "turkce-anlam-037"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde benzetme yapılmıştır?",
+   "choices": [
+    "Çocuk koşarak eve geldi.",
+    "Dağ gibi adamın omzuna kimse dokunamadı.",
+    "Akşam olunca herkes evine döndü.",
+    "Kitabı baştan sona bir solukta okudu."
+   ],
+   "answer": 1,
+   "explanation": "\"Dağ gibi adam\" ifadesinde benzetilen (adam) ve benzetme aracı (gibi) vardır; kişinin güçlü görünümü dağa benzetilmiştir.",
+   "id": "turkce-anlam-038"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde \"içmek\" sözcüğü gerçek anlamının dışında kullanılmıştır?",
+   "choices": [
+    "Bir bardak su içti.",
+    "Acı kahvesini yudum yudum içti.",
+    "Yıllarca gurbette hasret içti.",
+    "Spor sonrası iki şişe su içti."
+   ],
+   "answer": 2,
+   "explanation": "\"Hasret içmek\" mecazdır; burada içmek, yaşamak/tatmak anlamındadır. Diğer cümlelerde gerçek içme eylemi anlatılır.",
+   "id": "turkce-anlam-039"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde deyim, cümleye yanlış anlamda eklenmiştir?",
+   "choices": [
+    "Zor günümüzde el uzattı, bize yardım etti.",
+    "Sınavı kazanacağından o kadar emindi ki kulakları dikti.",
+    "Arkadaşının sırrını kimseye söylemedi, ağzı sıkı biriydi.",
+    "Yarışmada birinci olunca ayakları yerden kesildi."
+   ],
+   "answer": 1,
+   "explanation": "\"Kulak dikmek\" dinlemek için dikkat kesilmek anlamına gelir; emin olmak anlamını vermez, bu nedenle yanlış kullanılmıştır.",
+   "id": "turkce-anlam-040"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde özel ad bulunmamaktadır?",
+   "choices": [
+    "Karadeniz'de fırtına çıktı.",
+    "Ayşe dün İstanbul'a gitti.",
+    "Kitabı okuduktan sonra masaya bıraktı.",
+    "Dicle Nehri güneye doğru akar."
+   ],
+   "answer": 2,
+   "explanation": "\"Kitap\" ve \"masa\" cins addır; Karadeniz, Ayşe, İstanbul ve Dicle ise özel addır.",
+   "id": "turkce-anlam-041"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde \"söylemek\" sözcüğü \"anlamına gelmek\" anlamında kullanılmıştır?",
+   "choices": [
+    "Öğretmen, dersi tekrar etmemizi söyledi.",
+    "Bu tablo, sanatçının olgunluk döneminden söz ediyor diyebiliriz.",
+    "Bana olanları dürüstçe söyledi.",
+    "Ne söyleyeceğini çoktan kararlaştırmıştı."
+   ],
+   "answer": 1,
+   "explanation": "İkinci cümlede \"söz ediyor diyebiliriz\" ifadesi \"şu anlamı taşıyor\" anlamındadır; diğerlerinde söylemek gerçek konuşma eylemidir.",
+   "id": "turkce-anlam-042"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde zamir, bir ismin yerini tutmamıştır?",
+   "choices": [
+    "Mehmet geldi, sonra o kapıyı kapattı.",
+    "Kitapları senin masana bıraktım, onları oradan al.",
+    "Bazıları erken gelmişti.",
+    "Ayşe aradı, kendisi yarın gelecek."
+   ],
+   "answer": 2,
+   "explanation": "\"Bazıları\" herhangi bir ismin yerini tutmaz, belgisiz zamirdir; diğerlerinde zamirler önceki isimlerin yerini tutar.",
+   "id": "turkce-anlam-043"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde bir ön yargı söz konusudur?",
+   "choices": [
+    "Matematik sınavlarına düzenli çalışarak hazırlanmalı.",
+    "Sarışınlar şarkı söyleyemez, bunu herkes bilir.",
+    "Bu kitap üç bölümden oluşuyor.",
+    "Toplantı saat 14.00'te başladı."
+   ],
+   "answer": 1,
+   "explanation": "İkinci cümlede herhangi bir kanıt olmadan bir grup hakkında kesin yargı verilmektedir; bu ön yargıdır.",
+   "id": "turkce-anlam-044"
+  },
+  {
+   "q": "\"Misafirler gelmeden sofrayı kurduk.\" Bu cümledeki zaman ilişkisi aşağıdakilerin hangisinde vardır?",
+   "choices": [
+    "Yağmur başlarken yola çıktık.",
+    "Ders bitince herkes dışarı çıktı.",
+    "Tren kalkmadan istasyona ulaştık.",
+    "Güneş doğarken yürüyorduk."
+   ],
+   "answer": 2,
+   "explanation": "Her iki cümlede de ikinci eylem, birinci eylemden önce gerçekleşmiştir (-meden önce ilişkisi).",
+   "id": "turkce-anlam-045"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde \"küçük\" sözcüğü nicelik değil nitelik bildirmiştir?",
+   "choices": [
+    "Küçük odada üç kişi kaldık.",
+    "Küçük bir hata yüzünden kaybettik.",
+    "Küçük masayı pencerenin yanına taşıdı.",
+    "Küçük bardakla iki çay içti."
+   ],
+   "answer": 1,
+   "explanation": "\"Küçük hata\" ifadesinde küçüklük boyut değil, önemsizlik/derece bildirir; diğerlerinde fiziksel boyut anlatılır.",
+   "id": "turkce-anlam-046"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde gereklilik kipi kullanılmıştır?",
+   "choices": [
+    "Yarın erken kalkacağım.",
+    "Bu ilacı günde üç kez içmelisin.",
+    "Dün akşam çok çalıştım.",
+    "Belki o da bizimle gelir."
+   ],
+   "answer": 1,
+   "explanation": "\"İçmelisin\" sözcüğü gereklilik kipidir (-meli); diğerleri gelecek, görülen geçmiş ve şart kipindedir.",
+   "id": "turkce-anlam-047"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde üslup açısından abartıya yer verilmiştir?",
+   "choices": [
+    "Sınavda soruların çoğunu yaptı.",
+    "O kadar açtı ki bir koyunu tek başına yiyebilirdi.",
+    "Uzun yürüyüşten sonra dinlendi.",
+    "Ödevlerini zamanında teslim etti."
+   ],
+   "answer": 1,
+   "explanation": "Bir kişinin bir koyun yiyebileceği söylenerek açlığın derecesi abartılmıştır (mübalağa).",
+   "id": "turkce-anlam-048"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde \"yol\" sözcüğü mecaz anlamıyla kullanılmıştır?",
+   "choices": [
+    "Dağ yolu kar nedeniyle kapandı.",
+    "Yolun sağında bir benzinlik vardı.",
+    "Başarıya giden yol çalışmaktan geçer.",
+    "Bu yol iki köyü birbirine bağlar."
+   ],
+   "answer": 2,
+   "explanation": "Üçüncü cümlede \"yol\" izlenecek yöntem anlamında mecazdır; diğerlerinde gerçek yol anlamı vardır.",
+   "id": "turkce-anlam-049"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde edilgen yapıda bir fiil kullanılmıştır?",
+   "choices": [
+    "Öğrenci kitabını sıraya koydu.",
+    "Toplantı yarın saat onda yapılacak.",
+    "Çocuklar bahçede oynuyor.",
+    "Annem çorba pişiriyor."
+   ],
+   "answer": 1,
+   "explanation": "\"Yapılacak\" fiili edilgen çatılıdır; işi yapan belirtilmemiştir. Diğer cümlelerde özne işi kendisi yapar.",
+   "id": "turkce-anlam-050"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde anlatım bozukluğu vardır?",
+   "choices": [
+    "Sınava giren adayların hepsi heyecanlıydı.",
+    "Hem kardeşi hem de kendisi toplantıya katıldı.",
+    "Bu konudaki düşüncelerini ve fikirlerini açıkladı.",
+    "Yeni aldığı telefonu hemen kullanmaya başladı."
+   ],
+   "answer": 2,
+   "explanation": "\"Düşünce\" ve \"fikir\" eş anlamlı sözcüklerin aynı cümlede gereksiz kullanımı anlatım bozukluğudur.",
+   "id": "turkce-anlam-051"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde \"gelmek\" sözcüğü yön bildiren gerçek anlamıyla kullanılmamıştır?",
+   "choices": [
+    "Tatilciler yazın bu sahile gelir.",
+    "Bu işin sonunun buraya geleceği belliydi.",
+    "Tren saat sekizde istasyona geldi.",
+    "Misafirler akşamüstü eve geldi."
+   ],
+   "answer": 1,
+   "explanation": "İkinci cümlede \"gelmek\" bir duruma ulaşmak anlamında mecazdır; diğerlerinde bir yere ulaşma eylemi gerçek anlamıyla anlatılır.",
+   "id": "turkce-anlam-052"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde koşul bildiren bir ifade vardır?",
+   "choices": [
+    "Çok çalıştığın için başardın.",
+    "Erken kalkarsan trene yetişirsin.",
+    "Yağmur yağdığında evdeydim.",
+    "Sınava girdi ve kazandı."
+   ],
+   "answer": 1,
+   "explanation": "\"Kalkarsan\" sözcüğü koşul (şart) bildirir; diğer cümlelerde sebep, zaman ve ardışıklık vardır.",
+   "id": "turkce-anlam-053"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde \"tatlı\" sözcüğü mecaz anlamıyla kullanılmıştır?",
+   "choices": [
+    "Tatlıyı fırından yeni çıkardı.",
+    "Tatlı dil yılanı deliğinden çıkarır.",
+    "Bu elma çok tatlı.",
+    "Tatlı yiyip tatlı konuştular."
+   ],
+   "answer": 1,
+   "explanation": "\"Tatlı dil\" ifadesinde tatlı, güzel ve yumuşak konuşma anlamında mecazdır. Son cümlede ise her iki kullanım da gerçek anlam içerir.",
+   "id": "turkce-anlam-054"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde nesne eksikliğinden anlatım bozukluğu doğmuştur?",
+   "choices": [
+    "Bahçedeki çiçekleri suladı.",
+    "Geçen yaz tatile çıktık.",
+    "Okuduğu romanı arkadaşına önerdi.",
+    "Sinemaya gitti, çok beğendi."
+   ],
+   "answer": 3,
+   "explanation": "Son cümlede neyi beğendiği belirtilmemiştir; nesne eksikliği anlatım bozukluğuna yol açar.",
+   "id": "turkce-anlam-055"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde bir amaç bildirilmektedir?",
+   "choices": [
+    "Sınava çalıştığı için yoruldu.",
+    "Doktor olmak için çok çalışıyor.",
+    "Yağmur yağınca içeri girdi.",
+    "Konser başlayınca herkes sustu."
+   ],
+   "answer": 1,
+   "explanation": "\"Olmak için\" ifadesi amaç bildirir; diğer cümlelerde sebep veya zaman ilişkisi vardır.",
+   "id": "turkce-anlam-056"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde \"düşmek\" sözcüğü farklı bir anlamda kullanılmıştır?",
+   "choices": [
+    "Merdivenden düşüp dizini incitti.",
+    "Sıcaklık gece sıfırın altına düştü.",
+    "Kâğıdı masadan yere düşürdü.",
+    "Bu yılki kardan kentimize de pay düştü."
+   ],
+   "answer": 3,
+   "explanation": "Son cümlede \"pay düşmek\" bir şeyden nasiplenmek anlamındadır; diğerlerinde düşmek fiziksel hareket veya seviye azalmasıdır.",
+   "id": "turkce-anlam-057"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde yazar kendi görüşünü bildirmiştir?",
+   "choices": [
+    "Sergi salı günü açıldı.",
+    "Rapora göre üretim %5 arttı.",
+    "Bence bu filmin en güçlü yanı oyunculukları.",
+    "Araştırmada 500 kişiye soru soruldu."
+   ],
+   "answer": 2,
+   "explanation": "\"Bence\" ifadesi cümleyi öznel bir görüşe dönüştürür; diğer cümleler nesnel bilgi içerir.",
+   "id": "turkce-anlam-058"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde \"geçmek\" sözcüğü zaman anlamıyla kullanılmıştır?",
+   "choices": [
+    "Köprüden yaya olarak geçti.",
+    "Sınıfı birincilikle geçti.",
+    "Yıllar çabuk geçti.",
+    "Hastalığı başkasına geçirdi."
+   ],
+   "answer": 2,
+   "explanation": "\"Yıllar çabuk geçti\" cümlesinde geçmek, zamanın akıp gitmesi anlamındadır; diğerlerinde aşmak, bulaştırmak veya sınıfta başarmak anlamındadır.",
+   "id": "turkce-anlam-059"
+  },
+  {
+   "q": "Aşağıdaki cümlelerin hangisinde abartmaya ve kişileştirmeye birlikte yer verilmiştir?",
+   "choices": [
+    "Rüzgâr o gece hiç durmadı.",
+    "Deniz öfkeden kuduruyor, dalgalar gökyüzüne ulaşıyordu.",
+    "Küçük kız bahçede oynuyordu.",
+    "Yağmur damlaları cama vuruyordu."
+   ],
+   "answer": 1,
+   "explanation": "Denize öfke özelliği verilmesi kişileştirme, dalgaların gökyüzüne ulaşması abartmadır; ikisi aynı cümlede kullanılmıştır.",
+   "id": "turkce-anlam-060"
   }
  ]
 }

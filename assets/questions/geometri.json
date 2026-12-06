@@ -359,6 +359,1446 @@
    ],
    "answer": 1,
    "explanation": "πr² = 36π ise r² = 36, r = 6 cm."
+  },
+  {
+   "id": "geometri-031",
+   "q": "Uzun kenarı 8 cm, kısa kenarı 2 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "20",
+    "16",
+    "18",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "Çevre = 2(8+2) = 20 cm."
+  },
+  {
+   "id": "geometri-032",
+   "q": "Uzun kenarı 10 cm, kısa kenarı 5 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "25",
+    "15",
+    "50",
+    "30"
+   ],
+   "answer": 3,
+   "explanation": "Çevre = 2(10+5) = 30 cm."
+  },
+  {
+   "id": "geometri-033",
+   "q": "Yarıçapı 11 cm olan çemberin çevresi kaç cm'dir? (π = 3 alınız)",
+   "choices": [
+    "363",
+    "66",
+    "33",
+    "44"
+   ],
+   "answer": 1,
+   "explanation": "Çevre = 2πr = 2x3x11 = 66 cm."
+  },
+  {
+   "id": "geometri-034",
+   "q": "Tabanı 9 cm, yüksekliği 2 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "4",
+    "9",
+    "18",
+    "11"
+   ],
+   "answer": 1,
+   "explanation": "Alan = (9x2)/2 = 9 cm²."
+  },
+  {
+   "id": "geometri-035",
+   "q": "5 kenarlı bir çokgenin iç açıları toplamı kaç derecedir?",
+   "choices": [
+    "900",
+    "360",
+    "720",
+    "540"
+   ],
+   "answer": 3,
+   "explanation": "İç açılar toplamı = (n-2)x180 = (5-2)x180 = 540°."
+  },
+  {
+   "id": "geometri-036",
+   "q": "Bir ayrıtı 7 cm olan küpün yüzey alanı kaç cm²'dir?",
+   "choices": [
+    "196",
+    "294",
+    "49",
+    "343"
+   ],
+   "answer": 1,
+   "explanation": "Yüzey alanı = 6a² = 6x7² = 294 cm²."
+  },
+  {
+   "id": "geometri-037",
+   "q": "Bir ayrıtı 8 cm olan küpün yüzey alanı kaç cm²'dir?",
+   "choices": [
+    "384",
+    "64",
+    "256",
+    "512"
+   ],
+   "answer": 0,
+   "explanation": "Yüzey alanı = 6a² = 6x8² = 384 cm²."
+  },
+  {
+   "id": "geometri-038",
+   "q": "Bir ayrıtı 5 cm olan küpün yüzey alanı kaç cm²'dir?",
+   "choices": [
+    "100",
+    "125",
+    "150",
+    "25"
+   ],
+   "answer": 2,
+   "explanation": "Yüzey alanı = 6a² = 6x5² = 150 cm²."
+  },
+  {
+   "id": "geometri-039",
+   "q": "Kenar uzunluğu 8 cm olan karenin alanı kaç cm²'dir?",
+   "choices": [
+    "64",
+    "80",
+    "32",
+    "16"
+   ],
+   "answer": 0,
+   "explanation": "Alan = kenar² = 8² = 64 cm²."
+  },
+  {
+   "id": "geometri-040",
+   "q": "Tabanı 5 cm, yüksekliği 2 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "10",
+    "2",
+    "5",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "Alan = (5x2)/2 = 5 cm²."
+  },
+  {
+   "id": "geometri-041",
+   "q": "Tabanı 11 cm, yüksekliği 4 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "15",
+    "44",
+    "22",
+    "11"
+   ],
+   "answer": 2,
+   "explanation": "Alan = (11x4)/2 = 22 cm²."
+  },
+  {
+   "id": "geometri-042",
+   "q": "Doğru açıyı oluşturan iki komşu açıdan biri 30° ise diğeri kaç derecedir?",
+   "choices": [
+    "30",
+    "150",
+    "60",
+    "170"
+   ],
+   "answer": 1,
+   "explanation": "Doğru açı 180°; 180-30 = 150°."
+  },
+  {
+   "id": "geometri-043",
+   "q": "Tabanı 16 cm, yüksekliği 7 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "23",
+    "56",
+    "28",
+    "112"
+   ],
+   "answer": 1,
+   "explanation": "Alan = (16x7)/2 = 56 cm²."
+  },
+  {
+   "id": "geometri-044",
+   "q": "Tabanı 10 cm, yüksekliği 12 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "60",
+    "120",
+    "22",
+    "30"
+   ],
+   "answer": 0,
+   "explanation": "Alan = (10x12)/2 = 60 cm²."
+  },
+  {
+   "id": "geometri-045",
+   "q": "Bir ayrıtı 4 cm olan küpün hacmi kaç cm³'tür?",
+   "choices": [
+    "12",
+    "64",
+    "16",
+    "96"
+   ],
+   "answer": 1,
+   "explanation": "Hacim = a³ = 4³ = 64 cm³."
+  },
+  {
+   "id": "geometri-046",
+   "q": "Bir ayrıtı 5 cm olan küpün hacmi kaç cm³'tür?",
+   "choices": [
+    "125",
+    "150",
+    "25",
+    "15"
+   ],
+   "answer": 0,
+   "explanation": "Hacim = a³ = 5³ = 125 cm³."
+  },
+  {
+   "id": "geometri-047",
+   "q": "Yarıçapı 7 cm olan çemberin çevresi kaç cm'dir? (π = 3 alınız)",
+   "choices": [
+    "42",
+    "21",
+    "28",
+    "147"
+   ],
+   "answer": 0,
+   "explanation": "Çevre = 2πr = 2x3x7 = 42 cm."
+  },
+  {
+   "id": "geometri-048",
+   "q": "Bir ayrıtı 3 cm olan küpün yüzey alanı kaç cm²'dir?",
+   "choices": [
+    "54",
+    "36",
+    "27",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "Yüzey alanı = 6a² = 6x3² = 54 cm²."
+  },
+  {
+   "id": "geometri-049",
+   "q": "Uzun kenarı 14 cm, kısa kenarı 8 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "112",
+    "22",
+    "44",
+    "36"
+   ],
+   "answer": 2,
+   "explanation": "Çevre = 2(14+8) = 44 cm."
+  },
+  {
+   "id": "geometri-050",
+   "q": "Bir üçgenin iki iç açısı 70° ve 70° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "50",
+    "110",
+    "40",
+    "140"
+   ],
+   "answer": 2,
+   "explanation": "İç açılar toplamı 180°; 180-(70+70) = 40°."
+  },
+  {
+   "id": "geometri-051",
+   "q": "Kenar uzunluğu 6 cm olan karenin alanı kaç cm²'dir?",
+   "choices": [
+    "24",
+    "12",
+    "48",
+    "36"
+   ],
+   "answer": 3,
+   "explanation": "Alan = kenar² = 6² = 36 cm²."
+  },
+  {
+   "id": "geometri-052",
+   "q": "Kenar uzunluğu 11 cm olan karenin alanı kaç cm²'dir?",
+   "choices": [
+    "44",
+    "22",
+    "143",
+    "121"
+   ],
+   "answer": 3,
+   "explanation": "Alan = kenar² = 11² = 121 cm²."
+  },
+  {
+   "id": "geometri-053",
+   "q": "Yarıçapı 9 cm olan çemberin çevresi kaç cm'dir? (π = 3 alınız)",
+   "choices": [
+    "243",
+    "36",
+    "27",
+    "54"
+   ],
+   "answer": 3,
+   "explanation": "Çevre = 2πr = 2x3x9 = 54 cm."
+  },
+  {
+   "id": "geometri-054",
+   "q": "Yarıçapı 4 cm olan çemberin çevresi kaç cm'dir? (π = 3 alınız)",
+   "choices": [
+    "24",
+    "16",
+    "12",
+    "48"
+   ],
+   "answer": 0,
+   "explanation": "Çevre = 2πr = 2x3x4 = 24 cm."
+  },
+  {
+   "id": "geometri-055",
+   "q": "Bir üçgenin iki iç açısı 75° ve 45° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "70",
+    "60",
+    "120",
+    "105"
+   ],
+   "answer": 1,
+   "explanation": "İç açılar toplamı 180°; 180-(75+45) = 60°."
+  },
+  {
+   "id": "geometri-056",
+   "q": "Tabanı 17 cm, yüksekliği 8 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "136",
+    "25",
+    "34",
+    "68"
+   ],
+   "answer": 3,
+   "explanation": "Alan = (17x8)/2 = 68 cm²."
+  },
+  {
+   "id": "geometri-057",
+   "q": "Dik kenarları 12 cm ve 16 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "22",
+    "14",
+    "28",
+    "20"
+   ],
+   "answer": 3,
+   "explanation": "h² = 12² + 16² = 400 = 20²; h = 20 cm."
+  },
+  {
+   "id": "geometri-058",
+   "q": "Uzun kenarı 11 cm, kısa kenarı 8 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "19",
+    "88",
+    "38",
+    "30"
+   ],
+   "answer": 2,
+   "explanation": "Çevre = 2(11+8) = 38 cm."
+  },
+  {
+   "id": "geometri-059",
+   "q": "Doğru açıyı oluşturan iki komşu açıdan biri 130° ise diğeri kaç derecedir?",
+   "choices": [
+    "230",
+    "70",
+    "50",
+    "130"
+   ],
+   "answer": 2,
+   "explanation": "Doğru açı 180°; 180-130 = 50°."
+  },
+  {
+   "id": "geometri-060",
+   "q": "9 kenarlı bir çokgenin iç açıları toplamı kaç derecedir?",
+   "choices": [
+    "1260",
+    "360",
+    "1440",
+    "1620"
+   ],
+   "answer": 0,
+   "explanation": "İç açılar toplamı = (n-2)x180 = (9-2)x180 = 1260°."
+  },
+  {
+   "id": "geometri-061",
+   "q": "Yarıçapı 6 cm olan çemberin çevresi kaç cm'dir? (π = 3 alınız)",
+   "choices": [
+    "108",
+    "24",
+    "36",
+    "18"
+   ],
+   "answer": 2,
+   "explanation": "Çevre = 2πr = 2x3x6 = 36 cm."
+  },
+  {
+   "id": "geometri-062",
+   "q": "6 kenarlı bir çokgenin iç açıları toplamı kaç derecedir?",
+   "choices": [
+    "1080",
+    "720",
+    "900",
+    "360"
+   ],
+   "answer": 1,
+   "explanation": "İç açılar toplamı = (n-2)x180 = (6-2)x180 = 720°."
+  },
+  {
+   "id": "geometri-063",
+   "q": "Doğru açıyı oluşturan iki komşu açıdan biri 110° ise diğeri kaç derecedir?",
+   "choices": [
+    "110",
+    "90",
+    "70",
+    "250"
+   ],
+   "answer": 2,
+   "explanation": "Doğru açı 180°; 180-110 = 70°."
+  },
+  {
+   "id": "geometri-064",
+   "q": "Bir üçgenin iki iç açısı 75° ve 80° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "25",
+    "155",
+    "105",
+    "35"
+   ],
+   "answer": 0,
+   "explanation": "İç açılar toplamı 180°; 180-(75+80) = 25°."
+  },
+  {
+   "id": "geometri-065",
+   "q": "Doğru açıyı oluşturan iki komşu açıdan biri 50° ise diğeri kaç derecedir?",
+   "choices": [
+    "50",
+    "150",
+    "130",
+    "40"
+   ],
+   "answer": 2,
+   "explanation": "Doğru açı 180°; 180-50 = 130°."
+  },
+  {
+   "id": "geometri-066",
+   "q": "Bir üçgenin iki iç açısı 45° ve 55° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "135",
+    "80",
+    "100",
+    "90"
+   ],
+   "answer": 1,
+   "explanation": "İç açılar toplamı 180°; 180-(45+55) = 80°."
+  },
+  {
+   "id": "geometri-067",
+   "q": "Doğru açıyı oluşturan iki komşu açıdan biri 40° ise diğeri kaç derecedir?",
+   "choices": [
+    "160",
+    "40",
+    "50",
+    "140"
+   ],
+   "answer": 3,
+   "explanation": "Doğru açı 180°; 180-40 = 140°."
+  },
+  {
+   "id": "geometri-068",
+   "q": "Tabanı 18 cm, yüksekliği 7 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "25",
+    "126",
+    "63",
+    "31"
+   ],
+   "answer": 2,
+   "explanation": "Alan = (18x7)/2 = 63 cm²."
+  },
+  {
+   "id": "geometri-069",
+   "q": "Kenar uzunluğu 7 cm olan karenin alanı kaç cm²'dir?",
+   "choices": [
+    "63",
+    "28",
+    "49",
+    "14"
+   ],
+   "answer": 2,
+   "explanation": "Alan = kenar² = 7² = 49 cm²."
+  },
+  {
+   "id": "geometri-070",
+   "q": "Yarıçapı 10 cm olan çemberin çevresi kaç cm'dir? (π = 3 alınız)",
+   "choices": [
+    "300",
+    "40",
+    "60",
+    "30"
+   ],
+   "answer": 2,
+   "explanation": "Çevre = 2πr = 2x3x10 = 60 cm."
+  },
+  {
+   "id": "geometri-071",
+   "q": "Bir üçgenin iki iç açısı 80° ve 30° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "80",
+    "110",
+    "70",
+    "100"
+   ],
+   "answer": 2,
+   "explanation": "İç açılar toplamı 180°; 180-(80+30) = 70°."
+  },
+  {
+   "id": "geometri-072",
+   "q": "Bir üçgenin iki iç açısı 55° ve 65° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "70",
+    "125",
+    "60",
+    "120"
+   ],
+   "answer": 2,
+   "explanation": "İç açılar toplamı 180°; 180-(55+65) = 60°."
+  },
+  {
+   "id": "geometri-073",
+   "q": "Tabanı 16 cm, yüksekliği 11 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "44",
+    "88",
+    "27",
+    "176"
+   ],
+   "answer": 1,
+   "explanation": "Alan = (16x11)/2 = 88 cm²."
+  },
+  {
+   "id": "geometri-074",
+   "q": "Doğru açıyı oluşturan iki komşu açıdan biri 70° ise diğeri kaç derecedir?",
+   "choices": [
+    "20",
+    "130",
+    "110",
+    "70"
+   ],
+   "answer": 2,
+   "explanation": "Doğru açı 180°; 180-70 = 110°."
+  },
+  {
+   "id": "geometri-075",
+   "q": "Yarıçapı 3 cm olan çemberin çevresi kaç cm'dir? (π = 3 alınız)",
+   "choices": [
+    "12",
+    "9",
+    "27",
+    "18"
+   ],
+   "answer": 3,
+   "explanation": "Çevre = 2πr = 2x3x3 = 18 cm."
+  },
+  {
+   "id": "geometri-076",
+   "q": "Bir ayrıtı 2 cm olan küpün yüzey alanı kaç cm²'dir?",
+   "choices": [
+    "8",
+    "16",
+    "4",
+    "24"
+   ],
+   "answer": 3,
+   "explanation": "Yüzey alanı = 6a² = 6x2² = 24 cm²."
+  },
+  {
+   "id": "geometri-077",
+   "q": "Uzun kenarı 14 cm, kısa kenarı 3 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "42",
+    "31",
+    "17",
+    "34"
+   ],
+   "answer": 3,
+   "explanation": "Çevre = 2(14+3) = 34 cm."
+  },
+  {
+   "id": "geometri-078",
+   "q": "10 kenarlı bir çokgenin iç açıları toplamı kaç derecedir?",
+   "choices": [
+    "1800",
+    "1440",
+    "360",
+    "1620"
+   ],
+   "answer": 1,
+   "explanation": "İç açılar toplamı = (n-2)x180 = (10-2)x180 = 1440°."
+  },
+  {
+   "id": "geometri-079",
+   "q": "Bir üçgenin iki iç açısı 45° ve 30° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "75",
+    "105",
+    "115",
+    "135"
+   ],
+   "answer": 1,
+   "explanation": "İç açılar toplamı 180°; 180-(45+30) = 105°."
+  },
+  {
+   "id": "geometri-080",
+   "q": "Uzun kenarı 12 cm, kısa kenarı 8 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "96",
+    "40",
+    "32",
+    "20"
+   ],
+   "answer": 1,
+   "explanation": "Çevre = 2(12+8) = 40 cm."
+  },
+  {
+   "id": "geometri-081",
+   "q": "Bir üçgenin iki iç açısı 40° ve 60° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "90",
+    "140",
+    "100",
+    "80"
+   ],
+   "answer": 3,
+   "explanation": "İç açılar toplamı 180°; 180-(40+60) = 80°."
+  },
+  {
+   "id": "geometri-082",
+   "q": "Bir ayrıtı 7 cm olan küpün hacmi kaç cm³'tür?",
+   "choices": [
+    "21",
+    "294",
+    "343",
+    "49"
+   ],
+   "answer": 2,
+   "explanation": "Hacim = a³ = 7³ = 343 cm³."
+  },
+  {
+   "id": "geometri-083",
+   "q": "Kenar uzunluğu 9 cm olan karenin alanı kaç cm²'dir?",
+   "choices": [
+    "18",
+    "99",
+    "36",
+    "81"
+   ],
+   "answer": 3,
+   "explanation": "Alan = kenar² = 9² = 81 cm²."
+  },
+  {
+   "id": "geometri-084",
+   "q": "Bir üçgenin iki iç açısı 70° ve 30° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "100",
+    "80",
+    "90",
+    "110"
+   ],
+   "answer": 1,
+   "explanation": "İç açılar toplamı 180°; 180-(70+30) = 80°."
+  },
+  {
+   "id": "geometri-085",
+   "q": "Bir üçgenin iki iç açısı 40° ve 70° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "80",
+    "70",
+    "140",
+    "110"
+   ],
+   "answer": 1,
+   "explanation": "İç açılar toplamı 180°; 180-(40+70) = 70°."
+  },
+  {
+   "id": "geometri-086",
+   "q": "Uzun kenarı 17 cm, kısa kenarı 2 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "38",
+    "34",
+    "19",
+    "36"
+   ],
+   "answer": 0,
+   "explanation": "Çevre = 2(17+2) = 38 cm."
+  },
+  {
+   "id": "geometri-087",
+   "q": "Bir ayrıtı 2 cm olan küpün hacmi kaç cm³'tür?",
+   "choices": [
+    "24",
+    "8",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "Hacim = a³ = 2³ = 8 cm³."
+  },
+  {
+   "id": "geometri-088",
+   "q": "Tabanı 8 cm, yüksekliği 3 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "11",
+    "12",
+    "24",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "Alan = (8x3)/2 = 12 cm²."
+  },
+  {
+   "id": "geometri-089",
+   "q": "Doğru açıyı oluşturan iki komşu açıdan biri 120° ise diğeri kaç derecedir?",
+   "choices": [
+    "240",
+    "120",
+    "80",
+    "60"
+   ],
+   "answer": 3,
+   "explanation": "Doğru açı 180°; 180-120 = 60°."
+  },
+  {
+   "id": "geometri-090",
+   "q": "Doğru açıyı oluşturan iki komşu açıdan biri 80° ise diğeri kaç derecedir?",
+   "choices": [
+    "10",
+    "120",
+    "100",
+    "80"
+   ],
+   "answer": 2,
+   "explanation": "Doğru açı 180°; 180-80 = 100°."
+  },
+  {
+   "id": "geometri-091",
+   "q": "Tabanı 17 cm, yüksekliği 4 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "68",
+    "21",
+    "17",
+    "34"
+   ],
+   "answer": 3,
+   "explanation": "Alan = (17x4)/2 = 34 cm²."
+  },
+  {
+   "id": "geometri-092",
+   "q": "Bir ayrıtı 8 cm olan küpün hacmi kaç cm³'tür?",
+   "choices": [
+    "24",
+    "64",
+    "512",
+    "384"
+   ],
+   "answer": 2,
+   "explanation": "Hacim = a³ = 8³ = 512 cm³."
+  },
+  {
+   "id": "geometri-093",
+   "q": "Bir üçgenin iki iç açısı 35° ve 45° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "100",
+    "80",
+    "110",
+    "145"
+   ],
+   "answer": 0,
+   "explanation": "İç açılar toplamı 180°; 180-(35+45) = 100°."
+  },
+  {
+   "id": "geometri-094",
+   "q": "Bir üçgenin iki iç açısı 45° ve 80° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "55",
+    "135",
+    "125",
+    "65"
+   ],
+   "answer": 0,
+   "explanation": "İç açılar toplamı 180°; 180-(45+80) = 55°."
+  },
+  {
+   "id": "geometri-095",
+   "q": "Uzun kenarı 11 cm, kısa kenarı 7 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "29",
+    "18",
+    "77",
+    "36"
+   ],
+   "answer": 3,
+   "explanation": "Çevre = 2(11+7) = 36 cm."
+  },
+  {
+   "id": "geometri-096",
+   "q": "Bir üçgenin iki iç açısı 40° ve 65° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "140",
+    "75",
+    "85",
+    "105"
+   ],
+   "answer": 1,
+   "explanation": "İç açılar toplamı 180°; 180-(40+65) = 75°."
+  },
+  {
+   "id": "geometri-097",
+   "q": "Kenar uzunluğu 3 cm olan karenin alanı kaç cm²'dir?",
+   "choices": [
+    "12",
+    "9",
+    "6",
+    "15"
+   ],
+   "answer": 1,
+   "explanation": "Alan = kenar² = 3² = 9 cm²."
+  },
+  {
+   "id": "geometri-098",
+   "q": "Kenar uzunluğu 13 cm olan karenin alanı kaç cm²'dir?",
+   "choices": [
+    "26",
+    "169",
+    "52",
+    "195"
+   ],
+   "answer": 1,
+   "explanation": "Alan = kenar² = 13² = 169 cm²."
+  },
+  {
+   "id": "geometri-099",
+   "q": "Uzun kenarı 11 cm, kısa kenarı 2 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "22",
+    "26",
+    "24",
+    "13"
+   ],
+   "answer": 1,
+   "explanation": "Çevre = 2(11+2) = 26 cm."
+  },
+  {
+   "id": "geometri-100",
+   "q": "Bir üçgenin iki iç açısı 55° ve 60° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "125",
+    "115",
+    "75",
+    "65"
+   ],
+   "answer": 3,
+   "explanation": "İç açılar toplamı 180°; 180-(55+60) = 65°."
+  },
+  {
+   "id": "geometri-101",
+   "q": "Bir üçgenin iki iç açısı 60° ve 65° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "120",
+    "65",
+    "55",
+    "125"
+   ],
+   "answer": 2,
+   "explanation": "İç açılar toplamı 180°; 180-(60+65) = 55°."
+  },
+  {
+   "id": "geometri-102",
+   "q": "12 kenarlı bir çokgenin iç açıları toplamı kaç derecedir?",
+   "choices": [
+    "360",
+    "1800",
+    "1980",
+    "2160"
+   ],
+   "answer": 1,
+   "explanation": "İç açılar toplamı = (n-2)x180 = (12-2)x180 = 1800°."
+  },
+  {
+   "id": "geometri-103",
+   "q": "8 kenarlı bir çokgenin iç açıları toplamı kaç derecedir?",
+   "choices": [
+    "360",
+    "1260",
+    "1440",
+    "1080"
+   ],
+   "answer": 3,
+   "explanation": "İç açılar toplamı = (n-2)x180 = (8-2)x180 = 1080°."
+  },
+  {
+   "id": "geometri-104",
+   "q": "Dik kenarları 8 cm ve 15 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "15",
+    "19",
+    "23",
+    "17"
+   ],
+   "answer": 3,
+   "explanation": "h² = 8² + 15² = 289 = 17²; h = 17 cm."
+  },
+  {
+   "id": "geometri-105",
+   "q": "Bir üçgenin iki iç açısı 65° ve 60° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "65",
+    "55",
+    "115",
+    "125"
+   ],
+   "answer": 1,
+   "explanation": "İç açılar toplamı 180°; 180-(65+60) = 55°."
+  },
+  {
+   "id": "geometri-106",
+   "q": "Dik kenarları 6 cm ve 8 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "7",
+    "14",
+    "10",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "h² = 6² + 8² = 100 = 10²; h = 10 cm."
+  },
+  {
+   "id": "geometri-107",
+   "q": "Kenar uzunluğu 14 cm olan karenin alanı kaç cm²'dir?",
+   "choices": [
+    "56",
+    "28",
+    "224",
+    "196"
+   ],
+   "answer": 3,
+   "explanation": "Alan = kenar² = 14² = 196 cm²."
+  },
+  {
+   "id": "geometri-108",
+   "q": "Bir üçgenin iki iç açısı 50° ve 30° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "100",
+    "80",
+    "110",
+    "130"
+   ],
+   "answer": 0,
+   "explanation": "İç açılar toplamı 180°; 180-(50+30) = 100°."
+  },
+  {
+   "id": "geometri-109",
+   "q": "Bir üçgenin iki iç açısı 50° ve 70° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "70",
+    "120",
+    "60",
+    "130"
+   ],
+   "answer": 2,
+   "explanation": "İç açılar toplamı 180°; 180-(50+70) = 60°."
+  },
+  {
+   "id": "geometri-110",
+   "q": "Kenar uzunluğu 12 cm olan karenin alanı kaç cm²'dir?",
+   "choices": [
+    "144",
+    "24",
+    "48",
+    "168"
+   ],
+   "answer": 0,
+   "explanation": "Alan = kenar² = 12² = 144 cm²."
+  },
+  {
+   "id": "geometri-111",
+   "q": "Dik kenarları 10 cm ve 24 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "26",
+    "27",
+    "28",
+    "34"
+   ],
+   "answer": 0,
+   "explanation": "h² = 10² + 24² = 676 = 26²; h = 26 cm."
+  },
+  {
+   "id": "geometri-112",
+   "q": "Uzun kenarı 11 cm, kısa kenarı 4 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "26",
+    "30",
+    "15",
+    "44"
+   ],
+   "answer": 1,
+   "explanation": "Çevre = 2(11+4) = 30 cm."
+  },
+  {
+   "id": "geometri-113",
+   "q": "Dik kenarları 7 cm ve 24 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "29",
+    "27",
+    "31",
+    "25"
+   ],
+   "answer": 3,
+   "explanation": "h² = 7² + 24² = 625 = 25²; h = 25 cm."
+  },
+  {
+   "id": "geometri-114",
+   "q": "Kenar uzunluğu 5 cm olan karenin alanı kaç cm²'dir?",
+   "choices": [
+    "10",
+    "25",
+    "35",
+    "20"
+   ],
+   "answer": 1,
+   "explanation": "Alan = kenar² = 5² = 25 cm²."
+  },
+  {
+   "id": "geometri-115",
+   "q": "Tabanı 7 cm, yüksekliği 2 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "7",
+    "14",
+    "3",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "Alan = (7x2)/2 = 7 cm²."
+  },
+  {
+   "id": "geometri-116",
+   "q": "Tabanı 11 cm, yüksekliği 12 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "23",
+    "132",
+    "66",
+    "33"
+   ],
+   "answer": 2,
+   "explanation": "Alan = (11x12)/2 = 66 cm²."
+  },
+  {
+   "id": "geometri-117",
+   "q": "Uzun kenarı 6 cm, kısa kenarı 5 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "11",
+    "17",
+    "22",
+    "30"
+   ],
+   "answer": 2,
+   "explanation": "Çevre = 2(6+5) = 22 cm."
+  },
+  {
+   "id": "geometri-118",
+   "q": "Doğru açıyı oluşturan iki komşu açıdan biri 60° ise diğeri kaç derecedir?",
+   "choices": [
+    "60",
+    "30",
+    "140",
+    "120"
+   ],
+   "answer": 3,
+   "explanation": "Doğru açı 180°; 180-60 = 120°."
+  },
+  {
+   "id": "geometri-119",
+   "q": "Bir üçgenin iki iç açısı 75° ve 70° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "45",
+    "35",
+    "145",
+    "105"
+   ],
+   "answer": 1,
+   "explanation": "İç açılar toplamı 180°; 180-(75+70) = 35°."
+  },
+  {
+   "id": "geometri-120",
+   "q": "Uzun kenarı 7 cm, kısa kenarı 4 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "22",
+    "18",
+    "28",
+    "11"
+   ],
+   "answer": 0,
+   "explanation": "Çevre = 2(7+4) = 22 cm."
+  },
+  {
+   "id": "geometri-121",
+   "q": "Uzun kenarı 16 cm, kısa kenarı 5 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "21",
+    "42",
+    "37",
+    "80"
+   ],
+   "answer": 1,
+   "explanation": "Çevre = 2(16+5) = 42 cm."
+  },
+  {
+   "id": "geometri-122",
+   "q": "Bir üçgenin iki iç açısı 70° ve 55° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "55",
+    "65",
+    "125",
+    "110"
+   ],
+   "answer": 0,
+   "explanation": "İç açılar toplamı 180°; 180-(70+55) = 55°."
+  },
+  {
+   "id": "geometri-123",
+   "q": "Uzun kenarı 15 cm, kısa kenarı 6 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "90",
+    "42",
+    "36",
+    "21"
+   ],
+   "answer": 1,
+   "explanation": "Çevre = 2(15+6) = 42 cm."
+  },
+  {
+   "id": "geometri-124",
+   "q": "Tabanı 14 cm, yüksekliği 7 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "98",
+    "21",
+    "49",
+    "24"
+   ],
+   "answer": 2,
+   "explanation": "Alan = (14x7)/2 = 49 cm²."
+  },
+  {
+   "id": "geometri-125",
+   "q": "Uzun kenarı 8 cm, kısa kenarı 7 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "56",
+    "30",
+    "23",
+    "15"
+   ],
+   "answer": 1,
+   "explanation": "Çevre = 2(8+7) = 30 cm."
+  },
+  {
+   "id": "geometri-126",
+   "q": "Uzun kenarı 14 cm, kısa kenarı 2 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "30",
+    "16",
+    "32",
+    "28"
+   ],
+   "answer": 2,
+   "explanation": "Çevre = 2(14+2) = 32 cm."
+  },
+  {
+   "id": "geometri-127",
+   "q": "Tabanı 6 cm, yüksekliği 11 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "17",
+    "33",
+    "16",
+    "66"
+   ],
+   "answer": 1,
+   "explanation": "Alan = (6x11)/2 = 33 cm²."
+  },
+  {
+   "id": "geometri-128",
+   "q": "Uzun kenarı 5 cm, kısa kenarı 3 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "16",
+    "15",
+    "13",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "Çevre = 2(5+3) = 16 cm."
+  },
+  {
+   "id": "geometri-129",
+   "q": "Bir üçgenin iki iç açısı 80° ve 70° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "30",
+    "150",
+    "100",
+    "40"
+   ],
+   "answer": 0,
+   "explanation": "İç açılar toplamı 180°; 180-(80+70) = 30°."
+  },
+  {
+   "id": "geometri-130",
+   "q": "Tabanı 16 cm, yüksekliği 10 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "160",
+    "40",
+    "26",
+    "80"
+   ],
+   "answer": 3,
+   "explanation": "Alan = (16x10)/2 = 80 cm²."
+  },
+  {
+   "id": "geometri-131",
+   "q": "Uzun kenarı 6 cm, kısa kenarı 4 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "16",
+    "24",
+    "20",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "Çevre = 2(6+4) = 20 cm."
+  },
+  {
+   "id": "geometri-132",
+   "q": "Tabanı 7 cm, yüksekliği 8 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "56",
+    "28",
+    "14",
+    "15"
+   ],
+   "answer": 1,
+   "explanation": "Alan = (7x8)/2 = 28 cm²."
+  },
+  {
+   "id": "geometri-133",
+   "q": "Uzun kenarı 7 cm, kısa kenarı 5 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "12",
+    "24",
+    "35",
+    "19"
+   ],
+   "answer": 1,
+   "explanation": "Çevre = 2(7+5) = 24 cm."
+  },
+  {
+   "id": "geometri-134",
+   "q": "Yarıçapı 5 cm olan çemberin çevresi kaç cm'dir? (π = 3 alınız)",
+   "choices": [
+    "30",
+    "75",
+    "20",
+    "15"
+   ],
+   "answer": 0,
+   "explanation": "Çevre = 2πr = 2x3x5 = 30 cm."
+  },
+  {
+   "id": "geometri-135",
+   "q": "Kenar uzunluğu 10 cm olan karenin alanı kaç cm²'dir?",
+   "choices": [
+    "120",
+    "20",
+    "40",
+    "100"
+   ],
+   "answer": 3,
+   "explanation": "Alan = kenar² = 10² = 100 cm²."
+  },
+  {
+   "id": "geometri-136",
+   "q": "Uzun kenarı 9 cm, kısa kenarı 5 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "45",
+    "14",
+    "23",
+    "28"
+   ],
+   "answer": 3,
+   "explanation": "Çevre = 2(9+5) = 28 cm."
+  },
+  {
+   "id": "geometri-137",
+   "q": "Uzun kenarı 10 cm, kısa kenarı 3 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "30",
+    "23",
+    "13",
+    "26"
+   ],
+   "answer": 3,
+   "explanation": "Çevre = 2(10+3) = 26 cm."
+  },
+  {
+   "id": "geometri-138",
+   "q": "Bir üçgenin iki iç açısı 60° ve 80° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "40",
+    "50",
+    "120",
+    "140"
+   ],
+   "answer": 0,
+   "explanation": "İç açılar toplamı 180°; 180-(60+80) = 40°."
+  },
+  {
+   "id": "geometri-139",
+   "q": "Bir üçgenin iki iç açısı 45° ve 70° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "135",
+    "65",
+    "75",
+    "115"
+   ],
+   "answer": 1,
+   "explanation": "İç açılar toplamı 180°; 180-(45+70) = 65°."
+  },
+  {
+   "id": "geometri-140",
+   "q": "Uzun kenarı 17 cm, kısa kenarı 5 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "39",
+    "44",
+    "22",
+    "85"
+   ],
+   "answer": 1,
+   "explanation": "Çevre = 2(17+5) = 44 cm."
+  },
+  {
+   "id": "geometri-141",
+   "q": "Bir üçgenin iki iç açısı 70° ve 50° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "110",
+    "60",
+    "120",
+    "70"
+   ],
+   "answer": 1,
+   "explanation": "İç açılar toplamı 180°; 180-(70+50) = 60°."
+  },
+  {
+   "id": "geometri-142",
+   "q": "Uzun kenarı 16 cm, kısa kenarı 6 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "22",
+    "96",
+    "38",
+    "44"
+   ],
+   "answer": 3,
+   "explanation": "Çevre = 2(16+6) = 44 cm."
+  },
+  {
+   "id": "geometri-143",
+   "q": "Uzun kenarı 9 cm, kısa kenarı 7 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "25",
+    "63",
+    "32",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "Çevre = 2(9+7) = 32 cm."
+  },
+  {
+   "id": "geometri-144",
+   "q": "Tabanı 8 cm, yüksekliği 10 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "80",
+    "40",
+    "18",
+    "20"
+   ],
+   "answer": 1,
+   "explanation": "Alan = (8x10)/2 = 40 cm²."
+  },
+  {
+   "id": "geometri-145",
+   "q": "Bir üçgenin iki iç açısı 60° ve 70° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "60",
+    "50",
+    "120",
+    "130"
+   ],
+   "answer": 1,
+   "explanation": "İç açılar toplamı 180°; 180-(60+70) = 50°."
+  },
+  {
+   "id": "geometri-146",
+   "q": "Bir üçgenin iki iç açısı 55° ve 30° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "95",
+    "125",
+    "85",
+    "105"
+   ],
+   "answer": 0,
+   "explanation": "İç açılar toplamı 180°; 180-(55+30) = 95°."
+  },
+  {
+   "id": "geometri-147",
+   "q": "Tabanı 8 cm, yüksekliği 13 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "52",
+    "26",
+    "21",
+    "104"
+   ],
+   "answer": 0,
+   "explanation": "Alan = (8x13)/2 = 52 cm²."
+  },
+  {
+   "id": "geometri-148",
+   "q": "Uzun kenarı 17 cm, kısa kenarı 4 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "38",
+    "21",
+    "68",
+    "42"
+   ],
+   "answer": 3,
+   "explanation": "Çevre = 2(17+4) = 42 cm."
+  },
+  {
+   "id": "geometri-149",
+   "q": "Bir üçgenin iki iç açısı 35° ve 50° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "95",
+    "85",
+    "145",
+    "105"
+   ],
+   "answer": 0,
+   "explanation": "İç açılar toplamı 180°; 180-(35+50) = 95°."
+  },
+  {
+   "id": "geometri-150",
+   "q": "Bir üçgenin iki iç açısı 50° ve 60° ise üçüncü açı kaç derecedir?",
+   "choices": [
+    "130",
+    "110",
+    "80",
+    "70"
+   ],
+   "answer": 3,
+   "explanation": "İç açılar toplamı 180°; 180-(50+60) = 70°."
   }
  ]
 }
