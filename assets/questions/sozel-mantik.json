@@ -371,6 +371,726 @@
    ],
    "answer": 1,
    "explanation": "3x + x = 48 ise x = 12."
+  },
+  {
+   "id": "sozel-mantik-032",
+   "q": "Barış, Hakan, Mert ve Onur; doktor, yazılımcı, muhasebeci ve mühendis mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Barış ile Hakan'ın meslekleri doktor ve yazılımcıdır.\n- Barış ile Mert'in meslekleri doktor ve muhasebecidir.\nBuna göre Mert hangi mesleği yapmaktadır?",
+   "choices": [
+    "mühendis",
+    "doktor",
+    "yazılımcı",
+    "muhasebeci"
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-033",
+   "q": "Mert, Canan, Lale, Zeynep ve Deniz bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Mert, Canan'dan önce bitirmiştir.\n- Canan, Deniz'den önce bitirmiştir.\n- Mert, Lale'den hemen sonra bitirmiştir.\n- Lale, Zeynep'ten hemen sonra bitirmiştir.\nBuna göre Canan yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "1.",
+    "2.",
+    "4.",
+    "3."
+   ],
+   "answer": 2,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-034",
+   "q": "Ayşe, Yasin, Onur, Tolga ve Kaan; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Ayşe sunumunu Pazartesi günü yapmıştır.\n- Yasin sunumunu Perşembe günü yapmıştır.\n- Onur sunumunu Cuma günü yapmıştır.\n- Tolga sunumunu Çarşamba günü yapmıştır.\nBuna göre Kaan sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Pazartesi",
+    "Cuma",
+    "Salı",
+    "Perşembe"
+   ],
+   "answer": 2,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-035",
+   "q": "Kaan, Cem, Nazlı ve Ayşe; eczacı, hemşire, diş hekimi ve avukat mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Kaan ile Cem'in meslekleri eczacı ve hemşiredir.\n- Kaan ile Nazlı'ın meslekleri eczacı ve diş hekimidir.\nBuna göre Ayşe hangi mesleği yapmaktadır?",
+   "choices": [
+    "eczacı",
+    "avukat",
+    "diş hekimi",
+    "hemşire"
+   ],
+   "answer": 1,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-036",
+   "q": "Pelin, Burak, Nazlı, Barış ve Ayşe bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Pelin, Ayşe'den önce bitirmiştir.\n- Pelin, Burak'tan hemen sonra bitirmiştir.\n- Burak, Nazlı'dan hemen sonra bitirmiştir.\n- Nazlı, Barış'tan hemen sonra bitirmiştir.\nBuna göre Burak yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "1.",
+    "3.",
+    "5.",
+    "4."
+   ],
+   "answer": 1,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-037",
+   "q": "Cem, Aslı, Fatma, Hale ve Selin; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Cem sunumunu Cuma günü yapmıştır.\n- Aslı sunumunu Perşembe günü yapmıştır.\n- Fatma sunumunu Salı günü yapmıştır.\n- Hale sunumunu Çarşamba günü yapmıştır.\nBuna göre Selin sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Salı",
+    "Pazartesi",
+    "Çarşamba",
+    "Cuma"
+   ],
+   "answer": 1,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-038",
+   "q": "Ece, Burak, Selin ve Barış; eczacı, yazılımcı, diş hekimi ve öğretmen mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Ece ile Burak'ın meslekleri eczacı ve yazılımcıdır.\n- Ece ile Selin'in meslekleri eczacı ve diş hekimidir.\nBuna göre Barış hangi mesleği yapmaktadır?",
+   "choices": [
+    "eczacı",
+    "öğretmen",
+    "yazılımcı",
+    "diş hekimi"
+   ],
+   "answer": 1,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-039",
+   "q": "Kaan, Zeynep, Mert, Gamze ve Lale bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Kaan, Gamze'den önce bitirmiştir.\n- Zeynep, Mert'ten önce bitirmiştir.\n- Mert, Lale'den önce bitirmiştir.\n- Lale, Kaan'dan hemen sonra bitirmiştir.\nBuna göre Gamze yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "4.",
+    "5.",
+    "2.",
+    "3."
+   ],
+   "answer": 1,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-040",
+   "q": "Fatma, Nazlı, Selin, Pelin ve Yasin; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Fatma sunumunu Salı günü yapmıştır.\n- Nazlı sunumunu Pazartesi günü yapmıştır.\n- Selin sunumunu Cuma günü yapmıştır.\n- Pelin sunumunu Çarşamba günü yapmıştır.\nBuna göre Yasin sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Çarşamba",
+    "Pazartesi",
+    "Salı",
+    "Perşembe"
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-041",
+   "q": "Ece, Mert, Burak ve Cem; mimar, hemşire, avukat ve eczacı mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Ece ile Mert'in meslekleri mimar ve hemşiredir.\n- Ece ile Burak'ın meslekleri mimar ve avukatdır.\nBuna göre Cem hangi mesleği yapmaktadır?",
+   "choices": [
+    "hemşire",
+    "avukat",
+    "mimar",
+    "eczacı"
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-042",
+   "q": "Barış, Pelin, Ferhat, Nazlı ve Derya bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Barış, Nazlı'dan önce bitirmiştir.\n- Pelin, Ferhat'tan önce bitirmiştir.\n- Nazlı, Derya'dan önce bitirmiştir.\n- Barış, Ferhat'tan hemen sonra bitirmiştir.\nBuna göre Derya yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "2.",
+    "3.",
+    "4.",
+    "5."
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-043",
+   "q": "Ayşe, Umut, Deniz, Onur ve Hale; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Ayşe sunumunu Salı günü yapmıştır.\n- Umut sunumunu Çarşamba günü yapmıştır.\n- Deniz sunumunu Perşembe günü yapmıştır.\n- Onur sunumunu Pazartesi günü yapmıştır.\nBuna göre Hale sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Cuma",
+    "Çarşamba",
+    "Salı",
+    "Pazartesi"
+   ],
+   "answer": 0,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-044",
+   "q": "Ilgın, Onur, Selin ve Cem; mimar, öğretmen, mühendis ve doktor mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Ilgın ile Onur'un meslekleri mimar ve öğretmendir.\n- Ilgın ile Selin'in meslekleri mimar ve mühendisdir.\nBuna göre Onur hangi mesleği yapmaktadır?",
+   "choices": [
+    "doktor",
+    "öğretmen",
+    "mühendis",
+    "mimar"
+   ],
+   "answer": 1,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-045",
+   "q": "Hakan, Nazlı, Aslı, Barış ve Onur bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Aslı, Barış'tan önce bitirmiştir.\n- Hakan, Nazlı'dan hemen sonra bitirmiştir.\n- Nazlı, Barış'tan hemen sonra bitirmiştir.\n- Aslı, Onur'dan hemen sonra bitirmiştir.\nBuna göre Barış yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "1.",
+    "5.",
+    "3.",
+    "4."
+   ],
+   "answer": 2,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-046",
+   "q": "Selin, Deniz, Rıza, Aslı ve Barış; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Selin sunumunu Pazartesi günü yapmıştır.\n- Deniz sunumunu Cuma günü yapmıştır.\n- Rıza sunumunu Perşembe günü yapmıştır.\n- Aslı sunumunu Çarşamba günü yapmıştır.\nBuna göre Barış sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Cuma",
+    "Çarşamba",
+    "Pazartesi",
+    "Salı"
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-047",
+   "q": "Ece, Umut, Kaan ve Emre; öğretmen, mimar, avukat ve eczacı mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Ece ile Umut'un meslekleri öğretmen ve mimardır.\n- Ece ile Kaan'ın meslekleri öğretmen ve avukatdır.\nBuna göre Emre hangi mesleği yapmaktadır?",
+   "choices": [
+    "öğretmen",
+    "mimar",
+    "eczacı",
+    "avukat"
+   ],
+   "answer": 2,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-048",
+   "q": "Gamze, Ayşe, Yasin, Fatma ve Emre bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Gamze, Ayşe'den önce bitirmiştir.\n- Ayşe, Yasin'den önce bitirmiştir.\n- Yasin, Fatma'dan önce bitirmiştir.\n- Ayşe, Emre'den hemen sonra bitirmiştir.\nBuna göre Yasin yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "3.",
+    "1.",
+    "5.",
+    "4."
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-049",
+   "q": "Işıl, Lale, Zeynep, Hakan ve Derya; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Işıl sunumunu Çarşamba günü yapmıştır.\n- Lale sunumunu Perşembe günü yapmıştır.\n- Zeynep sunumunu Salı günü yapmıştır.\n- Hakan sunumunu Cuma günü yapmıştır.\nBuna göre Derya sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Çarşamba",
+    "Salı",
+    "Perşembe",
+    "Pazartesi"
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-050",
+   "q": "Deniz, Nazlı, Barış ve Ayşe; avukat, mimar, doktor ve hemşire mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Deniz ile Nazlı'ın meslekleri avukat ve mimardır.\n- Deniz ile Barış'ın meslekleri avukat ve doktordur.\nBuna göre Barış hangi mesleği yapmaktadır?",
+   "choices": [
+    "avukat",
+    "mimar",
+    "hemşire",
+    "doktor"
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-051",
+   "q": "Lale, Deniz, Fatma, Canan ve Rıza bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Lale, Deniz'den önce bitirmiştir.\n- Deniz, Fatma'dan önce bitirmiştir.\n- Canan, Rıza'dan önce bitirmiştir.\n- Lale, Rıza'dan hemen sonra bitirmiştir.\nBuna göre Rıza yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "3.",
+    "2.",
+    "5.",
+    "4."
+   ],
+   "answer": 1,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-052",
+   "q": "Onur, Pelin, Ece, Fatma ve Mert; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Onur sunumunu Pazartesi günü yapmıştır.\n- Pelin sunumunu Salı günü yapmıştır.\n- Ece sunumunu Perşembe günü yapmıştır.\n- Fatma sunumunu Cuma günü yapmıştır.\nBuna göre Mert sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Salı",
+    "Çarşamba",
+    "Cuma",
+    "Pazartesi"
+   ],
+   "answer": 1,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-053",
+   "q": "Canan, Rıza, Emre ve Zeynep; doktor, eczacı, mühendis ve hemşire mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Canan ile Rıza'ın meslekleri doktor ve eczacıdır.\n- Canan ile Emre'in meslekleri doktor ve mühendisdir.\nBuna göre Emre hangi mesleği yapmaktadır?",
+   "choices": [
+    "mühendis",
+    "hemşire",
+    "doktor",
+    "eczacı"
+   ],
+   "answer": 0,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-054",
+   "q": "Aslı, Zeynep, Emre, Nazlı ve Hakan bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Zeynep, Emre'den önce bitirmiştir.\n- Emre, Nazlı'dan önce bitirmiştir.\n- Aslı, Nazlı'dan hemen sonra bitirmiştir.\n- Nazlı, Hakan'dan hemen sonra bitirmiştir.\nBuna göre Emre yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "5.",
+    "1.",
+    "2.",
+    "4."
+   ],
+   "answer": 2,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-055",
+   "q": "Zeynep, Fatma, Tolga, Ferhat ve Gamze; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Zeynep sunumunu Çarşamba günü yapmıştır.\n- Fatma sunumunu Perşembe günü yapmıştır.\n- Tolga sunumunu Cuma günü yapmıştır.\n- Ferhat sunumunu Pazartesi günü yapmıştır.\nBuna göre Gamze sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Cuma",
+    "Salı",
+    "Perşembe",
+    "Çarşamba"
+   ],
+   "answer": 1,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-056",
+   "q": "Fatma, Gökhan, Yasin ve Gamze; mimar, öğretmen, muhasebeci ve hemşire mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Fatma ile Gökhan'ın meslekleri mimar ve öğretmendir.\n- Fatma ile Yasin'in meslekleri mimar ve muhasebecidir.\nBuna göre Yasin hangi mesleği yapmaktadır?",
+   "choices": [
+    "mimar",
+    "öğretmen",
+    "hemşire",
+    "muhasebeci"
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-057",
+   "q": "Mert, Aslı, Umut, Rıza ve Ece bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Mert, Aslı'dan önce bitirmiştir.\n- Aslı, Umut'tan önce bitirmiştir.\n- Umut, Rıza'dan önce bitirmiştir.\n- Rıza, Ece'den hemen sonra bitirmiştir.\nBuna göre Umut yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "5.",
+    "1.",
+    "3.",
+    "4."
+   ],
+   "answer": 2,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-058",
+   "q": "Aslı, Ece, Emre, Ilgın ve Hakan; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Aslı sunumunu Perşembe günü yapmıştır.\n- Ece sunumunu Salı günü yapmıştır.\n- Emre sunumunu Çarşamba günü yapmıştır.\n- Ilgın sunumunu Cuma günü yapmıştır.\nBuna göre Hakan sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Salı",
+    "Perşembe",
+    "Cuma",
+    "Pazartesi"
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-059",
+   "q": "Işıl, Kaan, Derya ve Zeynep; avukat, muhasebeci, hemşire ve yazılımcı mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Işıl ile Kaan'ın meslekleri avukat ve muhasebecidir.\n- Işıl ile Derya'ın meslekleri avukat ve hemşiredir.\nBuna göre Derya hangi mesleği yapmaktadır?",
+   "choices": [
+    "yazılımcı",
+    "hemşire",
+    "avukat",
+    "muhasebeci"
+   ],
+   "answer": 1,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-060",
+   "q": "Mert, Nazlı, Zeynep, Kaan ve Gamze bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Mert, Zeynep'ten önce bitirmiştir.\n- Nazlı, Kaan'dan önce bitirmiştir.\n- Zeynep, Gamze'den önce bitirmiştir.\n- Kaan, Mert'ten hemen sonra bitirmiştir.\nBuna göre Zeynep yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "2.",
+    "1.",
+    "5.",
+    "4."
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-061",
+   "q": "Pelin, Zeynep, Barış, Emre ve Ece; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Pelin sunumunu Cuma günü yapmıştır.\n- Zeynep sunumunu Perşembe günü yapmıştır.\n- Barış sunumunu Pazartesi günü yapmıştır.\n- Emre sunumunu Çarşamba günü yapmıştır.\nBuna göre Ece sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Salı",
+    "Pazartesi",
+    "Perşembe",
+    "Cuma"
+   ],
+   "answer": 0,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-062",
+   "q": "Ayşe, Derya, Selin ve Hale; doktor, hemşire, mühendis ve öğretmen mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Ayşe ile Derya'ın meslekleri doktor ve hemşiredir.\n- Ayşe ile Selin'in meslekleri doktor ve mühendisdir.\nBuna göre Derya hangi mesleği yapmaktadır?",
+   "choices": [
+    "mühendis",
+    "hemşire",
+    "doktor",
+    "öğretmen"
+   ],
+   "answer": 1,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-063",
+   "q": "Selin, Derya, Kaan, Nazlı ve Mert bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Selin, Derya'dan önce bitirmiştir.\n- Derya, Kaan'dan önce bitirmiştir.\n- Selin, Nazlı'dan hemen sonra bitirmiştir.\n- Kaan, Mert'ten hemen sonra bitirmiştir.\nBuna göre Nazlı yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "5.",
+    "1.",
+    "3.",
+    "2."
+   ],
+   "answer": 1,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-064",
+   "q": "Ece, Aslı, Selin, Emre ve Zeynep; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Ece sunumunu Cuma günü yapmıştır.\n- Aslı sunumunu Çarşamba günü yapmıştır.\n- Selin sunumunu Salı günü yapmıştır.\n- Emre sunumunu Pazartesi günü yapmıştır.\nBuna göre Zeynep sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Salı",
+    "Cuma",
+    "Pazartesi",
+    "Perşembe"
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-065",
+   "q": "Gamze, Yasin, Ece ve Umut; doktor, mimar, öğretmen ve yazılımcı mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Gamze ile Yasin'in meslekleri doktor ve mimardır.\n- Gamze ile Ece'in meslekleri doktor ve öğretmendir.\nBuna göre Yasin hangi mesleği yapmaktadır?",
+   "choices": [
+    "doktor",
+    "yazılımcı",
+    "öğretmen",
+    "mimar"
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-066",
+   "q": "Rıza, Pelin, Ilgın, Derya ve Ece bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Rıza, Pelin'den önce bitirmiştir.\n- Derya, Ece'den önce bitirmiştir.\n- Rıza, Ilgın'dan hemen sonra bitirmiştir.\n- Ilgın, Ece'den hemen sonra bitirmiştir.\nBuna göre Rıza yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "4.",
+    "2.",
+    "5.",
+    "1."
+   ],
+   "answer": 0,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-067",
+   "q": "Pelin, Kaan, Ayşe, Nazlı ve Hale; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Pelin sunumunu Pazartesi günü yapmıştır.\n- Kaan sunumunu Salı günü yapmıştır.\n- Ayşe sunumunu Cuma günü yapmıştır.\n- Nazlı sunumunu Çarşamba günü yapmıştır.\nBuna göre Hale sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Perşembe",
+    "Salı",
+    "Pazartesi",
+    "Çarşamba"
+   ],
+   "answer": 0,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-068",
+   "q": "Işıl, Mert, Umut ve Derya; öğretmen, eczacı, muhasebeci ve mimar mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Işıl ile Mert'in meslekleri öğretmen ve eczacıdır.\n- Işıl ile Umut'un meslekleri öğretmen ve muhasebecidir.\nBuna göre Umut hangi mesleği yapmaktadır?",
+   "choices": [
+    "eczacı",
+    "muhasebeci",
+    "öğretmen",
+    "mimar"
+   ],
+   "answer": 1,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-069",
+   "q": "Hakan, Hale, Ilgın, Ferhat ve Kaan bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Hakan, Hale'den önce bitirmiştir.\n- Hale, Kaan'dan önce bitirmiştir.\n- Ilgın, Ferhat'tan önce bitirmiştir.\n- Hakan, Ferhat'tan hemen sonra bitirmiştir.\nBuna göre Hale yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "5.",
+    "3.",
+    "4.",
+    "1."
+   ],
+   "answer": 2,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-070",
+   "q": "Nazlı, Kaan, Fatma, Ferhat ve Mert; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Nazlı sunumunu Salı günü yapmıştır.\n- Kaan sunumunu Cuma günü yapmıştır.\n- Fatma sunumunu Çarşamba günü yapmıştır.\n- Ferhat sunumunu Pazartesi günü yapmıştır.\nBuna göre Mert sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Perşembe",
+    "Pazartesi",
+    "Çarşamba",
+    "Salı"
+   ],
+   "answer": 0,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-071",
+   "q": "Yasin, Hakan, Selin ve Rıza; yazılımcı, hemşire, öğretmen ve diş hekimi mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Yasin ile Hakan'ın meslekleri yazılımcı ve hemşiredir.\n- Yasin ile Selin'in meslekleri yazılımcı ve öğretmendir.\nBuna göre Selin hangi mesleği yapmaktadır?",
+   "choices": [
+    "hemşire",
+    "yazılımcı",
+    "diş hekimi",
+    "öğretmen"
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-072",
+   "q": "Pelin, Gökhan, Işıl, Rıza ve Lale bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Pelin, Işıl'dan önce bitirmiştir.\n- Gökhan, Lale'den önce bitirmiştir.\n- Işıl, Rıza'dan önce bitirmiştir.\n- Pelin, Lale'den hemen sonra bitirmiştir.\nBuna göre Lale yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "5.",
+    "4.",
+    "2.",
+    "1."
+   ],
+   "answer": 2,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-073",
+   "q": "Hakan, Derya, Cem, Ece ve Deniz; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Hakan sunumunu Salı günü yapmıştır.\n- Derya sunumunu Pazartesi günü yapmıştır.\n- Cem sunumunu Çarşamba günü yapmıştır.\n- Ece sunumunu Cuma günü yapmıştır.\nBuna göre Deniz sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Perşembe",
+    "Pazartesi",
+    "Çarşamba",
+    "Cuma"
+   ],
+   "answer": 0,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-074",
+   "q": "Lale, Kaan, Rıza ve Canan; öğretmen, yazılımcı, muhasebeci ve diş hekimi mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Lale ile Kaan'ın meslekleri öğretmen ve yazılımcıdır.\n- Lale ile Rıza'ın meslekleri öğretmen ve muhasebecidir.\nBuna göre Kaan hangi mesleği yapmaktadır?",
+   "choices": [
+    "yazılımcı",
+    "muhasebeci",
+    "diş hekimi",
+    "öğretmen"
+   ],
+   "answer": 0,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-075",
+   "q": "Gamze, Pelin, Yasin, Cem ve Tolga bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Gamze, Pelin'den önce bitirmiştir.\n- Yasin, Cem'den önce bitirmiştir.\n- Gamze, Cem'den hemen sonra bitirmiştir.\n- Cem, Tolga'dan hemen sonra bitirmiştir.\nBuna göre Tolga yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "4.",
+    "1.",
+    "2.",
+    "3."
+   ],
+   "answer": 2,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-076",
+   "q": "Işıl, Mert, Lale, Deniz ve Hale; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Işıl sunumunu Salı günü yapmıştır.\n- Mert sunumunu Perşembe günü yapmıştır.\n- Lale sunumunu Cuma günü yapmıştır.\n- Deniz sunumunu Çarşamba günü yapmıştır.\nBuna göre Hale sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Çarşamba",
+    "Perşembe",
+    "Pazartesi",
+    "Salı"
+   ],
+   "answer": 2,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-077",
+   "q": "Mert, Pelin, Barış ve Burak; öğretmen, muhasebeci, avukat ve yazılımcı mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Mert ile Pelin'in meslekleri öğretmen ve muhasebecidir.\n- Mert ile Barış'ın meslekleri öğretmen ve avukatdır.\nBuna göre Pelin hangi mesleği yapmaktadır?",
+   "choices": [
+    "muhasebeci",
+    "öğretmen",
+    "avukat",
+    "yazılımcı"
+   ],
+   "answer": 0,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-078",
+   "q": "Mert, Hale, Yasin, Pelin ve Derya bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Hale, Yasin'den önce bitirmiştir.\n- Yasin, Pelin'den önce bitirmiştir.\n- Mert, Pelin'den hemen sonra bitirmiştir.\n- Hale, Derya'dan hemen sonra bitirmiştir.\nBuna göre Hale yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "2.",
+    "1.",
+    "4.",
+    "3."
+   ],
+   "answer": 0,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-079",
+   "q": "Ayşe, Barış, Derya, Emre ve Işıl; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Ayşe sunumunu Pazartesi günü yapmıştır.\n- Barış sunumunu Çarşamba günü yapmıştır.\n- Derya sunumunu Salı günü yapmıştır.\n- Emre sunumunu Perşembe günü yapmıştır.\nBuna göre Işıl sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Perşembe",
+    "Salı",
+    "Pazartesi",
+    "Cuma"
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-080",
+   "q": "Lale, Ayşe, Ilgın ve Kaan; avukat, eczacı, hemşire ve doktor mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Lale ile Ayşe'in meslekleri avukat ve eczacıdır.\n- Lale ile Ilgın'ın meslekleri avukat ve hemşiredir.\nBuna göre Ilgın hangi mesleği yapmaktadır?",
+   "choices": [
+    "eczacı",
+    "hemşire",
+    "doktor",
+    "avukat"
+   ],
+   "answer": 1,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-081",
+   "q": "Emre, Aslı, Rıza, Lale ve Ferhat bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Emre, Aslı'dan önce bitirmiştir.\n- Lale, Ferhat'tan önce bitirmiştir.\n- Aslı, Rıza'dan hemen sonra bitirmiştir.\n- Ferhat, Emre'den hemen sonra bitirmiştir.\nBuna göre Aslı yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "2.",
+    "4.",
+    "5.",
+    "1."
+   ],
+   "answer": 2,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-082",
+   "q": "Gökhan, Zeynep, Yasin, Lale ve Aslı; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Gökhan sunumunu Pazartesi günü yapmıştır.\n- Zeynep sunumunu Çarşamba günü yapmıştır.\n- Yasin sunumunu Perşembe günü yapmıştır.\n- Lale sunumunu Cuma günü yapmıştır.\nBuna göre Aslı sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Salı",
+    "Çarşamba",
+    "Pazartesi",
+    "Cuma"
+   ],
+   "answer": 0,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-083",
+   "q": "Fatma, Ece, Hale ve Selin; muhasebeci, doktor, öğretmen ve mühendis mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Fatma ile Ece'in meslekleri muhasebeci ve doktordur.\n- Fatma ile Hale'in meslekleri muhasebeci ve öğretmendir.\nBuna göre Ece hangi mesleği yapmaktadır?",
+   "choices": [
+    "doktor",
+    "mühendis",
+    "öğretmen",
+    "muhasebeci"
+   ],
+   "answer": 0,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-084",
+   "q": "Umut, Rıza, Lale, Hakan ve Hale bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Umut, Rıza'dan önce bitirmiştir.\n- Rıza, Hakan'dan önce bitirmiştir.\n- Rıza, Lale'den hemen sonra bitirmiştir.\n- Hakan, Hale'den hemen sonra bitirmiştir.\nBuna göre Hale yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "4.",
+    "1.",
+    "5.",
+    "2."
+   ],
+   "answer": 0,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-085",
+   "q": "Gamze, Onur, Deniz, Gökhan ve Ferhat; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Gamze sunumunu Perşembe günü yapmıştır.\n- Onur sunumunu Salı günü yapmıştır.\n- Deniz sunumunu Çarşamba günü yapmıştır.\n- Gökhan sunumunu Cuma günü yapmıştır.\nBuna göre Ferhat sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Salı",
+    "Çarşamba",
+    "Cuma",
+    "Pazartesi"
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-086",
+   "q": "Umut, Lale, Fatma ve Zeynep; öğretmen, eczacı, mimar ve yazılımcı mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Umut ile Lale'in meslekleri öğretmen ve eczacıdır.\n- Umut ile Fatma'ın meslekleri öğretmen ve mimardır.\nBuna göre Lale hangi mesleği yapmaktadır?",
+   "choices": [
+    "yazılımcı",
+    "mimar",
+    "eczacı",
+    "öğretmen"
+   ],
+   "answer": 2,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-087",
+   "q": "Tolga, Ece, Zeynep, Pelin ve Selin bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Tolga, Selin'den önce bitirmiştir.\n- Zeynep, Pelin'den önce bitirmiştir.\n- Tolga, Ece'den hemen sonra bitirmiştir.\n- Ece, Pelin'den hemen sonra bitirmiştir.\nBuna göre Zeynep yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "1.",
+    "5.",
+    "3.",
+    "2."
+   ],
+   "answer": 0,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-088",
+   "q": "Kaan, Derya, Emre, Hakan ve Rıza; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Kaan sunumunu Cuma günü yapmıştır.\n- Derya sunumunu Salı günü yapmıştır.\n- Emre sunumunu Perşembe günü yapmıştır.\n- Hakan sunumunu Çarşamba günü yapmıştır.\nBuna göre Rıza sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Salı",
+    "Pazartesi",
+    "Çarşamba",
+    "Perşembe"
+   ],
+   "answer": 1,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-089",
+   "q": "Aslı, Fatma, Mert ve Zeynep; diş hekimi, öğretmen, yazılımcı ve avukat mesleklerinden birini yapmaktadır. Herkesin mesleği farklıdır.\n- Aslı ile Fatma'ın meslekleri diş hekimi ve öğretmendir.\n- Aslı ile Mert'in meslekleri diş hekimi ve yazılımcıdır.\nBuna göre Mert hangi mesleği yapmaktadır?",
+   "choices": [
+    "öğretmen",
+    "diş hekimi",
+    "yazılımcı",
+    "avukat"
+   ],
+   "answer": 2,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-090",
+   "q": "Hakan, Burak, Pelin, Canan ve Aslı bir koşu yarışına katılmış ve hepsi farklı sırada bitirmiştir.\n- Burak, Pelin'den önce bitirmiştir.\n- Hakan, Pelin'den hemen sonra bitirmiştir.\n- Pelin, Aslı'dan hemen sonra bitirmiştir.\n- Canan, Burak'tan hemen sonra bitirmiştir.\nBuna göre Burak yarışı kaçıncı sırada bitirmiştir?",
+   "choices": [
+    "1.",
+    "5.",
+    "2.",
+    "4."
+   ],
+   "answer": 0,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+  },
+  {
+   "id": "sozel-mantik-091",
+   "q": "Barış, Tolga, Ilgın, Canan ve Zeynep; pazartesiden cumaya kadar her biri farklı bir günde seminer sunmuştur.\n- Barış sunumunu Pazartesi günü yapmıştır.\n- Tolga sunumunu Perşembe günü yapmıştır.\n- Ilgın sunumunu Çarşamba günü yapmıştır.\n- Canan sunumunu Salı günü yapmıştır.\nBuna göre Zeynep sunumunu hangi gün yapmıştır?",
+   "choices": [
+    "Salı",
+    "Çarşamba",
+    "Pazartesi",
+    "Cuma"
+   ],
+   "answer": 3,
+   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
   }
  ]
 }
