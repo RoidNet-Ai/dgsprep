@@ -18,7 +18,7 @@ class SettingsPage extends StatelessWidget {
         children: [
           Card(
             child: ListTile(
-              leading: const Icon(Icons.translate, color: kBlue),
+              leading: const Icon(Icons.translate, color: kOrange),
               title: Text(S.t('language')),
               subtitle: Text(S.t('currentLanguage')),
               trailing: FilledButton.tonal(
@@ -29,7 +29,7 @@ class SettingsPage extends StatelessWidget {
           ),
           Card(
             child: ListTile(
-              leading: const Icon(Icons.workspace_premium, color: kBlue),
+              leading: const Icon(Icons.workspace_premium, color: kOrange),
               title: Text(S.t('getPro')),
               trailing: const Icon(Icons.chevron_right),
               onTap: () => Navigator.of(context).push(

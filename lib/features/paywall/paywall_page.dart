@@ -31,7 +31,7 @@ class _PaywallPageState extends State<PaywallPage> {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          const Icon(Icons.workspace_premium, size: 72, color: kBlue),
+          const Icon(Icons.workspace_premium, size: 72, color: kOrange),
           const SizedBox(height: 12),
           Text(S.t('proTitle'),
               textAlign: TextAlign.center,

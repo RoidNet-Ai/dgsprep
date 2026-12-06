@@ -4,7 +4,7 @@ import 'features/home/home_page.dart';
 import 'features/settings/settings_page.dart';
 import 'l10n/strings.dart';
 
-const kBlue = Color(0xFF1565C0);
+const kOrange = Color(0xFFBF360C);
 const kPaper = Color(0xFFFAF6FC);
 
 class LetPrepApp extends StatefulWidget {
@@ -45,10 +45,10 @@ class LetPrepAppState extends State<LetPrepApp> {
       theme: ThemeData(
         useMaterial3: true,
         fontFamilyFallback: const ['NotoSansArabic'],
-        colorScheme: ColorScheme.fromSeed(seedColor: kBlue),
+        colorScheme: ColorScheme.fromSeed(seedColor: kOrange),
         scaffoldBackgroundColor: kPaper,
         appBarTheme: const AppBarTheme(
-          backgroundColor: kBlue,
+          backgroundColor: kOrange,
           foregroundColor: Colors.white,
         ),
       ),

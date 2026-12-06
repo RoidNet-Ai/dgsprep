@@ -114,8 +114,8 @@ class _MockExamPageState extends State<MockExamPage> {
         children: [
           LinearProgressIndicator(
             value: (_index + 1) / widget.questions.length,
-            color: kBlue,
-            backgroundColor: kBlue.withValues(alpha: 0.12),
+            color: kOrange,
+            backgroundColor: kOrange.withValues(alpha: 0.12),
           ),
           const SizedBox(height: 8),
           Text(

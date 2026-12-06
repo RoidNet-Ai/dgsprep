@@ -122,16 +122,16 @@ class _HomePageState extends State<HomePage> {
                   padding: const EdgeInsets.all(16),
                   children: [
                     Card(
-                      color: kBlue.withValues(alpha: 0.08),
+                      color: kOrange.withValues(alpha: 0.08),
                       child: ListTile(
-                        leading: const Icon(Icons.timer, color: kBlue),
+                        leading: const Icon(Icons.timer, color: kOrange),
                         title: Text(S.t('mockExam')),
                         subtitle: Text(S.t('mockDesc')),
                         trailing: _isPro
                             ? ((_best['mock'] ?? -1) >= 0
                                 ? Text('${S.t('best')}: ${_best['mock']}%')
                                 : const Icon(Icons.chevron_right))
-                            : const Icon(Icons.lock_outline, color: kBlue),
+                            : const Icon(Icons.lock_outline, color: kOrange),
                         onTap: _startMock,
                       ),
                     ),
@@ -139,7 +139,7 @@ class _HomePageState extends State<HomePage> {
                     for (final s in subs)
                       Card(
                         child: ListTile(
-                          leading: Icon(_icon(s.icon), color: kBlue),
+                          leading: Icon(_icon(s.icon), color: kOrange),
                           title: Row(
                             children: [
                               Flexible(child: Text(S.t(s.titleKey))),
@@ -167,7 +167,7 @@ class _HomePageState extends State<HomePage> {
                               ? Text('${S.t('best')}: ${_best[s.id]}%')
                               : (!_isPro && !kFreeBanks.contains(s.id)
                                   ? const Icon(Icons.lock_outline,
-                                      color: kBlue)
+                                      color: kOrange)
                                   : const Icon(Icons.chevron_right)),
                           onTap: () => _startBank(s),
                         ),
