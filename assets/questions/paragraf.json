@@ -371,6 +371,1434 @@
    ],
    "answer": 1,
    "explanation": "Parça, övgüyü paylaşan lideri erdemli sayıyor."
+  },
+  {
+   "id": "paragraf-032",
+   "q": "Okuma alışkanlığı küçük yaşta kazanılır. Ailede kitap okuyan birini gören çocuk, kitabı hayatın doğal bir parçası sayar. Okul öncesi dönemde kitapla tanışan çocukların kelime dağarcığı, yaşıtlarına göre daha zengin olur.\nBu parçada asıl vurgulanan düşünce nedir?",
+   "choices": [
+    "Kelime dağarcığının yaşla birlikte kendiliğinden geliştiği",
+    "Çocukların televizyondan çok kitaba ilgi duyduğu",
+    "Okuma alışkanlığının temelinin ailede ve erken yaşta atıldığı",
+    "Kitap okumanın yalnızca okulda kazanılabileceği"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-033",
+   "q": "Okuma alışkanlığı küçük yaşta kazanılır. Ailede kitap okuyan birini gören çocuk, kitabı hayatın doğal bir parçası sayar. Okul öncesi dönemde kitapla tanışan çocukların kelime dağarcığı, yaşıtlarına göre daha zengin olur.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Okuma alışkanlığının temelinin ailede ve erken yaşta atıldığı",
+    "Kelime dağarcığının yaşla birlikte kendiliğinden geliştiği",
+    "Çocukların televizyondan çok kitaba ilgi duyduğu",
+    "Kitap okumanın yalnızca okulda kazanılabileceği"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-034",
+   "q": "Kitap okuma alışkanlığının temeli çocukluk çağında atılır. Evde okuyan yetişkinleri örnek alan çocuk, kitaba yabancılık çekmez. Erken yaşta kitapla buluşan çocukların söz varlığı da akranlarından ileride olur.\nBu parçada asıl vurgulanan düşünce nedir?",
+   "choices": [
+    "Kelime dağarcığının yaşla birlikte kendiliğinden geliştiği",
+    "Okuma alışkanlığının temelinin ailede ve erken yaşta atıldığı",
+    "Kitap okumanın yalnızca okulda kazanılabileceği",
+    "Çocukların televizyondan çok kitaba ilgi duyduğu"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-035",
+   "q": "Kitap okuma alışkanlığının temeli çocukluk çağında atılır. Evde okuyan yetişkinleri örnek alan çocuk, kitaba yabancılık çekmez. Erken yaşta kitapla buluşan çocukların söz varlığı da akranlarından ileride olur.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Çocukların televizyondan çok kitaba ilgi duyduğu",
+    "Kitap okumanın yalnızca okulda kazanılabileceği",
+    "Kelime dağarcığının yaşla birlikte kendiliğinden geliştiği",
+    "Okuma alışkanlığının temelinin ailede ve erken yaşta atıldığı"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-036",
+   "q": "Büyük şehirlerde toplu taşımanın yaygınlaşması, trafik sorununun çözümünde en etkili yoldur. Özel araç kullanımı azaldıkça hem hava kirliliği hem de yollarda geçirilen süre kısalır. Bunun için toplu taşımanın konforlu ve güvenilir olması gerekir.\nBu parçaya göre trafik sorununun çözümünde belirleyici olan nedir?",
+   "choices": [
+    "Yeni yol ve köprülerin hızla inşa edilmesi",
+    "Toplu taşımanın konforlu ve güvenilir hâle getirilmesi",
+    "Şehir merkezlerine araç girişinin tümüyle yasaklanması",
+    "Özel araç sahiplerine yüksek vergiler uygulanması"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-037",
+   "q": "Büyük şehirlerde toplu taşımanın yaygınlaşması, trafik sorununun çözümünde en etkili yoldur. Özel araç kullanımı azaldıkça hem hava kirliliği hem de yollarda geçirilen süre kısalır. Bunun için toplu taşımanın konforlu ve güvenilir olması gerekir.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Özel araç sahiplerine yüksek vergiler uygulanması",
+    "Yeni yol ve köprülerin hızla inşa edilmesi",
+    "Şehir merkezlerine araç girişinin tümüyle yasaklanması",
+    "Toplu taşımanın konforlu ve güvenilir hâle getirilmesi"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-038",
+   "q": "Kentlerdeki trafik sıkışıklığının çaresi, toplu taşıma ağının genişletilmesidir. Özel otomobil tercihi azaldığında hava kirliliği de yol süresi de düşer. Ancak bunun yolu, toplu taşımayı rahat ve dakik kılmaktan geçer.\nBu parçaya göre trafik sorununun çözümünde belirleyici olan nedir?",
+   "choices": [
+    "Şehir merkezlerine araç girişinin tümüyle yasaklanması",
+    "Toplu taşımanın konforlu ve güvenilir hâle getirilmesi",
+    "Özel araç sahiplerine yüksek vergiler uygulanması",
+    "Yeni yol ve köprülerin hızla inşa edilmesi"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-039",
+   "q": "Kentlerdeki trafik sıkışıklığının çaresi, toplu taşıma ağının genişletilmesidir. Özel otomobil tercihi azaldığında hava kirliliği de yol süresi de düşer. Ancak bunun yolu, toplu taşımayı rahat ve dakik kılmaktan geçer.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Yeni yol ve köprülerin hızla inşa edilmesi",
+    "Şehir merkezlerine araç girişinin tümüyle yasaklanması",
+    "Toplu taşımanın konforlu ve güvenilir hâle getirilmesi",
+    "Özel araç sahiplerine yüksek vergiler uygulanması"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-040",
+   "q": "Sanat, toplumun aynasıdır derler. Bir dönemin resmine, müziğine, edebiyatına baktığımızda o dönemin kaygılarını, umutlarını ve değerlerini okuyabiliriz. Bu yüzden sanat tarihi, aynı zamanda bir toplum tarihi çalışmasıdır.\nBu parçada sanat tarihinin hangi yönüne dikkat çekilmektedir?",
+   "choices": [
+    "Toplumların değer yargılarını ve ruh hâlini yansıtan bir kaynak oluşuna",
+    "Yalnızca ünlü sanatçıların hayatını inceleyen bir alan oluşuna",
+    "Eserlerin maddi değerini belirleyen bir ölçüt sunmasına",
+    "Teknik ayrıntılarla ilgilenen dar bir uzmanlık dalı olmasına"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-041",
+   "q": "Sanat, toplumun aynasıdır derler. Bir dönemin resmine, müziğine, edebiyatına baktığımızda o dönemin kaygılarını, umutlarını ve değerlerini okuyabiliriz. Bu yüzden sanat tarihi, aynı zamanda bir toplum tarihi çalışmasıdır.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Toplumların değer yargılarını ve ruh hâlini yansıtan bir kaynak oluşuna",
+    "Eserlerin maddi değerini belirleyen bir ölçüt sunmasına",
+    "Yalnızca ünlü sanatçıların hayatını inceleyen bir alan oluşuna",
+    "Teknik ayrıntılarla ilgilenen dar bir uzmanlık dalı olmasına"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-042",
+   "q": "Sanat eserleri, üretildikleri çağın ruhunu taşır. Dönemin tablolarına, şarkılarına, romanlarına bakanlar; o günün insanının derdini, hayalini ve dünya görüşünü anlar. Sanat tarihi bu yönüyle toplum tarihinden ayrı düşünülemez.\nBu parçada sanat tarihinin hangi yönüne dikkat çekilmektedir?",
+   "choices": [
+    "Toplumların değer yargılarını ve ruh hâlini yansıtan bir kaynak oluşuna",
+    "Teknik ayrıntılarla ilgilenen dar bir uzmanlık dalı olmasına",
+    "Eserlerin maddi değerini belirleyen bir ölçüt sunmasına",
+    "Yalnızca ünlü sanatçıların hayatını inceleyen bir alan oluşuna"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-043",
+   "q": "Sanat eserleri, üretildikleri çağın ruhunu taşır. Dönemin tablolarına, şarkılarına, romanlarına bakanlar; o günün insanının derdini, hayalini ve dünya görüşünü anlar. Sanat tarihi bu yönüyle toplum tarihinden ayrı düşünülemez.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Toplumların değer yargılarını ve ruh hâlini yansıtan bir kaynak oluşuna",
+    "Yalnızca ünlü sanatçıların hayatını inceleyen bir alan oluşuna",
+    "Teknik ayrıntılarla ilgilenen dar bir uzmanlık dalı olmasına",
+    "Eserlerin maddi değerini belirleyen bir ölçüt sunmasına"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-044",
+   "q": "Uyku, öğrenmenin görünmez ortağıdır. Gün içinde öğrenilen bilgiler, uyku sırasında beynin bellek süzgecinden geçerek kalıcı hâle gelir. Sınav öncesi uykudan keserek çalışmak, çoğu zaman öğrenmeyi güçlendirmek yerine zayıflatır.\nBu parçada uykunun hangi işlevi üzerinde durulmaktadır?",
+   "choices": [
+    "Gün boyu yorulan kasların dinlenmesine olanak vermesi",
+    "Bağışıklık sistemini hastalıklara karşı güçlendirmesi",
+    "Rüya görme yoluyla hayal gücünü geliştirmesi",
+    "Öğrenilen bilgilerin kalıcı belleğe yerleşmesini sağlaması"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-045",
+   "q": "Uyku, öğrenmenin görünmez ortağıdır. Gün içinde öğrenilen bilgiler, uyku sırasında beynin bellek süzgecinden geçerek kalıcı hâle gelir. Sınav öncesi uykudan keserek çalışmak, çoğu zaman öğrenmeyi güçlendirmek yerine zayıflatır.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Gün boyu yorulan kasların dinlenmesine olanak vermesi",
+    "Bağışıklık sistemini hastalıklara karşı güçlendirmesi",
+    "Rüya görme yoluyla hayal gücünü geliştirmesi",
+    "Öğrenilen bilgilerin kalıcı belleğe yerleşmesini sağlaması"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-046",
+   "q": "Öğrenme ile uyku arasında sıkı bir bağ vardır. Beyin, gündüz edinilen bilgiyi uykuda işler ve kalıcı belleğe taşır. Bu yüzden sınav arifesinde uykusuz kalmak, sanılanın aksine öğrenmeye yarar sağlamaz, zarar verir.\nBu parçada uykunun hangi işlevi üzerinde durulmaktadır?",
+   "choices": [
+    "Gün boyu yorulan kasların dinlenmesine olanak vermesi",
+    "Rüya görme yoluyla hayal gücünü geliştirmesi",
+    "Bağışıklık sistemini hastalıklara karşı güçlendirmesi",
+    "Öğrenilen bilgilerin kalıcı belleğe yerleşmesini sağlaması"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-047",
+   "q": "Öğrenme ile uyku arasında sıkı bir bağ vardır. Beyin, gündüz edinilen bilgiyi uykuda işler ve kalıcı belleğe taşır. Bu yüzden sınav arifesinde uykusuz kalmak, sanılanın aksine öğrenmeye yarar sağlamaz, zarar verir.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Gün boyu yorulan kasların dinlenmesine olanak vermesi",
+    "Bağışıklık sistemini hastalıklara karşı güçlendirmesi",
+    "Öğrenilen bilgilerin kalıcı belleğe yerleşmesini sağlaması",
+    "Rüya görme yoluyla hayal gücünü geliştirmesi"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-048",
+   "q": "Türkçede yabancı kelimelerin kullanımı son yıllarda arttı. Kimi yazarlar bunu dilin zenginleşmesi sayarken kimileri dilin öz benliğini yitirmesi olarak görüyor. Asıl sorun, karşılığı varken yabancı sözcüğü tercih etme alışkanlığıdır.\nBu parçada asıl eleştirilen nedir?",
+   "choices": [
+    "Türkçe karşılığı bulunan kavramlar için yabancı sözcük seçilmesi",
+    "Yabancı kelimelerin dile hiç girmemiş olması gerektiği düşüncesi",
+    "Dilin tarih boyunca hiç değişmeden kaldığı yanılgısı",
+    "Gençlerin eski eserleri okumaması"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-049",
+   "q": "Türkçede yabancı kelimelerin kullanımı son yıllarda arttı. Kimi yazarlar bunu dilin zenginleşmesi sayarken kimileri dilin öz benliğini yitirmesi olarak görüyor. Asıl sorun, karşılığı varken yabancı sözcüğü tercih etme alışkanlığıdır.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Yabancı kelimelerin dile hiç girmemiş olması gerektiği düşüncesi",
+    "Dilin tarih boyunca hiç değişmeden kaldığı yanılgısı",
+    "Gençlerin eski eserleri okumaması",
+    "Türkçe karşılığı bulunan kavramlar için yabancı sözcük seçilmesi"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-050",
+   "q": "Dilimizde yabancı sözcük kullanımı giderek yaygınlaşıyor. Bir kesim bunu zenginlik sayarken bir kesim dilin kimliğinin aşınması olarak değerlendiriyor. Esas mesele ise Türkçe karşılığı dururken yabancısını seçme eğilimidir.\nBu parçada asıl eleştirilen nedir?",
+   "choices": [
+    "Yabancı kelimelerin dile hiç girmemiş olması gerektiği düşüncesi",
+    "Türkçe karşılığı bulunan kavramlar için yabancı sözcük seçilmesi",
+    "Dilin tarih boyunca hiç değişmeden kaldığı yanılgısı",
+    "Gençlerin eski eserleri okumaması"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-051",
+   "q": "Dilimizde yabancı sözcük kullanımı giderek yaygınlaşıyor. Bir kesim bunu zenginlik sayarken bir kesim dilin kimliğinin aşınması olarak değerlendiriyor. Esas mesele ise Türkçe karşılığı dururken yabancısını seçme eğilimidir.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Gençlerin eski eserleri okumaması",
+    "Dilin tarih boyunca hiç değişmeden kaldığı yanılgısı",
+    "Yabancı kelimelerin dile hiç girmemiş olması gerektiği düşüncesi",
+    "Türkçe karşılığı bulunan kavramlar için yabancı sözcük seçilmesi"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-052",
+   "q": "Gıda israfı, yalnızca ekonomik değil ahlaki bir sorundur. Her yıl milyonlarca ton yiyecek çöpe giderken, dünyanın birçok bölgesinde insanlar yetersiz besleniyor. Bilinçli alışveriş ve porsiyon planlaması, israfı azaltmanın ilk adımıdır.\nBu parçada gıda israfına karşı önerilen ilk çözüm nedir?",
+   "choices": [
+    "İthal gıdalara ek gümrük vergisi konulması",
+    "Bilinçli alışveriş yapmak ve porsiyonları planlamak",
+    "Gıda fiyatlarının devlet eliyle düşürülmesi",
+    "Restoranlarda büyük porsiyonların yasaklanması"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-053",
+   "q": "Gıda israfı, yalnızca ekonomik değil ahlaki bir sorundur. Her yıl milyonlarca ton yiyecek çöpe giderken, dünyanın birçok bölgesinde insanlar yetersiz besleniyor. Bilinçli alışveriş ve porsiyon planlaması, israfı azaltmanın ilk adımıdır.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Restoranlarda büyük porsiyonların yasaklanması",
+    "Gıda fiyatlarının devlet eliyle düşürülmesi",
+    "İthal gıdalara ek gümrük vergisi konulması",
+    "Bilinçli alışveriş yapmak ve porsiyonları planlamak"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-054",
+   "q": "Yiyecek israfı sadece para kaybı değil, vicdani bir meseledir. Tonlarca gıda atılırken yeryüzünde açlık çeken milyonlarca insan vardır. İhtiyaç kadar alışveriş yapmak ve porsiyonları ayarlamak, israfa karşı ilk önlemdir.\nBu parçada gıda israfına karşı önerilen ilk çözüm nedir?",
+   "choices": [
+    "Bilinçli alışveriş yapmak ve porsiyonları planlamak",
+    "İthal gıdalara ek gümrük vergisi konulması",
+    "Restoranlarda büyük porsiyonların yasaklanması",
+    "Gıda fiyatlarının devlet eliyle düşürülmesi"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-055",
+   "q": "Yiyecek israfı sadece para kaybı değil, vicdani bir meseledir. Tonlarca gıda atılırken yeryüzünde açlık çeken milyonlarca insan vardır. İhtiyaç kadar alışveriş yapmak ve porsiyonları ayarlamak, israfa karşı ilk önlemdir.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Restoranlarda büyük porsiyonların yasaklanması",
+    "Gıda fiyatlarının devlet eliyle düşürülmesi",
+    "İthal gıdalara ek gümrük vergisi konulması",
+    "Bilinçli alışveriş yapmak ve porsiyonları planlamak"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-056",
+   "q": "Teknoloji bağımlılığı, özellikle gençlerin dikkat süresini kısaltıyor. Sürekli bildirimlere alışan beyin, uzun süreli odaklanma gerektiren işlerde zorlanıyor. Uzmanlar, ekransız saatler belirlemenin dikkati toparlamada etkili olduğunu söylüyor.\nBu parçada dikkat sorununa çözüm olarak ne önerilmektedir?",
+   "choices": [
+    "Kısa videolar yerine uzun videolar izlemek",
+    "Bildirim seslerini kısıp telefonu yanında tutmak",
+    "Daha hızlı internet bağlantısı kullanmak",
+    "Gün içinde ekrandan uzak saatler belirlemek"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-057",
+   "q": "Teknoloji bağımlılığı, özellikle gençlerin dikkat süresini kısaltıyor. Sürekli bildirimlere alışan beyin, uzun süreli odaklanma gerektiren işlerde zorlanıyor. Uzmanlar, ekransız saatler belirlemenin dikkati toparlamada etkili olduğunu söylüyor.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Bildirim seslerini kısıp telefonu yanında tutmak",
+    "Kısa videolar yerine uzun videolar izlemek",
+    "Gün içinde ekrandan uzak saatler belirlemek",
+    "Daha hızlı internet bağlantısı kullanmak"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-058",
+   "q": "Ekran bağımlılığı gençlerin odaklanma becerisini aşındırıyor. Aralıksız bildirimlere koşullanan zihin, derin dikkat isteyen çalışmalarda tökezliyor. Uzmanlara göre gün içinde ekransız zaman dilimleri ayırmak dikkati yeniden güçlendiriyor.\nBu parçada dikkat sorununa çözüm olarak ne önerilmektedir?",
+   "choices": [
+    "Daha hızlı internet bağlantısı kullanmak",
+    "Bildirim seslerini kısıp telefonu yanında tutmak",
+    "Gün içinde ekrandan uzak saatler belirlemek",
+    "Kısa videolar yerine uzun videolar izlemek"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-059",
+   "q": "Ekran bağımlılığı gençlerin odaklanma becerisini aşındırıyor. Aralıksız bildirimlere koşullanan zihin, derin dikkat isteyen çalışmalarda tökezliyor. Uzmanlara göre gün içinde ekransız zaman dilimleri ayırmak dikkati yeniden güçlendiriyor.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Daha hızlı internet bağlantısı kullanmak",
+    "Kısa videolar yerine uzun videolar izlemek",
+    "Bildirim seslerini kısıp telefonu yanında tutmak",
+    "Gün içinde ekrandan uzak saatler belirlemek"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-060",
+   "q": "Cumhuriyetin ilk yıllarında başlatılan köy enstitüleri, Anadolu'nun eğitim haritasını değiştirdi. Köy çocukları hem okudu hem üretmeyi öğrendi. Bu okullardan yetişen öğretmenler, kendi köylerine dönerek eğitimi yaygınlaştırdı.\nBu parçada köy enstitülerinin hangi özelliği öne çıkarılmaktadır?",
+   "choices": [
+    "Yalnızca büyük şehirlerde açılmış olması",
+    "Mezunlarının kendi köylerinde öğretmenlik yaparak eğitimi yayması",
+    "Sadece tarım derslerine yer vermesi",
+    "Yabancı uzmanlar tarafından yönetilmesi"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-061",
+   "q": "Cumhuriyetin ilk yıllarında başlatılan köy enstitüleri, Anadolu'nun eğitim haritasını değiştirdi. Köy çocukları hem okudu hem üretmeyi öğrendi. Bu okullardan yetişen öğretmenler, kendi köylerine dönerek eğitimi yaygınlaştırdı.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Yalnızca büyük şehirlerde açılmış olması",
+    "Sadece tarım derslerine yer vermesi",
+    "Yabancı uzmanlar tarafından yönetilmesi",
+    "Mezunlarının kendi köylerinde öğretmenlik yaparak eğitimi yayması"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-062",
+   "q": "Köy enstitüleri, erken Cumhuriyet döneminin en özgün eğitim projelerindendi. Köylü çocuklar bu okullarda hem öğrenim gördü hem iş başında öğrendi. Mezunlar köylerine öğretmen olarak dönüp eğitim seferberliğini büyüttü.\nBu parçada köy enstitülerinin hangi özelliği öne çıkarılmaktadır?",
+   "choices": [
+    "Sadece tarım derslerine yer vermesi",
+    "Mezunlarının kendi köylerinde öğretmenlik yaparak eğitimi yayması",
+    "Yabancı uzmanlar tarafından yönetilmesi",
+    "Yalnızca büyük şehirlerde açılmış olması"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-063",
+   "q": "Köy enstitüleri, erken Cumhuriyet döneminin en özgün eğitim projelerindendi. Köylü çocuklar bu okullarda hem öğrenim gördü hem iş başında öğrendi. Mezunlar köylerine öğretmen olarak dönüp eğitim seferberliğini büyüttü.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Yalnızca büyük şehirlerde açılmış olması",
+    "Yabancı uzmanlar tarafından yönetilmesi",
+    "Mezunlarının kendi köylerinde öğretmenlik yaparak eğitimi yayması",
+    "Sadece tarım derslerine yer vermesi"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-064",
+   "q": "İklim değişikliği artık uzak bir tehdit değil, günlük hayatın parçası. Kurak geçen kışlar, ani sel baskınları ve mevsim kaymaları sıradan haberler hâline geldi. Bireysel önlemler önemli olsa da çözüm, uluslararası iş birliğinden geçiyor.\nBu parçanın ana düşüncesi nedir?",
+   "choices": [
+    "İklim değişikliğinin etkilerinin yaşandığı ve çözümün uluslararası iş birliği gerektirdiği",
+    "Hava olaylarının geçmişte daha düzenli seyrettiği",
+    "Bireysel önlemlerin iklim sorununu tek başına çözebileceği",
+    "İklim değişikliğinin yalnızca kutup bölgelerini ilgilendirdiği"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-065",
+   "q": "İklim değişikliği artık uzak bir tehdit değil, günlük hayatın parçası. Kurak geçen kışlar, ani sel baskınları ve mevsim kaymaları sıradan haberler hâline geldi. Bireysel önlemler önemli olsa da çözüm, uluslararası iş birliğinden geçiyor.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "İklim değişikliğinin etkilerinin yaşandığı ve çözümün uluslararası iş birliği gerektirdiği",
+    "İklim değişikliğinin yalnızca kutup bölgelerini ilgilendirdiği",
+    "Hava olaylarının geçmişte daha düzenli seyrettiği",
+    "Bireysel önlemlerin iklim sorununu tek başına çözebileceği"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-066",
+   "q": "İklim krizi, geleceğin sorunu olmaktan çıkıp bugünün gerçeği oldu. Yağışsız kışlar, beklenmedik taşkınlar ve değişen mevsim düzeni artık sıradanlaştı. Kişisel çabalar değerlidir; ancak kalıcı çözüm için ülkelerin ortak hareketi şarttır.\nBu parçanın ana düşüncesi nedir?",
+   "choices": [
+    "Hava olaylarının geçmişte daha düzenli seyrettiği",
+    "İklim değişikliğinin yalnızca kutup bölgelerini ilgilendirdiği",
+    "Bireysel önlemlerin iklim sorununu tek başına çözebileceği",
+    "İklim değişikliğinin etkilerinin yaşandığı ve çözümün uluslararası iş birliği gerektirdiği"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-067",
+   "q": "İklim krizi, geleceğin sorunu olmaktan çıkıp bugünün gerçeği oldu. Yağışsız kışlar, beklenmedik taşkınlar ve değişen mevsim düzeni artık sıradanlaştı. Kişisel çabalar değerlidir; ancak kalıcı çözüm için ülkelerin ortak hareketi şarttır.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Hava olaylarının geçmişte daha düzenli seyrettiği",
+    "İklim değişikliğinin etkilerinin yaşandığı ve çözümün uluslararası iş birliği gerektirdiği",
+    "İklim değişikliğinin yalnızca kutup bölgelerini ilgilendirdiği",
+    "Bireysel önlemlerin iklim sorununu tek başına çözebileceği"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-068",
+   "q": "Kitap fuarları, yayıncılarla okuru buluşturan en geniş platformlardır. Ancak son yıllarda fuarlarda imza günü kuyrukları öne çıkarken, kitapla baş başa kalınan sakin köşeler azaldı. Fuarcılığın ruhu, ticaret ile kültür arasındaki dengede gizlidir.\nBu parçada kitap fuarlarıyla ilgili hangi değişimden yakınılmaktadır?",
+   "choices": [
+    "İmza günlerinin tamamen kaldırılmasından",
+    "Ticari yönün ağır basmasıyla kitapla sakin ilgilenme imkânının azalmasından",
+    "Fuarlara katılan yayınevi sayısının her yıl düşmesinden",
+    "Fuarların küçük şehirlere hiç uğramamasından"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-069",
+   "q": "Kitap fuarları, yayıncılarla okuru buluşturan en geniş platformlardır. Ancak son yıllarda fuarlarda imza günü kuyrukları öne çıkarken, kitapla baş başa kalınan sakin köşeler azaldı. Fuarcılığın ruhu, ticaret ile kültür arasındaki dengede gizlidir.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "İmza günlerinin tamamen kaldırılmasından",
+    "Fuarların küçük şehirlere hiç uğramamasından",
+    "Fuarlara katılan yayınevi sayısının her yıl düşmesinden",
+    "Ticari yönün ağır basmasıyla kitapla sakin ilgilenme imkânının azalmasından"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-070",
+   "q": "Kitap fuarları yayınevi ile okuyucuyu aynı çatı altında toplar. Ne var ki son dönemde imza kuyrukları ve kampanyalar ön plana geçti; kitabı inceleyerek seçme imkânı daraldı. Fuarın özü, satış ile kültürel buluşma arasındaki uyumdadır.\nBu parçada kitap fuarlarıyla ilgili hangi değişimden yakınılmaktadır?",
+   "choices": [
+    "Fuarlara katılan yayınevi sayısının her yıl düşmesinden",
+    "Fuarların küçük şehirlere hiç uğramamasından",
+    "İmza günlerinin tamamen kaldırılmasından",
+    "Ticari yönün ağır basmasıyla kitapla sakin ilgilenme imkânının azalmasından"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-071",
+   "q": "Kitap fuarları yayınevi ile okuyucuyu aynı çatı altında toplar. Ne var ki son dönemde imza kuyrukları ve kampanyalar ön plana geçti; kitabı inceleyerek seçme imkânı daraldı. Fuarın özü, satış ile kültürel buluşma arasındaki uyumdadır.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Ticari yönün ağır basmasıyla kitapla sakin ilgilenme imkânının azalmasından",
+    "Fuarların küçük şehirlere hiç uğramamasından",
+    "İmza günlerinin tamamen kaldırılmasından",
+    "Fuarlara katılan yayınevi sayısının her yıl düşmesinden"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-072",
+   "q": "Dil, yalnızca iletişim aracı değil, düşünme biçimidir. Bir kavramı adlandıramayan topluluk, onu düşünmekte de zorlanır. Bu yüzden yeni kavramlara karşılık bulma çabası, dilin değil düşüncenin sınırlarını genişletir.\nBu parçada dil ile düşünce arasındaki ilişki nasıl tanımlanmaktadır?",
+   "choices": [
+    "Dil, düşüncenin biçimini ve sınırlarını belirleyen bir kalıptır.",
+    "Kavramlar, dil olmadan da eksiksiz anlaşılabilir.",
+    "Düşünce, dilden tamamen bağımsız gelişen bir süreçtir.",
+    "Dil, yalnızca gündelik iletişimi düzenleyen bir araçtır."
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-073",
+   "q": "Dil, yalnızca iletişim aracı değil, düşünme biçimidir. Bir kavramı adlandıramayan topluluk, onu düşünmekte de zorlanır. Bu yüzden yeni kavramlara karşılık bulma çabası, dilin değil düşüncenin sınırlarını genişletir.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Dil, düşüncenin biçimini ve sınırlarını belirleyen bir kalıptır.",
+    "Düşünce, dilden tamamen bağımsız gelişen bir süreçtir.",
+    "Dil, yalnızca gündelik iletişimi düzenleyen bir araçtır.",
+    "Kavramlar, dil olmadan da eksiksiz anlaşılabilir."
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-074",
+   "q": "Dil sadece haberleşme vasıtası sayılamaz; düşüncemizin kalıbıdır. Adını koyamadığımız kavramı zihnimizde netleştirmekte güçlük çekeriz. Yeni kavramlara karşılık üretmek, aslında düşünce dünyamızın ufkunu açar.\nBu parçada dil ile düşünce arasındaki ilişki nasıl tanımlanmaktadır?",
+   "choices": [
+    "Dil, düşüncenin biçimini ve sınırlarını belirleyen bir kalıptır.",
+    "Kavramlar, dil olmadan da eksiksiz anlaşılabilir.",
+    "Dil, yalnızca gündelik iletişimi düzenleyen bir araçtır.",
+    "Düşünce, dilden tamamen bağımsız gelişen bir süreçtir."
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-075",
+   "q": "Dil sadece haberleşme vasıtası sayılamaz; düşüncemizin kalıbıdır. Adını koyamadığımız kavramı zihnimizde netleştirmekte güçlük çekeriz. Yeni kavramlara karşılık üretmek, aslında düşünce dünyamızın ufkunu açar.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Dil, yalnızca gündelik iletişimi düzenleyen bir araçtır.",
+    "Kavramlar, dil olmadan da eksiksiz anlaşılabilir.",
+    "Düşünce, dilden tamamen bağımsız gelişen bir süreçtir.",
+    "Dil, düşüncenin biçimini ve sınırlarını belirleyen bir kalıptır."
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-076",
+   "q": "Yerel yönetimlerin en görünmez hizmeti altyapıdır. Yollar, su şebekeleri ve kanalizasyonlar sorunsuz çalıştığında kimse fark etmez; ancak küçük bir arıza, hayatı bir anda durdurur. Bu yüzden altyapı yatırımı, gösterişsiz ama hayatidir.\nBu parçada altyapı hizmetlerinin hangi yönü vurgulanmaktadır?",
+   "choices": [
+    "Kentlerin en pahalı yatırım kalemi oluşu",
+    "Görünür projelerden daha kolay tamamlanması",
+    "Yalnızca yeni yerleşim yerlerinde gerekli oluşu",
+    "Ancak aksadığında fark edilen, buna karşılık vazgeçilmez niteliği"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-077",
+   "q": "Yerel yönetimlerin en görünmez hizmeti altyapıdır. Yollar, su şebekeleri ve kanalizasyonlar sorunsuz çalıştığında kimse fark etmez; ancak küçük bir arıza, hayatı bir anda durdurur. Bu yüzden altyapı yatırımı, gösterişsiz ama hayatidir.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Görünür projelerden daha kolay tamamlanması",
+    "Ancak aksadığında fark edilen, buna karşılık vazgeçilmez niteliği",
+    "Yalnızca yeni yerleşim yerlerinde gerekli oluşu",
+    "Kentlerin en pahalı yatırım kalemi oluşu"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-078",
+   "q": "Altyapı, belediyeciliğin en az fark edilen hizmetidir. Yol, su ve kanalizasyon düzgün işlediğinde varlığı hissedilmez; ufak bir aksaklık ise kenti felç eder. Altyapı yatırımı bu nedenle şatafatsız fakat yaşamsaldır.\nBu parçada altyapı hizmetlerinin hangi yönü vurgulanmaktadır?",
+   "choices": [
+    "Görünür projelerden daha kolay tamamlanması",
+    "Yalnızca yeni yerleşim yerlerinde gerekli oluşu",
+    "Kentlerin en pahalı yatırım kalemi oluşu",
+    "Ancak aksadığında fark edilen, buna karşılık vazgeçilmez niteliği"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-079",
+   "q": "Altyapı, belediyeciliğin en az fark edilen hizmetidir. Yol, su ve kanalizasyon düzgün işlediğinde varlığı hissedilmez; ufak bir aksaklık ise kenti felç eder. Altyapı yatırımı bu nedenle şatafatsız fakat yaşamsaldır.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Ancak aksadığında fark edilen, buna karşılık vazgeçilmez niteliği",
+    "Yalnızca yeni yerleşim yerlerinde gerekli oluşu",
+    "Görünür projelerden daha kolay tamamlanması",
+    "Kentlerin en pahalı yatırım kalemi oluşu"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-080",
+   "q": "Bilimsel düşünce, kesinliklerden çok sorularla ilerler. Her yeni bulgu, beraberinde yeni sorular getirir. Bilim insanını ayıran özellik, cevabı bilmekten çok, doğru soruyu sorma becerisidir.\nBu parçaya göre bilim insanını ayırt eden temel özellik nedir?",
+   "choices": [
+    "Laboratuvar araçlarını iyi kullanması",
+    "Ezberinin güçlü olması",
+    "Doğru soruyu sorabilme becerisi",
+    "Çok sayıda yayın yapabilmesi"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-081",
+   "q": "Bilimsel düşünce, kesinliklerden çok sorularla ilerler. Her yeni bulgu, beraberinde yeni sorular getirir. Bilim insanını ayıran özellik, cevabı bilmekten çok, doğru soruyu sorma becerisidir.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Ezberinin güçlü olması",
+    "Çok sayıda yayın yapabilmesi",
+    "Laboratuvar araçlarını iyi kullanması",
+    "Doğru soruyu sorabilme becerisi"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-082",
+   "q": "Bilim, hazır cevaplarla değil iyi sorularla yol alır. Her keşif, arkasında yeni merak kapıları açar. Bilim insanının asıl meziyeti, her şeyi bilmek değil, isabetli soruyu formüle edebilmektir.\nBu parçaya göre bilim insanını ayırt eden temel özellik nedir?",
+   "choices": [
+    "Doğru soruyu sorabilme becerisi",
+    "Ezberinin güçlü olması",
+    "Çok sayıda yayın yapabilmesi",
+    "Laboratuvar araçlarını iyi kullanması"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-083",
+   "q": "Bilim, hazır cevaplarla değil iyi sorularla yol alır. Her keşif, arkasında yeni merak kapıları açar. Bilim insanının asıl meziyeti, her şeyi bilmek değil, isabetli soruyu formüle edebilmektir.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Doğru soruyu sorabilme becerisi",
+    "Çok sayıda yayın yapabilmesi",
+    "Ezberinin güçlü olması",
+    "Laboratuvar araçlarını iyi kullanması"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-084",
+   "q": "Ağız ve diş sağlığı, genel sağlığın ayrılmaz parçasıdır. Diş eti iltihaplarının kalp damar hastalıklarıyla ilişkisi bilimsel çalışmalarla ortaya konmuştur. Düzenli diş fırçalama ve yılda iki kez hekim kontrolü, birçok sorunu başlamadan önler.\nBu parçada hangi ilişkiye dikkat çekilmektedir?",
+   "choices": [
+    "Ağız kokusu ile sindirim sistemi arasındaki bağlantıya",
+    "Diş fırçası seçimi ile diş beyazlığı arasındaki bağlantıya",
+    "Diş eti iltihapları ile kalp damar hastalıkları arasındaki bağlantıya",
+    "Şeker tüketimi ile göz sağlığı arasındaki bağlantıya"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-085",
+   "q": "Ağız ve diş sağlığı, genel sağlığın ayrılmaz parçasıdır. Diş eti iltihaplarının kalp damar hastalıklarıyla ilişkisi bilimsel çalışmalarla ortaya konmuştur. Düzenli diş fırçalama ve yılda iki kez hekim kontrolü, birçok sorunu başlamadan önler.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Diş fırçası seçimi ile diş beyazlığı arasındaki bağlantıya",
+    "Şeker tüketimi ile göz sağlığı arasındaki bağlantıya",
+    "Diş eti iltihapları ile kalp damar hastalıkları arasındaki bağlantıya",
+    "Ağız kokusu ile sindirim sistemi arasındaki bağlantıya"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-086",
+   "q": "Ağız sağlığı, beden sağlığından ayrı düşünülemez. Diş eti iltihabı ile kalp damar rahatsızlıkları arasındaki bağlantı araştırmalarla kanıtlanmıştır. Günde iki kez fırçalama ve düzenli kontrol, pek çok hastalığı erkenden engeller.\nBu parçada hangi ilişkiye dikkat çekilmektedir?",
+   "choices": [
+    "Şeker tüketimi ile göz sağlığı arasındaki bağlantıya",
+    "Diş fırçası seçimi ile diş beyazlığı arasındaki bağlantıya",
+    "Ağız kokusu ile sindirim sistemi arasındaki bağlantıya",
+    "Diş eti iltihapları ile kalp damar hastalıkları arasındaki bağlantıya"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-087",
+   "q": "Ağız sağlığı, beden sağlığından ayrı düşünülemez. Diş eti iltihabı ile kalp damar rahatsızlıkları arasındaki bağlantı araştırmalarla kanıtlanmıştır. Günde iki kez fırçalama ve düzenli kontrol, pek çok hastalığı erkenden engeller.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Şeker tüketimi ile göz sağlığı arasındaki bağlantıya",
+    "Diş fırçası seçimi ile diş beyazlığı arasındaki bağlantıya",
+    "Ağız kokusu ile sindirim sistemi arasındaki bağlantıya",
+    "Diş eti iltihapları ile kalp damar hastalıkları arasındaki bağlantıya"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-088",
+   "q": "Tarihî eser kaçakçılığı, kültürel hafızanın yok edilmesidir. Bir heykelcik yerinden söküldüğünde, onu anlamlı kılan bağlam da kaybolur. Eserin bulunduğu toprak, en az eserin kendisi kadar bilgi taşır.\nBu parçada kaçakçılığın asıl zararı ne olarak gösterilmektedir?",
+   "choices": [
+    "Turist sayısının azalması",
+    "Eserlerin yurt dışında daha pahalıya satılması",
+    "Müzelerin gelir kaybetmesi",
+    "Eserin bağlamından koparılarak taşıdığı bilginin yok edilmesi"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-089",
+   "q": "Tarihî eser kaçakçılığı, kültürel hafızanın yok edilmesidir. Bir heykelcik yerinden söküldüğünde, onu anlamlı kılan bağlam da kaybolur. Eserin bulunduğu toprak, en az eserin kendisi kadar bilgi taşır.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Eserin bağlamından koparılarak taşıdığı bilginin yok edilmesi",
+    "Müzelerin gelir kaybetmesi",
+    "Turist sayısının azalması",
+    "Eserlerin yurt dışında daha pahalıya satılması"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-090",
+   "q": "Tarihî eser kaçakçılığı yalnızca bir hırsızlık değil, kültürel belleğin silinmesidir. Eser, çıkarıldığı yerden koparıldığında hikâyesini anlatan çevre bilgisi de yiter. Bir buluntu için bulunduğu katman, kendisi kadar değerlidir.\nBu parçada kaçakçılığın asıl zararı ne olarak gösterilmektedir?",
+   "choices": [
+    "Eserin bağlamından koparılarak taşıdığı bilginin yok edilmesi",
+    "Müzelerin gelir kaybetmesi",
+    "Eserlerin yurt dışında daha pahalıya satılması",
+    "Turist sayısının azalması"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-091",
+   "q": "Tarihî eser kaçakçılığı yalnızca bir hırsızlık değil, kültürel belleğin silinmesidir. Eser, çıkarıldığı yerden koparıldığında hikâyesini anlatan çevre bilgisi de yiter. Bir buluntu için bulunduğu katman, kendisi kadar değerlidir.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Eserin bağlamından koparılarak taşıdığı bilginin yok edilmesi",
+    "Müzelerin gelir kaybetmesi",
+    "Eserlerin yurt dışında daha pahalıya satılması",
+    "Turist sayısının azalması"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-092",
+   "q": "Spor, çocukların yalnızca bedenini değil karakterini de geliştirir. Takım oyunları iş birliğini, bireysel dallar öz disiplini öğretir. Kaybetmeyi erken yaşta tatmak, hayatın ileriki dönemlerinde dayanıklılık kazandırır.\nBu parçada sporun çocuklara hangi katkısı öne çıkarılmaktadır?",
+   "choices": [
+    "Okul başarısını doğrudan yükseltmesi",
+    "Profesyonel sporcu olma şansını artırması",
+    "Boy uzamasını hızlandırması",
+    "İş birliği, öz disiplin ve yenilgiyle baş etme becerisi kazandırması"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-093",
+   "q": "Spor, çocukların yalnızca bedenini değil karakterini de geliştirir. Takım oyunları iş birliğini, bireysel dallar öz disiplini öğretir. Kaybetmeyi erken yaşta tatmak, hayatın ileriki dönemlerinde dayanıklılık kazandırır.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "İş birliği, öz disiplin ve yenilgiyle baş etme becerisi kazandırması",
+    "Okul başarısını doğrudan yükseltmesi",
+    "Boy uzamasını hızlandırması",
+    "Profesyonel sporcu olma şansını artırması"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-094",
+   "q": "Çocukluk çağında yapılan sporun faydası kas gelişimiyle sınırlı değildir. Takım sporları paylaşmayı, ferdi sporlar iradeyi besler. Yenilgiyle küçük yaşta tanışmak, ileride karşılaşılacak zorluklara karşı direnç oluşturur.\nBu parçada sporun çocuklara hangi katkısı öne çıkarılmaktadır?",
+   "choices": [
+    "Boy uzamasını hızlandırması",
+    "Profesyonel sporcu olma şansını artırması",
+    "Okul başarısını doğrudan yükseltmesi",
+    "İş birliği, öz disiplin ve yenilgiyle baş etme becerisi kazandırması"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-095",
+   "q": "Çocukluk çağında yapılan sporun faydası kas gelişimiyle sınırlı değildir. Takım sporları paylaşmayı, ferdi sporlar iradeyi besler. Yenilgiyle küçük yaşta tanışmak, ileride karşılaşılacak zorluklara karşı direnç oluşturur.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Boy uzamasını hızlandırması",
+    "İş birliği, öz disiplin ve yenilgiyle baş etme becerisi kazandırması",
+    "Profesyonel sporcu olma şansını artırması",
+    "Okul başarısını doğrudan yükseltmesi"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-096",
+   "q": "Yapay zekâ araçları, çeviriden görsel üretimine birçok alanda hayatı kolaylaştırıyor. Ne var ki bu araçların ürettiği içerik, beslendiği veriler kadar tarafsız olabilir. Kullanıcıya düşen, çıktıyı sorgulamadan benimsememektir.\nBu parçada yapay zekâ kullanıcısına hangi sorumluluk yüklenmektedir?",
+   "choices": [
+    "Yazılım hatalarını firmaya bildirme",
+    "Sisteme daha fazla veri yükleyerek onu eğitme",
+    "Üretilen içeriği doğruluğu ve yanlılığı açısından sorgulama",
+    "Teknolojiyi mümkün olduğunca az kullanma"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-097",
+   "q": "Yapay zekâ araçları, çeviriden görsel üretimine birçok alanda hayatı kolaylaştırıyor. Ne var ki bu araçların ürettiği içerik, beslendiği veriler kadar tarafsız olabilir. Kullanıcıya düşen, çıktıyı sorgulamadan benimsememektir.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Yazılım hatalarını firmaya bildirme",
+    "Üretilen içeriği doğruluğu ve yanlılığı açısından sorgulama",
+    "Sisteme daha fazla veri yükleyerek onu eğitme",
+    "Teknolojiyi mümkün olduğunca az kullanma"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-098",
+   "q": "Yapay zekâ uygulamaları çeviri, tasarım ve metin işlerinde büyük kolaylık sağlıyor. Fakat bu sistemlerin ürettikleri, eğitildikleri verilerin sınırlarını ve yanlılıklarını taşır. Kullanıcının görevi, sonucu eleştirel süzgeçten geçirmektir.\nBu parçada yapay zekâ kullanıcısına hangi sorumluluk yüklenmektedir?",
+   "choices": [
+    "Teknolojiyi mümkün olduğunca az kullanma",
+    "Sisteme daha fazla veri yükleyerek onu eğitme",
+    "Üretilen içeriği doğruluğu ve yanlılığı açısından sorgulama",
+    "Yazılım hatalarını firmaya bildirme"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-099",
+   "q": "Yapay zekâ uygulamaları çeviri, tasarım ve metin işlerinde büyük kolaylık sağlıyor. Fakat bu sistemlerin ürettikleri, eğitildikleri verilerin sınırlarını ve yanlılıklarını taşır. Kullanıcının görevi, sonucu eleştirel süzgeçten geçirmektir.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Yazılım hatalarını firmaya bildirme",
+    "Sisteme daha fazla veri yükleyerek onu eğitme",
+    "Teknolojiyi mümkün olduğunca az kullanma",
+    "Üretilen içeriği doğruluğu ve yanlılığı açısından sorgulama"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-100",
+   "q": "Anadolu'da halı dokumacılığı, yüzyıllardır süren bir hafıza işidir. Her motif, bir dileğin ya da bir haberin simgesidir. Genç kuşakların ilgisizliğiyle bu zanaat gerilerken, kooperatifler kadın dokumacılara yeni pazarlar açıyor.\nBu parçada halı motiflerinin hangi özelliği belirtilmektedir?",
+   "choices": [
+    "Yalnızca süsleme amacıyla kullanılmaları",
+    "Bütün bölgelerde aynı biçimde dokunmaları",
+    "Modern makinelerle üretilmeleri",
+    "Dilek ve haberleri simgeleyen bir anlam taşımaları"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-101",
+   "q": "Anadolu'da halı dokumacılığı, yüzyıllardır süren bir hafıza işidir. Her motif, bir dileğin ya da bir haberin simgesidir. Genç kuşakların ilgisizliğiyle bu zanaat gerilerken, kooperatifler kadın dokumacılara yeni pazarlar açıyor.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Modern makinelerle üretilmeleri",
+    "Bütün bölgelerde aynı biçimde dokunmaları",
+    "Dilek ve haberleri simgeleyen bir anlam taşımaları",
+    "Yalnızca süsleme amacıyla kullanılmaları"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-102",
+   "q": "Halı dokumak Anadolu'da asırlık bir anlatım geleneğidir. Motiflerin her biri bir temenniyi ya da bir mesajı simgeler. Gençlerin yüz çevirmesiyle zanaat kan kaybederken, kadın kooperatifleri dokuyuculara yeni satış kapıları aralıyor.\nBu parçada halı motiflerinin hangi özelliği belirtilmektedir?",
+   "choices": [
+    "Modern makinelerle üretilmeleri",
+    "Yalnızca süsleme amacıyla kullanılmaları",
+    "Dilek ve haberleri simgeleyen bir anlam taşımaları",
+    "Bütün bölgelerde aynı biçimde dokunmaları"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-103",
+   "q": "Halı dokumak Anadolu'da asırlık bir anlatım geleneğidir. Motiflerin her biri bir temenniyi ya da bir mesajı simgeler. Gençlerin yüz çevirmesiyle zanaat kan kaybederken, kadın kooperatifleri dokuyuculara yeni satış kapıları aralıyor.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Bütün bölgelerde aynı biçimde dokunmaları",
+    "Yalnızca süsleme amacıyla kullanılmaları",
+    "Dilek ve haberleri simgeleyen bir anlam taşımaları",
+    "Modern makinelerle üretilmeleri"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-104",
+   "q": "Başarılı insanların ortak noktası, çoğu zaman yetenekten çok düzenli çalışma alışkanlığıdır. Küçük ama kesintisiz adımlar, aralıklı büyük atılımlardan daha kalıcı sonuç verir. Buna kimi araştırmacılar 'bileşik çaba etkisi' adını verir.\nBu parçada başarının hangi etkene bağlandığı savunulmaktadır?",
+   "choices": [
+    "Kesintisiz sürdürülen küçük çabalara",
+    "Şanslı koşulların bir araya gelmesine",
+    "Doğuştan gelen üstün yeteneğe",
+    "Yoğun ve kısa süreli çalışma dönemlerine"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-105",
+   "q": "Başarılı insanların ortak noktası, çoğu zaman yetenekten çok düzenli çalışma alışkanlığıdır. Küçük ama kesintisiz adımlar, aralıklı büyük atılımlardan daha kalıcı sonuç verir. Buna kimi araştırmacılar 'bileşik çaba etkisi' adını verir.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Yoğun ve kısa süreli çalışma dönemlerine",
+    "Doğuştan gelen üstün yeteneğe",
+    "Kesintisiz sürdürülen küçük çabalara",
+    "Şanslı koşulların bir araya gelmesine"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-106",
+   "q": "Başarının ardındaki asıl etken çoğu kez doğuştan gelen yetenek değil, sürekliliği olan çalışmadır. Her gün atılan ufak adımlar, ara sıra yapılan büyük hamlelerden daha verimlidir. Bazı araştırmacılar bunu bileşik gayret etkisi diye adlandırır.\nBu parçada başarının hangi etkene bağlandığı savunulmaktadır?",
+   "choices": [
+    "Şanslı koşulların bir araya gelmesine",
+    "Kesintisiz sürdürülen küçük çabalara",
+    "Yoğun ve kısa süreli çalışma dönemlerine",
+    "Doğuştan gelen üstün yeteneğe"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-107",
+   "q": "Başarının ardındaki asıl etken çoğu kez doğuştan gelen yetenek değil, sürekliliği olan çalışmadır. Her gün atılan ufak adımlar, ara sıra yapılan büyük hamlelerden daha verimlidir. Bazı araştırmacılar bunu bileşik gayret etkisi diye adlandırır.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Kesintisiz sürdürülen küçük çabalara",
+    "Şanslı koşulların bir araya gelmesine",
+    "Doğuştan gelen üstün yeteneğe",
+    "Yoğun ve kısa süreli çalışma dönemlerine"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-108",
+   "q": "Deniz kirliliğinin görünmeyen yüzü mikroplastiklerdir. Gözle seçilemeyen bu parçacıklar besin zincirine karışarak sofralarımıza ulaşıyor. Plastik tüketimini azaltmak, okyanusları korumak için atılacak en temel adımdır.\nBu parçaya göre mikroplastikler insana nasıl ulaşmaktadır?",
+   "choices": [
+    "Plaj kumuna temas ederek",
+    "Deniz canlıları aracılığıyla besin zincirinden geçerek",
+    "Deniz suyunun buharlaşıp yağmura karışmasıyla",
+    "Deniz taşımacılığındaki kazalarla"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-109",
+   "q": "Deniz kirliliğinin görünmeyen yüzü mikroplastiklerdir. Gözle seçilemeyen bu parçacıklar besin zincirine karışarak sofralarımıza ulaşıyor. Plastik tüketimini azaltmak, okyanusları korumak için atılacak en temel adımdır.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Plaj kumuna temas ederek",
+    "Deniz suyunun buharlaşıp yağmura karışmasıyla",
+    "Deniz canlıları aracılığıyla besin zincirinden geçerek",
+    "Deniz taşımacılığındaki kazalarla"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-110",
+   "q": "Denizlerdeki kirliliğin sinsi boyutu mikroplastiklerdedir. Milimetreden küçük bu tanecikler, su canlıları yoluyla nihayet insan vücuduna geçiyor. Okyanus sağlığını korumanın ilk koşulu, plastik kullanımını kısmaktır.\nBu parçaya göre mikroplastikler insana nasıl ulaşmaktadır?",
+   "choices": [
+    "Deniz suyunun buharlaşıp yağmura karışmasıyla",
+    "Plaj kumuna temas ederek",
+    "Deniz taşımacılığındaki kazalarla",
+    "Deniz canlıları aracılığıyla besin zincirinden geçerek"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-111",
+   "q": "Denizlerdeki kirliliğin sinsi boyutu mikroplastiklerdedir. Milimetreden küçük bu tanecikler, su canlıları yoluyla nihayet insan vücuduna geçiyor. Okyanus sağlığını korumanın ilk koşulu, plastik kullanımını kısmaktır.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Deniz suyunun buharlaşıp yağmura karışmasıyla",
+    "Plaj kumuna temas ederek",
+    "Deniz taşımacılığındaki kazalarla",
+    "Deniz canlıları aracılığıyla besin zincirinden geçerek"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-112",
+   "q": "Nüfusunun yaşlanması, gelişmiş ekonomilerin ortak sorunudur. Çalışan başına düşen emekli sayısı arttıkça sosyal güvenlik sistemi zorlanır. Bu tablo, ülkeleri hem aile desteklerini hem de üretkenlik yatırımlarını gözden geçirmeye zorluyor.\nBu parçada yaşlanan nüfusun hangi sonucuna değinilmektedir?",
+   "choices": [
+    "Sosyal güvenlik sisteminin çalışan-emekli dengesinin bozulmasına",
+    "Gençlerin yurt dışına göç etmesine",
+    "Konut fiyatlarının hızla düşmesine",
+    "Ortalama yaşam süresinin kısalmasına"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-113",
+   "q": "Nüfusunun yaşlanması, gelişmiş ekonomilerin ortak sorunudur. Çalışan başına düşen emekli sayısı arttıkça sosyal güvenlik sistemi zorlanır. Bu tablo, ülkeleri hem aile desteklerini hem de üretkenlik yatırımlarını gözden geçirmeye zorluyor.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Konut fiyatlarının hızla düşmesine",
+    "Gençlerin yurt dışına göç etmesine",
+    "Ortalama yaşam süresinin kısalmasına",
+    "Sosyal güvenlik sisteminin çalışan-emekli dengesinin bozulmasına"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-114",
+   "q": "Yaşlanan nüfus, refah düzeyi yüksek ülkelerin paylaştığı bir sınamadır. Emekliye oranla çalışan sayısı azaldıkça emeklilik sistemleri gerilir. Ülkeler bu yüzden aile politikalarını ve verimlilik hamlelerini yeniden ele almak durumunda kalıyor.\nBu parçada yaşlanan nüfusun hangi sonucuna değinilmektedir?",
+   "choices": [
+    "Konut fiyatlarının hızla düşmesine",
+    "Sosyal güvenlik sisteminin çalışan-emekli dengesinin bozulmasına",
+    "Gençlerin yurt dışına göç etmesine",
+    "Ortalama yaşam süresinin kısalmasına"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-115",
+   "q": "Yaşlanan nüfus, refah düzeyi yüksek ülkelerin paylaştığı bir sınamadır. Emekliye oranla çalışan sayısı azaldıkça emeklilik sistemleri gerilir. Ülkeler bu yüzden aile politikalarını ve verimlilik hamlelerini yeniden ele almak durumunda kalıyor.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Gençlerin yurt dışına göç etmesine",
+    "Ortalama yaşam süresinin kısalmasına",
+    "Sosyal güvenlik sisteminin çalışan-emekli dengesinin bozulmasına",
+    "Konut fiyatlarının hızla düşmesine"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-116",
+   "q": "Eleştirel okuryazarlık, haberi tüketirken kaynağını, tarihini ve amacını sorgulamayı gerektirir. Sosyal medyada hızla yayılan bir iddia, çoğu kez bağlamından koparılmıştır. Paylaşmadan önce durup doğrulamak, dijital çağın yurttaşlık görevidir.\nBu parçada okura önerilen davranış nedir?",
+   "choices": [
+    "Sosyal medya hesaplarını tamamen kapatmak",
+    "Yalnızca resmî kurumların duyurularını okumak",
+    "Gördüğü her haberi arşivlemek",
+    "Bir bilgiyi paylaşmadan önce kaynağını ve bağlamını doğrulamak"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-117",
+   "q": "Eleştirel okuryazarlık, haberi tüketirken kaynağını, tarihini ve amacını sorgulamayı gerektirir. Sosyal medyada hızla yayılan bir iddia, çoğu kez bağlamından koparılmıştır. Paylaşmadan önce durup doğrulamak, dijital çağın yurttaşlık görevidir.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Gördüğü her haberi arşivlemek",
+    "Yalnızca resmî kurumların duyurularını okumak",
+    "Bir bilgiyi paylaşmadan önce kaynağını ve bağlamını doğrulamak",
+    "Sosyal medya hesaplarını tamamen kapatmak"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-118",
+   "q": "Eleştirel okuryazarlık; okuduğumuz haberin kaynağına, güncelliğine ve niyetine bakmayı öğretir. Sosyal medyada yıldırım hızıyla dolaşan bilgi, sıklıkla eksik ya da çarpıtılmıştır. Paylaş tuşuna basmadan önce doğrulatmak, çağımızın vatandaşlık borcudur.\nBu parçada okura önerilen davranış nedir?",
+   "choices": [
+    "Sosyal medya hesaplarını tamamen kapatmak",
+    "Yalnızca resmî kurumların duyurularını okumak",
+    "Bir bilgiyi paylaşmadan önce kaynağını ve bağlamını doğrulamak",
+    "Gördüğü her haberi arşivlemek"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-119",
+   "q": "Eleştirel okuryazarlık; okuduğumuz haberin kaynağına, güncelliğine ve niyetine bakmayı öğretir. Sosyal medyada yıldırım hızıyla dolaşan bilgi, sıklıkla eksik ya da çarpıtılmıştır. Paylaş tuşuna basmadan önce doğrulatmak, çağımızın vatandaşlık borcudur.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Bir bilgiyi paylaşmadan önce kaynağını ve bağlamını doğrulamak",
+    "Gördüğü her haberi arşivlemek",
+    "Yalnızca resmî kurumların duyurularını okumak",
+    "Sosyal medya hesaplarını tamamen kapatmak"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-120",
+   "q": "Türkiye'nin jeotermal kaynak potansiyeli, Avrupa'nın önde gelenlerindendir. Bu kaynak elektrik üretiminin yanında konut ısıtmasında ve seracılıkta da kullanılır. Yerli ve yenilenebilir oluşu, onu enerji arz güvenliği açısından stratejik kılar.\nBu parçada jeotermal enerjinin hangi özelliği stratejik bulunmaktadır?",
+   "choices": [
+    "Kurulum maliyetinin sıfıra yakın oluşu",
+    "Her ilde eşit miktarda bulunması",
+    "Yalnızca elektrik üretiminde kullanılabilmesi",
+    "Yerli ve yenilenebilir bir kaynak oluşu"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-121",
+   "q": "Türkiye'nin jeotermal kaynak potansiyeli, Avrupa'nın önde gelenlerindendir. Bu kaynak elektrik üretiminin yanında konut ısıtmasında ve seracılıkta da kullanılır. Yerli ve yenilenebilir oluşu, onu enerji arz güvenliği açısından stratejik kılar.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Kurulum maliyetinin sıfıra yakın oluşu",
+    "Yerli ve yenilenebilir bir kaynak oluşu",
+    "Yalnızca elektrik üretiminde kullanılabilmesi",
+    "Her ilde eşit miktarda bulunması"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-122",
+   "q": "Jeotermal zenginlikte Türkiye, Avrupa'da ilk sıralarda yer alır. Kaynak; elektrik, bina ısıtması ve sera ısıtması gibi çok yönlü kullanılır. Yerli ve yenilenebilir niteliği, enerji güvenliği bakımından ona stratejik bir değer katar.\nBu parçada jeotermal enerjinin hangi özelliği stratejik bulunmaktadır?",
+   "choices": [
+    "Yerli ve yenilenebilir bir kaynak oluşu",
+    "Kurulum maliyetinin sıfıra yakın oluşu",
+    "Her ilde eşit miktarda bulunması",
+    "Yalnızca elektrik üretiminde kullanılabilmesi"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-123",
+   "q": "Jeotermal zenginlikte Türkiye, Avrupa'da ilk sıralarda yer alır. Kaynak; elektrik, bina ısıtması ve sera ısıtması gibi çok yönlü kullanılır. Yerli ve yenilenebilir niteliği, enerji güvenliği bakımından ona stratejik bir değer katar.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Her ilde eşit miktarda bulunması",
+    "Yerli ve yenilenebilir bir kaynak oluşu",
+    "Yalnızca elektrik üretiminde kullanılabilmesi",
+    "Kurulum maliyetinin sıfıra yakın oluşu"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-124",
+   "q": "Edebiyat, insanı kendi hayatının dışına çıkarıp başka hayatları deneyimletir. Bir roman kahramanının seçimlerini izlerken, kendi değer yargılarımızı da sınarız. Bu yüzden edebiyat, en eski ve en etkili empati okuludur.\nBu parçada edebiyatın hangi işlevi vurgulanmaktadır?",
+   "choices": [
+    "Tarihî olayları belgelemesi",
+    "Başka hayatları deneyimleterek empati becerisini geliştirmesi",
+    "Dil bilgisi kurallarını öğretmesi",
+    "Okura meslek edindirmesi"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-125",
+   "q": "Edebiyat, insanı kendi hayatının dışına çıkarıp başka hayatları deneyimletir. Bir roman kahramanının seçimlerini izlerken, kendi değer yargılarımızı da sınarız. Bu yüzden edebiyat, en eski ve en etkili empati okuludur.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Dil bilgisi kurallarını öğretmesi",
+    "Başka hayatları deneyimleterek empati becerisini geliştirmesi",
+    "Okura meslek edindirmesi",
+    "Tarihî olayları belgelemesi"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-126",
+   "q": "Edebiyatın gücü, okuru kendi dünyasından alıp bambaşka yaşamların içine sokmasındadır. Roman kişilerinin tercihlerine tanık olurken kendi ilkelerimizi de tartarız. Edebiyat bu nedenle en kadim empati mektebi sayılır.\nBu parçada edebiyatın hangi işlevi vurgulanmaktadır?",
+   "choices": [
+    "Başka hayatları deneyimleterek empati becerisini geliştirmesi",
+    "Okura meslek edindirmesi",
+    "Tarihî olayları belgelemesi",
+    "Dil bilgisi kurallarını öğretmesi"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-127",
+   "q": "Edebiyatın gücü, okuru kendi dünyasından alıp bambaşka yaşamların içine sokmasındadır. Roman kişilerinin tercihlerine tanık olurken kendi ilkelerimizi de tartarız. Edebiyat bu nedenle en kadim empati mektebi sayılır.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Okura meslek edindirmesi",
+    "Tarihî olayları belgelemesi",
+    "Başka hayatları deneyimleterek empati becerisini geliştirmesi",
+    "Dil bilgisi kurallarını öğretmesi"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-128",
+   "q": "Kütüphaneler, dijital çağda da işlevini yitirmedi; biçim değiştirdi. Bugün birçok kütüphane e-kitap erişimi, çalışma alanı ve ücretsiz kurslar sunuyor. Kütüphane, bilgiye eşit erişimin hâlâ en güçlü kurumudur.\nBu parçanın ana düşüncesi nedir?",
+   "choices": [
+    "Kütüphanelerin yalnızca öğrencilere hizmet verdiği",
+    "Dijitalleşmenin kütüphaneleri gereksiz kıldığı",
+    "Basılı kitabın tamamen ortadan kalktığı",
+    "Kütüphanelerin dönüşerek bilgiye eşit erişim görevini sürdürdüğü"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-129",
+   "q": "Kütüphaneler, dijital çağda da işlevini yitirmedi; biçim değiştirdi. Bugün birçok kütüphane e-kitap erişimi, çalışma alanı ve ücretsiz kurslar sunuyor. Kütüphane, bilgiye eşit erişimin hâlâ en güçlü kurumudur.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Kütüphanelerin yalnızca öğrencilere hizmet verdiği",
+    "Basılı kitabın tamamen ortadan kalktığı",
+    "Kütüphanelerin dönüşerek bilgiye eşit erişim görevini sürdürdüğü",
+    "Dijitalleşmenin kütüphaneleri gereksiz kıldığı"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-130",
+   "q": "Kütüphaneler dijital dönüşüme ayak uydurarak varlığını sürdürüyor. E-kitap koleksiyonları, ders çalışma salonları ve halka açık eğitimlerle hizmet alanını genişletti. Bilgiye parasız ve eşit ulaşımın en köklü kurumu olma özelliğini koruyor.\nBu parçanın ana düşüncesi nedir?",
+   "choices": [
+    "Dijitalleşmenin kütüphaneleri gereksiz kıldığı",
+    "Basılı kitabın tamamen ortadan kalktığı",
+    "Kütüphanelerin yalnızca öğrencilere hizmet verdiği",
+    "Kütüphanelerin dönüşerek bilgiye eşit erişim görevini sürdürdüğü"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-131",
+   "q": "Kütüphaneler dijital dönüşüme ayak uydurarak varlığını sürdürüyor. E-kitap koleksiyonları, ders çalışma salonları ve halka açık eğitimlerle hizmet alanını genişletti. Bilgiye parasız ve eşit ulaşımın en köklü kurumu olma özelliğini koruyor.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Basılı kitabın tamamen ortadan kalktığı",
+    "Kütüphanelerin yalnızca öğrencilere hizmet verdiği",
+    "Kütüphanelerin dönüşerek bilgiye eşit erişim görevini sürdürdüğü",
+    "Dijitalleşmenin kütüphaneleri gereksiz kıldığı"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-132",
+   "q": "Geleneksel el sanatları, seri üretim karşısında zor ayakta kalıyor. Oysa el emeği ürün, hem üreticisinin hikâyesini hem de yöresinin kimliğini taşır. Tasarımcılarla zanaatkârları buluşturan projeler, bu mirası çağdaş pazara taşıyor.\nBu parçada el sanatlarının korunması için önerilen yol nedir?",
+   "choices": [
+    "Tasarımcılar ile zanaatkârları ortak projelerde buluşturmak",
+    "El yapımı ürünlere yüksek vergi uygulamak",
+    "Seri üretimi tamamen durdurmak",
+    "El sanatlarını yalnızca müzelerde sergilemek"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-133",
+   "q": "Geleneksel el sanatları, seri üretim karşısında zor ayakta kalıyor. Oysa el emeği ürün, hem üreticisinin hikâyesini hem de yöresinin kimliğini taşır. Tasarımcılarla zanaatkârları buluşturan projeler, bu mirası çağdaş pazara taşıyor.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Tasarımcılar ile zanaatkârları ortak projelerde buluşturmak",
+    "El sanatlarını yalnızca müzelerde sergilemek",
+    "Seri üretimi tamamen durdurmak",
+    "El yapımı ürünlere yüksek vergi uygulamak"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-134",
+   "q": "El sanatları, fabrika üretiminin hızıyla rekabet edemiyor. Hâlbuki elde üretilen her parça, ustasının emeğini ve bölgesinin damgasını barındırır. Tasarım-zanaat iş birlikleri, bu kültürel birikimi günümüz piyasasıyla tanıştırıyor.\nBu parçada el sanatlarının korunması için önerilen yol nedir?",
+   "choices": [
+    "Tasarımcılar ile zanaatkârları ortak projelerde buluşturmak",
+    "El sanatlarını yalnızca müzelerde sergilemek",
+    "El yapımı ürünlere yüksek vergi uygulamak",
+    "Seri üretimi tamamen durdurmak"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-135",
+   "q": "El sanatları, fabrika üretiminin hızıyla rekabet edemiyor. Hâlbuki elde üretilen her parça, ustasının emeğini ve bölgesinin damgasını barındırır. Tasarım-zanaat iş birlikleri, bu kültürel birikimi günümüz piyasasıyla tanıştırıyor.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Tasarımcılar ile zanaatkârları ortak projelerde buluşturmak",
+    "El yapımı ürünlere yüksek vergi uygulamak",
+    "El sanatlarını yalnızca müzelerde sergilemek",
+    "Seri üretimi tamamen durdurmak"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-136",
+   "q": "Uzaktan çalışma, ofis kültürünü kökten değiştirdi. Zamandan tasarruf sağlarken sosyal izolasyon riski doğurdu. Şirketler, hibrit modellerle verimlilik ile aidiyet duygusu arasında denge arıyor.\nBu parçada uzaktan çalışmanın hangi olumsuz etkisine değinilmektedir?",
+   "choices": [
+    "İnternet altyapısının yetersiz kalması",
+    "Sosyal izolasyon ve aidiyet duygusunun zayıflaması",
+    "Çalışanların ücretlerinin düşmesi",
+    "Mesai saatlerinin düzensizleşmesi"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-137",
+   "q": "Uzaktan çalışma, ofis kültürünü kökten değiştirdi. Zamandan tasarruf sağlarken sosyal izolasyon riski doğurdu. Şirketler, hibrit modellerle verimlilik ile aidiyet duygusu arasında denge arıyor.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "İnternet altyapısının yetersiz kalması",
+    "Sosyal izolasyon ve aidiyet duygusunun zayıflaması",
+    "Mesai saatlerinin düzensizleşmesi",
+    "Çalışanların ücretlerinin düşmesi"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-138",
+   "q": "Uzaktan mesai düzeni çalışma hayatını temelden sarstı. Yolda geçen süreyi kazandırırken yalnızlık hissini büyüttü. Kurumlar, karma çalışma modeliyle üretkenlik ve kuruma bağlılık arasında orta yol bulmaya çabalıyor.\nBu parçada uzaktan çalışmanın hangi olumsuz etkisine değinilmektedir?",
+   "choices": [
+    "Mesai saatlerinin düzensizleşmesi",
+    "Sosyal izolasyon ve aidiyet duygusunun zayıflaması",
+    "Çalışanların ücretlerinin düşmesi",
+    "İnternet altyapısının yetersiz kalması"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-139",
+   "q": "Uzaktan mesai düzeni çalışma hayatını temelden sarstı. Yolda geçen süreyi kazandırırken yalnızlık hissini büyüttü. Kurumlar, karma çalışma modeliyle üretkenlik ve kuruma bağlılık arasında orta yol bulmaya çabalıyor.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Çalışanların ücretlerinin düşmesi",
+    "İnternet altyapısının yetersiz kalması",
+    "Mesai saatlerinin düzensizleşmesi",
+    "Sosyal izolasyon ve aidiyet duygusunun zayıflaması"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-140",
+   "q": "Trafik kazalarının büyük bölümü sürücü hatasından kaynaklanır. Hız ihlali, yorgunluk ve dikkat dağınıklığı en sık görülen nedenlerdir. Savunmacı sürüş eğitimi, olası hataları öngörerek kaza riskini belirgin biçimde düşürür.\nBu parçada trafik kazalarının en yaygın nedeni olarak ne gösterilmektedir?",
+   "choices": [
+    "Yoğun kar yağışı ve buzlanma",
+    "Hız, yorgunluk ve dikkat dağınıklığı gibi sürücü kaynaklı hatalar",
+    "Bozuk yol ve işaret eksikliği",
+    "Araçların teknik donanım yetersizliği"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-141",
+   "q": "Trafik kazalarının büyük bölümü sürücü hatasından kaynaklanır. Hız ihlali, yorgunluk ve dikkat dağınıklığı en sık görülen nedenlerdir. Savunmacı sürüş eğitimi, olası hataları öngörerek kaza riskini belirgin biçimde düşürür.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Bozuk yol ve işaret eksikliği",
+    "Araçların teknik donanım yetersizliği",
+    "Yoğun kar yağışı ve buzlanma",
+    "Hız, yorgunluk ve dikkat dağınıklığı gibi sürücü kaynaklı hatalar"
+   ],
+   "answer": 3,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-142",
+   "q": "Kazaların ana sebebi çoğunlukla sürücüden kaynaklı yanlışlardır. Aşırı hız, bitkinlik ve cep telefonuyla ilgilenme başı çeker. Savunmacı sürüş teknikleri, tehlikeyi önceden sezip kaçınmayı öğreterek riski gözle görülür azaltır.\nBu parçada trafik kazalarının en yaygın nedeni olarak ne gösterilmektedir?",
+   "choices": [
+    "Araçların teknik donanım yetersizliği",
+    "Bozuk yol ve işaret eksikliği",
+    "Hız, yorgunluk ve dikkat dağınıklığı gibi sürücü kaynaklı hatalar",
+    "Yoğun kar yağışı ve buzlanma"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-143",
+   "q": "Kazaların ana sebebi çoğunlukla sürücüden kaynaklı yanlışlardır. Aşırı hız, bitkinlik ve cep telefonuyla ilgilenme başı çeker. Savunmacı sürüş teknikleri, tehlikeyi önceden sezip kaçınmayı öğreterek riski gözle görülür azaltır.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Hız, yorgunluk ve dikkat dağınıklığı gibi sürücü kaynaklı hatalar",
+    "Yoğun kar yağışı ve buzlanma",
+    "Araçların teknik donanım yetersizliği",
+    "Bozuk yol ve işaret eksikliği"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-144",
+   "q": "Çocuklara sınır koymak, onları kısıtlamak değil güven vermektir. Kuralların tutarlı olduğu evlerde büyüyen çocuklar, davranışlarının sonuçlarını öngörmeyi öğrenir. Değişken tepkiler ise çocukta kaygı ve tutarsızlık üretir.\nBu parçada çocuk eğitiminde hangi ilke savunulmaktadır?",
+   "choices": [
+    "Kuralların tutarlı uygulanmasının çocuğa güven ve öngörü kazandırması",
+    "Ceza yönteminin tek disiplin aracı olması",
+    "Kuralların yaşa göre tamamen kaldırılması",
+    "Çocuğun her isteğinin koşulsuz karşılanması"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-145",
+   "q": "Çocuklara sınır koymak, onları kısıtlamak değil güven vermektir. Kuralların tutarlı olduğu evlerde büyüyen çocuklar, davranışlarının sonuçlarını öngörmeyi öğrenir. Değişken tepkiler ise çocukta kaygı ve tutarsızlık üretir.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Kuralların yaşa göre tamamen kaldırılması",
+    "Ceza yönteminin tek disiplin aracı olması",
+    "Kuralların tutarlı uygulanmasının çocuğa güven ve öngörü kazandırması",
+    "Çocuğun her isteğinin koşulsuz karşılanması"
+   ],
+   "answer": 2,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-146",
+   "q": "Çocuğa kural koymak sınırlamak anlamına gelmez; güvenli bir çerçeve sunar. Tutarlı kurallarla büyüyen çocuk, eylemlerinin bedelini önceden kestirebilir. Gününe göre değişen tepkiler ise çocuğu huzursuz ve kararsız yapar.\nBu parçada çocuk eğitiminde hangi ilke savunulmaktadır?",
+   "choices": [
+    "Kuralların tutarlı uygulanmasının çocuğa güven ve öngörü kazandırması",
+    "Çocuğun her isteğinin koşulsuz karşılanması",
+    "Ceza yönteminin tek disiplin aracı olması",
+    "Kuralların yaşa göre tamamen kaldırılması"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-147",
+   "q": "Çocuğa kural koymak sınırlamak anlamına gelmez; güvenli bir çerçeve sunar. Tutarlı kurallarla büyüyen çocuk, eylemlerinin bedelini önceden kestirebilir. Gününe göre değişen tepkiler ise çocuğu huzursuz ve kararsız yapar.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
+   "choices": [
+    "Kuralların tutarlı uygulanmasının çocuğa güven ve öngörü kazandırması",
+    "Ceza yönteminin tek disiplin aracı olması",
+    "Kuralların yaşa göre tamamen kaldırılması",
+    "Çocuğun her isteğinin koşulsuz karşılanması"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-148",
+   "q": "Anadolu'nun fay hatları üzerinde kurulu kentlerinde deprem bilinci hayati önem taşır. Bina denetimi kadar, okullardaki tatbikatlar da can kurtarır. Afet sonrası değil, afet öncesi hazırlık kayıpları azaltır.\nBu parçada asıl vurgulanan nedir?",
+   "choices": [
+    "Afet öncesi hazırlığın can kaybını azaltmadaki belirleyiciliği",
+    "Bina denetiminin gereksiz bir maliyet olduğu",
+    "Tatbikatların okul programından çıkarılması gerektiği",
+    "Depremlerin yalnızca Doğu Anadolu'da görüldüğü"
+   ],
+   "answer": 0,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-149",
+   "q": "Anadolu'nun fay hatları üzerinde kurulu kentlerinde deprem bilinci hayati önem taşır. Bina denetimi kadar, okullardaki tatbikatlar da can kurtarır. Afet sonrası değil, afet öncesi hazırlık kayıpları azaltır.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Bina denetiminin gereksiz bir maliyet olduğu",
+    "Afet öncesi hazırlığın can kaybını azaltmadaki belirleyiciliği",
+    "Depremlerin yalnızca Doğu Anadolu'da görüldüğü",
+    "Tatbikatların okul programından çıkarılması gerektiği"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
+  },
+  {
+   "id": "paragraf-150",
+   "q": "Deprem kuşağındaki Türkiye'de hazırlıklı olmak ölüm kalım meselesidir. Sağlam yapı denetimi ne kadar önemliyse düzenli okul tatbikatları da o kadar değerlidir. Kayıpları azaltan şey, felaketten sonraki çabalardan çok önceki hazırlıktır.\nBu parçada asıl vurgulanan nedir?",
+   "choices": [
+    "Bina denetiminin gereksiz bir maliyet olduğu",
+    "Afet öncesi hazırlığın can kaybını azaltmadaki belirleyiciliği",
+    "Depremlerin yalnızca Doğu Anadolu'da görüldüğü",
+    "Tatbikatların okul programından çıkarılması gerektiği"
+   ],
+   "answer": 1,
+   "explanation": "Doğru seçenek, parçanın ana düşüncesini eksiksiz yansıtır; diğerleri parçada desteklenmeyen ya da parçayla çelişen yargılardır."
   }
  ]
 }
