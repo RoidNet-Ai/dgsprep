@@ -1,40 +1,40 @@
 {
- "categories": [
-  {
-   "id": "turkce-anlam",
-   "count": 60,
-   "titleKey": "subTurkceAnlam",
-   "icon": "text_fields"
-  },
-  {
-   "id": "paragraf",
-   "count": 150,
-   "titleKey": "subParagraf",
-   "icon": "article"
-  },
-  {
-   "id": "sozel-mantik",
-   "count": 91,
-   "titleKey": "subSozelMantik",
-   "icon": "psychology"
-  },
-  {
-   "id": "mat-temel",
-   "count": 150,
-   "titleKey": "subMatTemel",
-   "icon": "calculate"
-  },
-  {
-   "id": "mat-problemler",
-   "count": 151,
-   "titleKey": "subMatProblemler",
-   "icon": "functions"
-  },
-  {
-   "id": "geometri",
-   "count": 150,
-   "titleKey": "subGeometri",
-   "icon": "architecture"
-  }
- ]
+  "categories": [
+    {
+      "id": "turkce-anlam",
+      "count": 107,
+      "titleKey": "subTurkceAnlam",
+      "icon": "text_fields"
+    },
+    {
+      "id": "paragraf",
+      "count": 150,
+      "titleKey": "subParagraf",
+      "icon": "article"
+    },
+    {
+      "id": "sozel-mantik",
+      "count": 91,
+      "titleKey": "subSozelMantik",
+      "icon": "psychology"
+    },
+    {
+      "id": "mat-temel",
+      "count": 150,
+      "titleKey": "subMatTemel",
+      "icon": "calculate"
+    },
+    {
+      "id": "mat-problemler",
+      "count": 151,
+      "titleKey": "subMatProblemler",
+      "icon": "functions"
+    },
+    {
+      "id": "geometri",
+      "count": 150,
+      "titleKey": "subGeometri",
+      "icon": "architecture"
+    }
+  ]
 }
