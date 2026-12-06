@@ -2,7 +2,7 @@
  "categories": [
   {
    "id": "turkce-anlam",
-   "count": 30,
+   "count": 60,
    "titleKey": "subTurkceAnlam",
    "icon": "text_fields"
   },
@@ -20,19 +20,19 @@
   },
   {
    "id": "mat-temel",
-   "count": 30,
+   "count": 150,
    "titleKey": "subMatTemel",
    "icon": "calculate"
   },
   {
    "id": "mat-problemler",
-   "count": 31,
+   "count": 151,
    "titleKey": "subMatProblemler",
    "icon": "functions"
   },
   {
    "id": "geometri",
-   "count": 30,
+   "count": 150,
    "titleKey": "subGeometri",
    "icon": "architecture"
   }
