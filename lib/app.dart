@@ -44,7 +44,8 @@ class LetPrepAppState extends State<LetPrepApp> {
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
       theme: ThemeData(
         useMaterial3: true,
-        fontFamilyFallback: const ['NotoSansArabic'],
+        fontFamily: 'Poppins',
+        fontFamilyFallback: const ['Almarai'],
         colorScheme: ColorScheme.fromSeed(seedColor: kOrange),
         scaffoldBackgroundColor: kPaper,
         appBarTheme: const AppBarTheme(
