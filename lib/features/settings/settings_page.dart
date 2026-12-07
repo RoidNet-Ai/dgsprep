@@ -22,6 +22,7 @@ class SettingsPage extends StatelessWidget {
               title: Text(S.t('language')),
               subtitle: Text(S.t('currentLanguage')),
               trailing: FilledButton.tonal(
+                style: FilledButton.styleFrom(minimumSize: const Size(0, 40)),
                 onPressed: onToggleLanguage,
                 child: Text(S.t('switchLanguage')),
               ),
@@ -36,47 +37,63 @@ class SettingsPage extends StatelessWidget {
                   MaterialPageRoute(builder: (_) => const PaywallPage())),
             ),
           ),
-          Card(
-            child: Padding(
-              padding: const EdgeInsets.all(16),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(S.t('examInfo'),
-                      style: Theme.of(context).textTheme.bodyMedium),
-                  const SizedBox(height: 8),
-                  Text(S.t('questionsEnglishNote'),
-                      style: Theme.of(context).textTheme.bodySmall),
-                ],
-              ),
-            ),
-          ),
-          Card(
-            child: Padding(
-              padding: const EdgeInsets.all(16),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(S.t('about'),
-                      style: Theme.of(context).textTheme.titleMedium),
-                  const SizedBox(height: 8),
-                  Text(S.t('aboutBody')),
-                  const SizedBox(height: 8),
-                  Text(S.t('disclaimer'),
-                      style: Theme.of(context).textTheme.bodySmall),
-                  const SizedBox(height: 4),
-                  Text(S.t('privacy'),
-                      style: Theme.of(context).textTheme.bodySmall),
-                  const SizedBox(height: 8),
-                  Text(S.t('sources'),
-                      style: Theme.of(context).textTheme.bodySmall),
-                  Text(S.t('sourcesBody'),
-                      style: Theme.of(context).textTheme.bodySmall),
-                ],
-              ),
-            ),
-          ),
+          const SizedBox(height: 10),
+          _Fold(
+              icon: Icons.info_outline_rounded,
+              title: S.t('tabExam'),
+              children: [
+                Text(S.t('examInfo')),
+                const SizedBox(height: 8),
+                Text(S.t('questionsEnglishNote'),
+                    style: Theme.of(context).textTheme.bodySmall),
+              ]),
+          const SizedBox(height: 10),
+          _Fold(
+              icon: Icons.help_outline_rounded,
+              title: S.t('about'),
+              children: [
+                Text(S.t('aboutBody')),
+                const SizedBox(height: 8),
+                Text(S.t('disclaimer'),
+                    style: Theme.of(context).textTheme.bodySmall),
+                const SizedBox(height: 4),
+                Text(S.t('privacy'),
+                    style: Theme.of(context).textTheme.bodySmall),
+              ]),
+          const SizedBox(height: 10),
+          _Fold(
+              icon: Icons.menu_book_outlined,
+              title: S.t('sources'),
+              children: [
+                Text(S.t('sourcesBody'),
+                    style: Theme.of(context).textTheme.bodySmall),
+              ]),
         ],
+      ),
+    );
+  }
+}
+
+class _Fold extends StatelessWidget {
+  const _Fold(
+      {required this.icon, required this.title, required this.children});
+
+  final IconData icon;
+  final String title;
+  final List<Widget> children;
+
+  @override
+  Widget build(BuildContext context) {
+    return Card(
+      clipBehavior: Clip.antiAlias,
+      child: ExpansionTile(
+        leading: Icon(icon, color: kOrange),
+        title: Text(title, style: const TextStyle(fontWeight: FontWeight.w700)),
+        shape: const Border(),
+        collapsedShape: const Border(),
+        childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+        expandedCrossAxisAlignment: CrossAxisAlignment.start,
+        children: children,
       ),
     );
   }

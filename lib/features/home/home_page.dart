@@ -1,7 +1,9 @@
+import 'dart:math';
+
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import '../../app.dart';
+import '../../core/config/free_tier.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/models/question.dart';
 import '../../core/services/pro_service.dart';
@@ -10,9 +12,6 @@ import '../../widgets/ad_banner.dart';
 import '../mock/mock_exam_page.dart';
 import '../paywall/paywall_page.dart';
 import '../quiz/quiz_page.dart';
-
-/// Free sample per the pack's paywall plan: arithmetic bank free.
-const kFreeBanks = {'turkce-anlam'};
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -23,8 +22,12 @@ class HomePage extends StatefulWidget {
 
 class _HomePageState extends State<HomePage> {
   bool _isPro = false;
-  final Map<String, int> _best = {};
-  List<String> _mockHistory = [];
+  bool _mockUsedToday = false;
+  final Map<String, int> _done = {};
+  int _best = -1;
+  List<Subject> _subs = const [];
+
+  static String _today() => DateTime.now().toIso8601String().substring(0, 10);
 
   @override
   void initState() {
@@ -39,168 +42,248 @@ class _HomePageState extends State<HomePage> {
     if (!mounted) return;
     setState(() {
       _isPro = pro;
+      _subs = subs;
       for (final s in subs) {
-        _best[s.id] = prefs.getInt('best_${s.id}') ?? -1;
+        _done[s.id] = prefs.getInt('done_${s.id}') ?? 0;
       }
-      _best['mock'] = prefs.getInt('best_mock') ?? -1;
-      _mockHistory = prefs.getStringList('mockscore_mock') ?? const [];
+      _best = prefs.getInt('best_mock') ?? -1;
+      _mockUsedToday = prefs.getString('mock_free_day') == _today();
     });
   }
 
-  Future<List<Question>> _mixed(int count) async {
-    final subs = await QuestionRepository.subjects();
-    final banks = <List<Question>>[];
-    for (final s in subs) {
-      banks.add(await QuestionRepository.bank(s.id));
-    }
+  /// Questions this user can open: everything for Pro, otherwise the free
+  /// part of each bank.
+  Future<List<Question>> _openPool() async {
     final out = <Question>[];
-    var i = 0;
-    while (out.length < count) {
-      for (final bank in banks) {
-        if (i < bank.length && out.length < count) {
-          out.add(bank[i]);
-        }
-      }
-      i++;
+    for (final s in _subs) {
+      final bank = await QuestionRepository.bank(s.id);
+      out.addAll(_isPro ? bank : bank.take(kFreeLimit));
     }
     return out;
   }
 
-  Future<void> _openPaywall(String noteKey) async {
-    ScaffoldMessenger.of(context)
-        .showSnackBar(SnackBar(content: Text(S.t(noteKey))));
+  Future<void> _openPaywall() async {
     await Navigator.of(context)
         .push(MaterialPageRoute(builder: (_) => const PaywallPage()));
     _load();
   }
 
-  Future<void> _startMock() async {
-    if (!_isPro) return _openPaywall('mockPro');
-    final picked = await _mixed(50);
+  Future<void> _quick() async {
+    final pool = await _openPool()
+      ..shuffle(Random());
     if (!mounted) return;
-    final done = await Navigator.of(context).push<bool>(MaterialPageRoute(
+    await Navigator.of(context).push<bool>(MaterialPageRoute(
+        builder: (_) => QuizPage(
+            questions: pool.take(10).toList(),
+            title: S.t('quickTitle'),
+            quizId: 'quick')));
+    _load();
+  }
+
+  Future<void> _startMock() async {
+    if (!_isPro && _mockUsedToday) return _openPaywall();
+    final pool = await _openPool()
+      ..shuffle(Random());
+    if (!_isPro) {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setString('mock_free_day', _today());
+    }
+    if (!mounted) return;
+    await Navigator.of(context).push<bool>(MaterialPageRoute(
         builder: (_) => MockExamPage(
-            questions: picked,
-            title: S.t('mockExam'),
+            questions: pool.take(50).toList(),
+            title: S.t('mockShort'),
             quizId: 'mock',
             timeLimit: const Duration(minutes: 60))));
-    if (done == true) _load();
+    _load();
   }
 
   Future<void> _startBank(Subject s) async {
-    if (!_isPro && !kFreeBanks.contains(s.id)) {
-      return _openPaywall('bankPro');
-    }
     final qs = await QuestionRepository.bank(s.id);
     if (!mounted) return;
-    final done = await Navigator.of(context).push<bool>(MaterialPageRoute(
+    final done = _done[s.id] ?? 0;
+    await Navigator.of(context).push<bool>(MaterialPageRoute(
         builder: (_) => QuizPage(
-            questions: qs, title: S.t(s.titleKey), quizId: s.id)));
-    if (done == true) _load();
+              questions: qs,
+              title: S.t(s.titleKey),
+              quizId: s.id,
+              startIndex: done >= qs.length ? 0 : done,
+              freeLimit: _isPro ? null : kFreeLimit,
+            )));
+    _load();
   }
 
   IconData _icon(String name) => switch (name) {
-        'spellcheck' => Icons.spellcheck,
-        'menu_book' => Icons.menu_book,
-        'school' => Icons.school,
-        'fact_check' => Icons.fact_check,
-        _ => Icons.category,
+        'spellcheck' || 'text_fields' => Icons.text_fields_rounded,
+        'menu_book' || 'article' => Icons.article_rounded,
+        'psychology' => Icons.psychology_rounded,
+        'calculate' => Icons.calculate_rounded,
+        'school' => Icons.functions_rounded,
+        'fact_check' => Icons.change_history_rounded,
+        _ => Icons.category_rounded,
       };
 
   @override
   Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    final total = _subs.fold<int>(0, (a, s) => a + s.count);
+    final done = _subs.fold<int>(
+        0, (a, s) => a + min(_done[s.id] ?? 0, s.count));
     return Scaffold(
       appBar: AppBar(title: Text(S.t('appTitle'))),
       body: Column(
         children: [
           Expanded(
-            child: FutureBuilder<List<Subject>>(
-              future: QuestionRepository.subjects(),
-              builder: (context, snap) {
-                final subs = snap.data ?? const <Subject>[];
-                return ListView(
-                  padding: const EdgeInsets.all(16),
-                  children: [
-                    Card(
-                      color: kOrange.withValues(alpha: 0.08),
-                      child: ListTile(
-                        leading: const Icon(Icons.timer, color: kOrange),
-                        title: Text(S.t('mockExam')),
-                        subtitle: Text(S.t('mockDesc')),
-                        trailing: _isPro
-                            ? ((_best['mock'] ?? -1) >= 0
-                                ? Text('${S.t('best')}: ${_best['mock']}%')
-                                : const Icon(Icons.chevron_right))
-                            : const Icon(Icons.lock_outline, color: kOrange),
-                        onTap: _startMock,
-                      ),
+            child: ListView(
+              padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
+              children: [
+                Container(
+                  padding: const EdgeInsets.all(20),
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(24),
+                    gradient: const LinearGradient(
+                      begin: Alignment.topLeft,
+                      end: Alignment.bottomRight,
+                      colors: [Color(0xFF8A2A0B), Color(0xFFD9541A)],
                     ),
-                    const SizedBox(height: 8),
-                    for (final s in subs)
-                      Card(
-                        child: ListTile(
-                          leading: Icon(_icon(s.icon), color: kOrange),
-                          title: Row(
+                  ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(S.t('yourProgress'),
+                          style: const TextStyle(
+                              color: Color(0xFFFFE2CF), fontSize: 14)),
+                      const SizedBox(height: 6),
+                      Text('$done / $total',
+                          textDirection: TextDirection.ltr,
+                          style: const TextStyle(
+                              color: Colors.white,
+                              fontSize: 32,
+                              fontWeight: FontWeight.w800)),
+                      const SizedBox(height: 12),
+                      ClipRRect(
+                        borderRadius: BorderRadius.circular(8),
+                        child: LinearProgressIndicator(
+                          value: total == 0 ? 0 : done / total,
+                          minHeight: 8,
+                          color: const Color(0xFFFFC440),
+                          backgroundColor: Colors.white24,
+                        ),
+                      ),
+                      const SizedBox(height: 18),
+                      FilledButton.icon(
+                        onPressed: _subs.isEmpty ? null : _quick,
+                        style: FilledButton.styleFrom(
+                          backgroundColor: Colors.white,
+                          foregroundColor: const Color(0xFF8A2A0B),
+                        ),
+                        icon: const Icon(Icons.bolt_rounded),
+                        label: Text(S.t('quickStart')),
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: 14),
+                Card(
+                  child: ListTile(
+                    contentPadding:
+                        const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+                    leading: CircleAvatar(
+                      backgroundColor: cs.primaryContainer,
+                      child: Icon(Icons.timer_rounded, color: cs.primary),
+                    ),
+                    title: Text(S.t('mockShort'),
+                        style: const TextStyle(fontWeight: FontWeight.w700)),
+                    subtitle: Text(!_isPro && _mockUsedToday
+                        ? S.t('mockUsed')
+                        : (_best >= 0
+                            ? '${S.t('mockDesc')} · ${S.t('best')} $_best%'
+                            : S.t('mockDesc'))),
+                    trailing: Icon(
+                        !_isPro && _mockUsedToday
+                            ? Icons.lock_outline_rounded
+                            : Icons.chevron_right_rounded,
+                        color: cs.primary),
+                    onTap: _subs.isEmpty ? null : _startMock,
+                  ),
+                ),
+                const SizedBox(height: 22),
+                Text(S.t('banks'),
+                    style: const TextStyle(
+                        fontSize: 18, fontWeight: FontWeight.w700)),
+                const SizedBox(height: 10),
+                for (final s in _subs)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 10),
+                    child: Card(
+                      child: InkWell(
+                        borderRadius: BorderRadius.circular(18),
+                        onTap: () => _startBank(s),
+                        child: Padding(
+                          padding: const EdgeInsets.all(14),
+                          child: Row(
                             children: [
-                              Flexible(child: Text(S.t(s.titleKey))),
-                              const SizedBox(width: 8),
-                              Container(
-                                padding: const EdgeInsets.symmetric(
-                                    horizontal: 6, vertical: 2),
-                                decoration: BoxDecoration(
-                                  color: kFreeBanks.contains(s.id)
-                                      ? Colors.green.shade100
-                                      : Colors.amber.shade100,
-                                  borderRadius: BorderRadius.circular(4),
-                                ),
-                                child: Text(
-                                  kFreeBanks.contains(s.id)
-                                      ? S.t('freeTag')
-                                      : S.t('proTag'),
-                                  style: const TextStyle(fontSize: 11),
+                              CircleAvatar(
+                                radius: 22,
+                                backgroundColor: cs.primaryContainer,
+                                child: Icon(_icon(s.icon), color: cs.primary),
+                              ),
+                              const SizedBox(width: 14),
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(S.t(s.titleKey),
+                                        style: const TextStyle(
+                                            fontSize: 15,
+                                            fontWeight: FontWeight.w700)),
+                                    const SizedBox(height: 4),
+                                    Text(
+                                        '${min(_done[s.id] ?? 0, s.count)} / ${s.count}',
+                                        textDirection: TextDirection.ltr,
+                                        style: TextStyle(
+                                            fontSize: 13,
+                                            color: cs.onSurfaceVariant)),
+                                    const SizedBox(height: 8),
+                                    ClipRRect(
+                                      borderRadius: BorderRadius.circular(6),
+                                      child: LinearProgressIndicator(
+                                        value: s.count == 0
+                                            ? 0
+                                            : min(_done[s.id] ?? 0, s.count) /
+                                                s.count,
+                                        minHeight: 6,
+                                        backgroundColor: cs.primaryContainer,
+                                      ),
+                                    ),
+                                  ],
                                 ),
                               ),
+                              Icon(Icons.chevron_right_rounded,
+                                  color: cs.onSurfaceVariant),
                             ],
                           ),
-                          subtitle: Text('${s.count} ${S.t('questionsWithRationale')}'),
-                          trailing: (_best[s.id] ?? -1) >= 0
-                              ? Text('${S.t('best')}: ${_best[s.id]}%')
-                              : (!_isPro && !kFreeBanks.contains(s.id)
-                                  ? const Icon(Icons.lock_outline,
-                                      color: kOrange)
-                                  : const Icon(Icons.chevron_right)),
-                          onTap: () => _startBank(s),
-                        ),
-                      ),
-                    const SizedBox(height: 8),
-                    Card(
-                      child: Padding(
-                        padding: const EdgeInsets.all(12),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(S.t('history'),
-                                style:
-                                    Theme.of(context).textTheme.titleSmall),
-                            const SizedBox(height: 4),
-                            Text(
-                              _mockHistory.isEmpty
-                                  ? S.t('noHistory')
-                                  : _mockHistory.reversed.take(5).join('  -  '),
-                            ),
-                          ],
                         ),
                       ),
                     ),
-                    Padding(
-                      padding: const EdgeInsets.all(8),
-                      child: Text(S.t('questionsEnglishNote'),
-                          textAlign: TextAlign.center,
-                          style: Theme.of(context).textTheme.bodySmall),
-                    ),
-                  ],
-                );
-              },
+                  ),
+                if (!_isPro)
+                  Padding(
+                    padding: const EdgeInsets.only(top: 6),
+                    child: Text(
+                        '${S.t('freeNote')} $kFreeLimit',
+                        textAlign: TextAlign.center,
+                        style: TextStyle(
+                            fontSize: 13, color: cs.onSurfaceVariant)),
+                  ),
+                Padding(
+                  padding: const EdgeInsets.all(12),
+                  child: Text(S.t('questionsEnglishNote'),
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                          fontSize: 12, color: cs.onSurfaceVariant)),
+                ),
+              ],
             ),
           ),
           AdBanner(isPro: _isPro),

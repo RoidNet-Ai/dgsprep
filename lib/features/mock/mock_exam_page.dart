@@ -3,10 +3,10 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import '../../app.dart';
 import '../../core/models/question.dart';
 import '../../core/quiz_layout.dart';
 import '../../l10n/strings.dart';
+import '../../widgets/choice_tile.dart';
 
 /// Timed mock: 50 questions / 12 minutes (or 30 / 8 for the speed drill).
 /// Score = number correct, matching the real format. Unanswered questions
@@ -90,46 +90,54 @@ class _MockExamPageState extends State<MockExamPage> {
     final shown = laidOut(q.choices, _index);
     final mm = (_secondsLeft ~/ 60).toString().padLeft(2, '0');
     final ss = (_secondsLeft % 60).toString().padLeft(2, '0');
+    final cs = Theme.of(context).colorScheme;
+    final low = _secondsLeft < 60;
     return Scaffold(
       appBar: AppBar(
-        title: Text(widget.title),
+        title: Text(widget.title, maxLines: 1, overflow: TextOverflow.ellipsis),
         actions: [
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16),
-            child: Center(
-              child: Text(
-                '$mm:$ss',
-                style: TextStyle(
-                  fontSize: 18,
-                  fontWeight: FontWeight.bold,
-                  color: _secondsLeft < 60 ? Colors.yellow : Colors.white,
-                ),
-              ),
+          Container(
+            margin: const EdgeInsetsDirectional.only(end: 16),
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+            decoration: BoxDecoration(
+              color: low ? const Color(0xFFFDECEA) : cs.primaryContainer,
+              borderRadius: BorderRadius.circular(20),
             ),
+            child: Text('$mm:$ss',
+                style: TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w700,
+                    color: low ? const Color(0xFFB3261E) : cs.onPrimaryContainer)),
           ),
         ],
+        bottom: PreferredSize(
+          preferredSize: const Size.fromHeight(4),
+          child: LinearProgressIndicator(
+            value: (_index + 1) / widget.questions.length,
+            minHeight: 4,
+            backgroundColor: cs.primaryContainer,
+          ),
+        ),
       ),
       body: ListView(
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.fromLTRB(16, 20, 16, 24),
         children: [
-          LinearProgressIndicator(
-            value: (_index + 1) / widget.questions.length,
-            color: kOrange,
-            backgroundColor: kOrange.withValues(alpha: 0.12),
-          ),
-          const SizedBox(height: 8),
           Text(
               '${S.t('question')} ${_index + 1} ${S.t('ofWord')} ${widget.questions.length}',
-              style: Theme.of(context).textTheme.bodySmall),
+              style: TextStyle(color: cs.onSurfaceVariant)),
           const SizedBox(height: 8),
-          Text(q.q, style: Theme.of(context).textTheme.titleMedium),
-          const SizedBox(height: 16),
+          Text(q.q,
+              textDirection: TextDirection.ltr,
+              style: const TextStyle(
+                  fontSize: 18, height: 1.5, fontWeight: FontWeight.w600)),
+          const SizedBox(height: 20),
           for (var i = 0; i < shown.length; i++)
             Padding(
-              padding: const EdgeInsets.only(bottom: 8),
-              child: Card(
-                child: ListTile(title: Text(shown[i]), onTap: () => _pick(i)),
-              ),
+              padding: const EdgeInsets.only(bottom: 10),
+              child: ChoiceTile(
+                  letter: String.fromCharCode(65 + i),
+                  text: shown[i],
+                  onTap: () => _pick(i)),
             ),
         ],
       ),

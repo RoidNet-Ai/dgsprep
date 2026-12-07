@@ -60,19 +60,16 @@ class _PaywallPageState extends State<PaywallPage> {
               textAlign: TextAlign.center,
               style: Theme.of(context).textTheme.bodyMedium),
           const SizedBox(height: 24),
-          Card(
-            child: Padding(
-              padding: const EdgeInsets.all(16),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(S.t('proFeature1')),
-                  const SizedBox(height: 8),
-                  Text(S.t('proFeature2')),
-                ],
-              ),
+          for (final k in const ['proFeature1', 'proFeature2', 'proRemoveAds'])
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 6),
+              child: Row(children: [
+                const Icon(Icons.check_circle_rounded, color: Color(0xFF1E7B3A)),
+                const SizedBox(width: 12),
+                Expanded(
+                    child: Text(S.t(k), style: const TextStyle(fontSize: 16))),
+              ]),
             ),
-          ),
           const SizedBox(height: 24),
           if (!_loaded)
             const Center(child: CircularProgressIndicator(strokeWidth: 2))

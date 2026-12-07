@@ -12,6 +12,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:dgsprep/app.dart';
 import 'package:dgsprep/l10n/strings.dart';
+import 'package:dgsprep/widgets/choice_tile.dart';
 
 Future<void> _font(String family, List<String> paths) async {
   final loader = FontLoader(family);
@@ -86,6 +87,8 @@ void main() {
       }
 
       Future<void> open(String label) async {
+        await tester.scrollUntilVisible(find.text(label), 200,
+            scrollable: find.byType(Scrollable).first);
         await tester.tap(find.text(label));
         await tester.runAsync(() async {
           await Future<void>.delayed(const Duration(milliseconds: 500));
@@ -98,46 +101,46 @@ void main() {
         S.lang = code;
         lang = code;
         n = 0;
-        SharedPreferences.setMockInitialValues({'is_premium': true});
+        SharedPreferences.setMockInitialValues({'done_turkce-anlam': 64, 'done_paragraf': 22, 'done_sozel-mantik': 9, 'done_mat-temel': 41, 'done_mat-problemler': 15, 'done_geometri': 6, 'best_mock': 68});
         await pump(LetPrepApp(initialLocale: Locale(code)));
         await loadAssets();
         await shoot(); // 1 home
         await open(S.t('subTurkceAnlam'));
         await shoot(); // 2 question
-        await tester.tap(find.byType(Card).first);
+        await tester.tap(find.byType(ChoiceTile).first);
         await settle(2);
         await shoot(); // 3 answered + rationale
         await pump(LetPrepApp(initialLocale: Locale(code)));
         await loadAssets();
         await open(S.t('subSozelMantik'));
-        await tester.tap(find.byType(Card).first);
+        await tester.tap(find.byType(ChoiceTile).first);
         await settle(2);
         await shoot(); // 4 logic answered
         await pump(LetPrepApp(initialLocale: Locale(code)));
         await loadAssets();
         await open(S.t('subParagraf'));
-        await tester.tap(find.byType(Card).first);
+        await tester.tap(find.byType(ChoiceTile).first);
         await settle(2);
         await shoot(); // 5 paragraph answered
         await pump(LetPrepApp(initialLocale: Locale(code)));
         await loadAssets();
         await open(S.t('subGeometri'));
-        await tester.tap(find.byType(Card).first);
+        await tester.tap(find.byType(ChoiceTile).first);
         await settle(2);
         await shoot(); // 6 geometry answered
         await pump(LetPrepApp(initialLocale: Locale(code)));
         await loadAssets();
-        await open(S.t('mockExam'));
+        await open(S.t('mockShort'));
         await shoot(); // 7 timed mock
         await pump(LetPrepApp(initialLocale: Locale(code)));
         await loadAssets();
-        await tester.tap(find.byIcon(Icons.settings));
+        await tester.tap(find.byIcon(Icons.settings_rounded));
         await settle(2);
         await shoot(); // 8 settings
         SharedPreferences.setMockInitialValues({});
         await pump(LetPrepApp(initialLocale: Locale(code)));
         await loadAssets();
-        await tester.tap(find.byIcon(Icons.settings));
+        await tester.tap(find.byIcon(Icons.settings_rounded));
         await settle(2);
         await tester.tap(find.text(S.t('getPro')));
         await shoot(); // 9 paywall

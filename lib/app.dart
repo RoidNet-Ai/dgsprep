@@ -5,7 +5,60 @@ import 'features/settings/settings_page.dart';
 import 'l10n/strings.dart';
 
 const kOrange = Color(0xFFBF360C);
-const kPaper = Color(0xFFFAF6FC);
+const kPaper = Color(0xFFFFF8F3);
+
+ThemeData _theme() {
+  final cs = ColorScheme.fromSeed(
+    seedColor: kOrange,
+    brightness: Brightness.light,
+  ).copyWith(surface: Colors.white, surfaceContainerHighest: const Color(0xFFF2E9E4));
+  final ar = S.lang == 'ar';
+  return ThemeData(
+    useMaterial3: true,
+    fontFamily: ar ? 'Almarai' : 'Poppins',
+    fontFamilyFallback: ar ? const ['Poppins'] : const ['Almarai'],
+    colorScheme: cs,
+    scaffoldBackgroundColor: kPaper,
+    appBarTheme: AppBarTheme(
+      backgroundColor: kPaper,
+      foregroundColor: const Color(0xFF2B1810),
+      elevation: 0,
+      scrolledUnderElevation: 0,
+      centerTitle: false,
+      titleTextStyle: TextStyle(
+        fontFamily: ar ? 'Almarai' : 'Poppins',
+        fontSize: 20,
+        fontWeight: FontWeight.w700,
+        color: const Color(0xFF2B1810),
+      ),
+    ),
+    cardTheme: CardThemeData(
+      color: Colors.white,
+      elevation: 0,
+      margin: EdgeInsets.zero,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(18),
+        side: BorderSide(color: cs.outlineVariant),
+      ),
+    ),
+    filledButtonTheme: FilledButtonThemeData(
+      style: FilledButton.styleFrom(
+        minimumSize: const Size.fromHeight(54),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        textStyle: TextStyle(
+            fontFamily: ar ? 'Almarai' : 'Poppins',
+            fontFamilyFallback: ar ? const ['Poppins'] : const ['Almarai'],
+            fontSize: 16,
+            fontWeight: FontWeight.w700),
+      ),
+    ),
+    navigationBarTheme: NavigationBarThemeData(
+      backgroundColor: Colors.white,
+      indicatorColor: cs.primaryContainer,
+      height: 68,
+    ),
+  );
+}
 
 class LetPrepApp extends StatefulWidget {
   const LetPrepApp({super.key, this.initialLocale});
@@ -42,17 +95,7 @@ class LetPrepAppState extends State<LetPrepApp> {
       locale: _locale,
       supportedLocales: const [Locale('en'), Locale('ar')],
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
-      theme: ThemeData(
-        useMaterial3: true,
-        fontFamily: 'Poppins',
-        fontFamilyFallback: const ['Almarai'],
-        colorScheme: ColorScheme.fromSeed(seedColor: kOrange),
-        scaffoldBackgroundColor: kPaper,
-        appBarTheme: const AppBarTheme(
-          backgroundColor: kOrange,
-          foregroundColor: Colors.white,
-        ),
-      ),
+      theme: _theme(),
       home: HomeShell(onToggleLanguage: toggleLanguage),
     );
   }
@@ -83,9 +126,9 @@ class HomeShellState extends State<HomeShell> {
         onDestinationSelected: (i) => setState(() => _tab = i),
         destinations: [
           NavigationDestination(
-              icon: const Icon(Icons.timer), label: S.t('tabHome')),
+              icon: const Icon(Icons.school_rounded), label: S.t('tabHome')),
           NavigationDestination(
-              icon: const Icon(Icons.settings), label: S.t('tabSettings')),
+              icon: const Icon(Icons.settings_rounded), label: S.t('tabSettings')),
         ],
       ),
     );
