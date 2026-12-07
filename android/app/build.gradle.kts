@@ -35,6 +35,12 @@ android {
             manifestPlaceholders["admobApplicationId"] = "ca-app-pub-3940256099942544~3347511713"
         }
         release {
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
             // Placeholder test app ID until the real AdMob app id is added.
             manifestPlaceholders["admobApplicationId"] = "ca-app-pub-3940256099942544~3347511713"
             // TODO: Add your own signing config for the release build.
