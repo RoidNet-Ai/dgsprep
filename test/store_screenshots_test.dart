@@ -93,10 +93,6 @@ void main() {
         await settle(3);
       }
 
-      Future<void> back() async {
-        await tester.pageBack();
-        await settle(2);
-      }
 
       Future<void> pass(String code) async {
         S.lang = code;
