@@ -94,7 +94,7 @@
         "Boş vaatlerle kimseyi kandıramazsın."
       ],
       "answer": 1,
-      "explanation": "İkinci cümlede \"boş\" içi dolu olmayan anlamında gerçek anlamındadır."
+      "explanation": "\"Oda boş olduğu için hemen yerleştik.\" cümlesinde \"boş\" içinde kimse ya da bir şey bulunmayan anlamındadır; gerçek anlamdır. \"Boş hayal\", \"boş konuşmak\" ve \"boş vaat\" ise yararsız, dayanaksız anlamlarıyla mecazdır."
     },
     {
       "id": "turkce-anlam-009",
@@ -429,7 +429,7 @@
         "Kalemi iki parçaya kırdı."
       ],
       "answer": 2,
-      "explanation": "Üçüncü cümlede \"kırmak\" üzmek, gücendirmek anlamındadır; diğerlerinde parçalamak veya rekoru geçmek anlamındadır.",
+      "explanation": "\"O sözleriyle arkadaşını kırdı.\" cümlesinde \"kırmak\" gücendirmek, üzmek anlamındadır. \"Camı kırmak\" ve \"kalemi kırmak\" parçalamayı, \"rekoru kırmak\" ise geçmeyi anlatır.",
       "id": "turkce-anlam-036"
     },
     {
@@ -501,7 +501,7 @@
         "Ne söyleyeceğini çoktan kararlaştırmıştı."
       ],
       "answer": 1,
-      "explanation": "İkinci cümlede \"söz ediyor diyebiliriz\" ifadesi \"şu anlamı taşıyor\" anlamındadır; diğerlerinde söylemek gerçek konuşma eylemidir.",
+      "explanation": "\"Bu tablo, sanatçının olgunluk döneminden söz ediyor diyebiliriz.\" cümlesinde \"söylemek\" yerine \"anlamına gelmek, bir şeyi göstermek\" kullanılabilir. \"Dersi tekrar etmemizi söyledi\", \"bana olanları söyledi\" ve \"ne söyleyeceğini kararlaştırmıştı\" cümlelerinde söylemek gerçek konuşma eylemidir.",
       "id": "turkce-anlam-042"
     },
     {
@@ -525,7 +525,7 @@
         "Toplantı saat 14.00'te başladı."
       ],
       "answer": 1,
-      "explanation": "İkinci cümlede herhangi bir kanıt olmadan bir grup hakkında kesin yargı verilmektedir; bu ön yargıdır.",
+      "explanation": "\"Sarışınlar şarkı söyleyemez, bunu herkes bilir.\" cümlesi, kanıt göstermeden bir grup hakkında kesin hüküm verdiği için ön yargıdır. \"Düzenli çalışmalı\", \"üç bölümden oluşuyor\" ve \"saat 14.00'te başladı\" ifadeleri ya öneri ya da doğrulanabilir bilgidir.",
       "id": "turkce-anlam-044"
     },
     {
@@ -585,7 +585,7 @@
         "Bu yol iki köyü birbirine bağlar."
       ],
       "answer": 2,
-      "explanation": "Üçüncü cümlede \"yol\" izlenecek yöntem anlamında mecazdır; diğerlerinde gerçek yol anlamı vardır.",
+      "explanation": "\"Başarıya giden yol çalışmaktan geçer.\" cümlesinde \"yol\" fiziksel bir yol değil, izlenecek yöntem anlamındadır; mecazdır. \"Dağ yolu\", \"yolun sağındaki benzinlik\" ve \"iki köyü bağlayan yol\" gerçek anlamlı kullanımlardır.",
       "id": "turkce-anlam-049"
     },
     {
@@ -621,7 +621,7 @@
         "Misafirler akşamüstü eve geldi."
       ],
       "answer": 1,
-      "explanation": "İkinci cümlede \"gelmek\" bir duruma ulaşmak anlamında mecazdır; diğerlerinde bir yere ulaşma eylemi gerçek anlamıyla anlatılır.",
+      "explanation": "\"Bu işin sonunun buraya geleceği belliydi.\" cümlesinde \"gelmek\" bir yere ulaşmayı değil, bir duruma varmayı anlatır; yön bildiren gerçek anlam yoktur. Sahile gelmek, istasyona gelmek ve eve gelmek yer değiştirme anlamıyla gerçek kullanımlardır.",
       "id": "turkce-anlam-052"
     },
     {
@@ -730,7 +730,7 @@
         "Çorba soğuk kalmasın diye hemen servis etti."
       ],
       "answer": 2,
-      "explanation": "İlk cümlede \"soğuk\" ilgisiz, samimiyetsiz anlamında mecazdır; diğerlerinde ısı düşüklüğü gerçek anlamıyla anlatılır."
+      "explanation": "\"Bana çok soğuk davrandı.\" cümlesinde \"soğuk\" ilgisiz, samimiyetsiz anlamındadır; mecazdır. Soğuk su, soğuk rüzgâr ve soğuk kalan çorba sıcaklığın düşük olmasını anlatır; gerçek anlamdır."
     },
     {
       "id": "turkce-anlam-062",
@@ -742,7 +742,7 @@
         "Bu konuda kendisine açık bir tavır sergiledi."
       ],
       "answer": 0,
-      "explanation": "İlk cümlede \"açık\" kapalı olmama durumunu bildirir, gerçek anlamıyla kullanılmıştır; diğerlerinde anlaşılır, net ya da uzaktan eğitim anlamlarında terimleşmiştir."
+      "explanation": "\"Pencere açık kaldığı için oda soğumuş.\" cümlesinde \"açık\" kapalı olmayan anlamındadır; gerçek anlamdır. \"Açık öğretim\" terim, \"açık dil\" anlaşılır, \"açık tavır\" net anlamlarıyla gerçek anlamdan uzaklaşmıştır."
     },
     {
       "id": "turkce-anlam-063",
@@ -754,7 +754,7 @@
         "Bu yazarın denemelerinde derin bir düşünce dünyası var."
       ],
       "answer": 3,
-      "explanation": "İlk cümlede \"derin\" yoğun ve kapsamlı anlamında mecazdır; diğerlerinde fiziksel derinlik gerçek anlamıyla anlatılır."
+      "explanation": "\"Derin bir düşünce dünyası\" ifadesinde \"derin\" fiziksel derinliği değil, yoğun ve kapsamlı olmayı anlatır; mecazdır. Derin çukur, gölün derin yeri ve on iki metrelik kuyu fiziksel derinliktir."
     },
     {
       "id": "turkce-anlam-064",
@@ -766,7 +766,7 @@
         "Bıçağın keskin ağzı parlıyordu."
       ],
       "answer": 1,
-      "explanation": "İkinci cümlede \"keskin\" rahatsız edici yoğunlukta anlamındadır; diğerlerinde iyi kesme anlamı vardır."
+      "explanation": "\"Keskin bir koku\" ifadesinde \"keskin\" kesme özelliğini değil, rahatsız edecek derecede yoğun olmayı anlatır; diğer üç cümlede (makas, bıçak, bıçağın ağzı) keskin iyi kesen anlamındadır. Bu yüzden farklı anlamlı kullanım koku cümlesidir."
     },
     {
       "id": "turkce-anlam-065",
@@ -778,7 +778,7 @@
         "Tüy kadar hafif bir yastık almış."
       ],
       "answer": 1,
-      "explanation": "İlk cümlede \"hafif\" az etkili, önemsiz derecede anlamında mecazdır; diğerlerinde ağırlığın azlığı gerçek anlamıyla anlatılır."
+      "explanation": "\"Hastalığı hafif atlattı\" cümlesinde \"hafif\" ağırlığı değil, az etkili, önemsiz derecede olmayı anlatır; mecazdır. Hafif kumaş, hafif valiz ve tüy gibi yastık ağırlığın azlığını anlatır."
     },
     {
       "id": "turkce-anlam-066",
@@ -790,7 +790,7 @@
         "Sert bir dille konuşunca herkes sustu."
       ],
       "answer": 1,
-      "explanation": "İlk cümlede \"sert\" katılık, yumuşak olmama anlamıyla gerçek anlamındadır; diğerlerinde şiddetli, acımasız anlamlarında mecazdır."
+      "explanation": "\"Sert zemine düşünce dizini incitti.\" cümlesinde \"sert\" katı, yumuşak olmayan anlamındadır; gerçek anlamdır. Sert uyarı, sert geçen kış ve sert dil şiddetli, acımasız anlamlarıyla mecazdır."
     },
     {
       "id": "turkce-anlam-067",
@@ -862,7 +862,7 @@
         "Sınavı kazanınca çok korktu, yüreği ağzına geldi."
       ],
       "answer": 0,
-      "explanation": "\"Yüreği ağzına gelmek\" çok korkmak anlamına gelir ve ilk cümlede anlamına uygun kullanılmıştır; diğer cümlelerde deyimler bağlamla çelişir."
+      "explanation": "\"Çocuğun başına gelenleri duyunca yüreği ağzına geldi.\" cümlesinde \"yüreği ağzına gelmek\" (çok korkmak, heyecanlanmak) bağlama uyar. Sınavı kazanınca korkmak, acıkınca \"ağzı sulandı\" ile sevinçten ağlayınca \"burnunun direği sızladı\" kullanımları bağlamla çelişir."
     },
     {
       "id": "turkce-anlam-073",
@@ -910,7 +910,7 @@
         "Pencere açık olduğundan oda soğudu."
       ],
       "answer": 0,
-      "explanation": "Üçüncü cümlede yalnızca ardışık iki eylem anlatılır; diğerlerinde neden bildiren yapılar (için, -dığından) vardır."
+      "explanation": "\"Kitabı okudu, kalemi masaya bıraktı.\" cümlesi yalnızca art arda iki eylemi anlatır; biri diğerinin nedeni değildir. \"Grip olduğundan\", \"yağmur yağdığı için\" ve \"pencere açık olduğundan\" kalıpları neden-sonuç ilişkisi kurar."
     },
     {
       "id": "turkce-anlam-077",
@@ -970,7 +970,7 @@
         "Bu yaz köye gitmeyi düşünüyoruz."
       ],
       "answer": 3,
-      "explanation": "Üçüncü cümledeki \"yaz\" mevsim adıdır; diğerlerinde yazmak eylemidir. Sesteş sözcük kullanımı söz konusudur."
+      "explanation": "\"Bu yaz köye gitmeyi düşünüyoruz.\" cümlesindeki \"yaz\" mevsim adıdır; diğerlerinde \"yazmak\" eylemi vardır (rapor, mektup, ödev yazmak). Sesteş sözcük kullanımıdır."
     },
     {
       "id": "turkce-anlam-082",
@@ -982,7 +982,7 @@
         "Sınıfta boş sıra kalmamıştı."
       ],
       "answer": 0,
-      "explanation": "İlk cümlede \"boş\" yararsız, anlamsız anlamında mecazdır; diğerlerinde içi dolu olmayan anlamında gerçek anlamıyla kullanılmıştır."
+      "explanation": "\"Boş konuşarak vakit kaybetme.\" cümlesinde \"boş\" yararsız, anlamsız demektir; mecazdır. Boş şişe, boş kutu ve boş sıra içi dolu olmayan anlamında gerçek kullanımlardır."
     },
     {
       "id": "turkce-anlam-083",
@@ -994,7 +994,7 @@
         "Bağırmasıyla camlar titredi."
       ],
       "answer": 1,
-      "explanation": "Üçüncü cümle sıradan bir eylemi bildirir; diğerlerinde durumun etkisi olağan sınırların ötesinde anlatılmıştır."
+      "explanation": "\"Yemekten sonra odasına çıktı.\" cümlesi sıradan bir eylemi olduğu gibi anlatır. \"Gözü hiçbir şey görmüyordu\", \"gecelerce uyumadım\" ve \"camlar titredi\" ifadelerinde durumun etkisi olağan sınırların ötesine taşınmıştır; abartma vardır."
     },
     {
       "id": "turkce-anlam-084",
@@ -1018,7 +1018,7 @@
         "Sayende çok şey öğrendim, sağ ol."
       ],
       "answer": 0,
-      "explanation": "İlk cümlede övüyor gibi görünen söz, aslında aksine bir durumu ima eder; bu kinayedir."
+      "explanation": "\"Senin sayende işler çok düzeldi, helal olsun!\" cümlesi iltifat gibi görünse de asıl olarak tersini, yani işlerin bozulduğunu ima eder. Sözün gizli bir başka anlam taşıması kinayedir; diğer cümleler doğrudan, olumlu bir anlatım içerir."
     },
     {
       "id": "turkce-anlam-086",
@@ -1058,7 +1058,7 @@
     },
     {
       "id": "turkce-anlam-089",
-      "q": "Aşağıdaki cümlelerin hangisinde birinci eylem, ikinci eylemden önce gerçekleşmiştir?",
+      "q": "Aşağıdaki cümlelerin hangisinde cümlede ilk anılan eylem, ikinci anılan eylemden sonra gerçekleşmiştir?",
       "choices": [
         "Yağmur durunca dışarı çıktık.",
         "Ders bitince herkes dağıldı.",
@@ -1066,7 +1066,7 @@
         "Biletleri aldıktan sonra salona girdiler."
       ],
       "answer": 2,
-      "explanation": "İlk cümlede istasyona varış, trenin kalkmasından öncedir (-meden ilişkisi); diğer cümlelerde birinci eylem ikincisinden sonra gerçekleşir."
+      "explanation": "\"Tren kalkmadan istasyona vardık.\" cümlesinde varış, trenin kalkışından öncedir (-madan eki). Yağmur durunca çıkmak, ders bitince dağılmak ve bilet aldıktan sonra girmek cümlelerinde birinci eylem ikinciden sonra ya da onunla koşul sırasıyla gelir; yani istenen önceliği sağlamaz."
     },
     {
       "id": "turkce-anlam-090",
@@ -1078,7 +1078,7 @@
         "Kuru ağaçları bahçeden temizledi."
       ],
       "answer": 2,
-      "explanation": "İlk cümlede \"kuru\" içi boş, yetersiz anlamında mecazdır; diğerlerinde nem içermeme anlamında gerçek anlamıyla kullanılmıştır."
+      "explanation": "\"Kuru bir özürle işin içinden çıkamazsın.\" cümlesinde \"kuru\" samimiyetsiz, içi boş anlamındadır; mecazdır. Kuru yer, kuru fasulye ve kuru ağaç nem içermeme anlamında gerçek kullanımdır."
     },
     {
       "id": "turkce-anlam-091",
@@ -1090,7 +1090,7 @@
         "Topu iki eliyle tuttu."
       ],
       "answer": 3,
-      "explanation": "İlk cümlede \"tutmak\" eliyle kavramak, yakalamak anlamındadır; diğerlerinde yerine getirmek, hatırında saklamak ve emmek anlamları vardır."
+      "explanation": "\"Topu iki eliyle tuttu.\" cümlesinde \"tutmak\" yakalamak, eliyle kavramak anlamındadır. \"Su tutmak\" emmek, \"söz tutmak\" yerine getirmek, \"aklında tutmak\" hatırda saklamak anlamlarına gelir."
     },
     {
       "id": "turkce-anlam-092",
@@ -1102,7 +1102,7 @@
         "Cüzdanı parayla doluydu."
       ],
       "answer": 1,
-      "explanation": "İlk cümledeki \"dolu\" gökten yağan buz taneleridir; diğerlerinde içi dolmuş anlamı vardır. Sesteş sözcük kullanımı söz konusudur."
+      "explanation": "\"Aniden bastıran dolu, ekinlere zarar verdi.\" cümlesinde \"dolu\" gökten yağan buz tanelerini anlatır. Dolu program, dolu bardak ve parayla dolu cüzdan içi dolmuş anlamındadır. Bu bir sesteş sözcük kullanımıdır."
     },
     {
       "id": "turkce-anlam-093",
@@ -1114,7 +1114,7 @@
         "Çorba ocakta kaldı, taştı."
       ],
       "answer": 0,
-      "explanation": "İlk cümlede \"kalmak\" gecelemek, bir yerde geçici oturmak anlamındadır; diğerlerinde başarısız olmak, unutulmak ve arta kalmak anlamları vardır."
+      "explanation": "\"O gece amcasının evinde kaldılar.\" cümlesinde \"kalmak\" geçici olarak bir yerde konaklamak anlamındadır. Sınavdan kalmak başarısız olmak, geriye kalmak arta kalmak, ocakta kalmak ise unutulmak anlamlarına gelir."
     },
     {
       "id": "turkce-anlam-094",
@@ -1138,7 +1138,7 @@
         "Denizin bu kısmı sığdır, çocuklar güvenle girer."
       ],
       "answer": 3,
-      "explanation": "İlk cümlede \"sığ\" derin olmayan anlamıyla gerçek anlamındadır; diğerlerinde yüzeysel, değersiz anlamında mecazdır."
+      "explanation": "\"Denizin bu kısmı sığdır, çocuklar güvenle girer.\" cümlesinde \"sığ\" derin olmayan, yani gerçek anlamdadır. Sığ yazı, sığ okur kitlesi ve sığ yorum yüzeysel, değersiz anlamlarıyla mecazdır."
     },
     {
       "id": "turkce-anlam-096",
@@ -1150,7 +1150,7 @@
         "Eşyaları yeni eve kamyonla taşıdı."
       ],
       "answer": 2,
-      "explanation": "İlk cümlede \"taşımak\" bir yüke katlanmak anlamında mecazdır; diğerlerinde bir şeyi bir yerden bir yere götürmek gerçek anlamıyla anlatılır."
+      "explanation": "\"Bu sıkıntıları yıllarca tek başına taşıdı.\" cümlesinde \"taşımak\" katlanmak, dayanmak anlamındadır. Çocuğu, suyu ve eşyaları taşımak bir şeyi bir yerden başka yere götürmektir; gerçek anlamdır."
     },
     {
       "id": "turkce-anlam-097",
@@ -1186,7 +1186,7 @@
         "Sorunun nereden kaynaklandığını sonunda gördüm."
       ],
       "answer": 3,
-      "explanation": "İlk cümlede \"görmek\" fark etmek, anlamak anlamındadır; diğerlerinde görme eylemi, rüya ve muayene anlamları vardır."
+      "explanation": "\"Sorunun nereden kaynaklandığını sonunda gördüm.\" cümlesinde \"görmek\" anlamak, kavramak demektir. Misafirleri görmek gözle algılamak, rüyada görmek düş algılamak, hastayı görmek muayene etmek anlamlarındadır."
     },
     {
       "id": "turkce-anlam-100",
@@ -1222,7 +1222,7 @@
         "Sınav sonuçları bugün çıktı."
       ],
       "answer": 3,
-      "explanation": "İlk cümlede \"çıkmak\" açıklanmak, ortaya çıkmak anlamındadır; diğerlerinde yukarı gitmek ve yola koyulmak anlamları vardır."
+      "explanation": "\"Sınav sonuçları bugün çıktı.\" cümlesinde \"çıkmak\" açıklanmak, ortaya çıkmak anlamındadır. Zirveye çıkmak, yola çıkmak ve merdivenden çıkmak yukarı gitmek ya da yola koyulmak anlamlarındadır."
     },
     {
       "id": "turkce-anlam-103",
@@ -1246,7 +1246,7 @@
         "Bahar erken geldi bu yıl."
       ],
       "answer": 0,
-      "explanation": "İlk cümlede \"gelmek\" fiyat olarak mâl olmak anlamındadır; diğerlerinde ulaşmak, akla uğramak ve mevsimin başlaması anlamları vardır."
+      "explanation": "\"Bu telefon bana epey pahalıya geldi.\" cümlesinde \"gelmek\" maliyeti olmak, mâl olmak anlamındadır. Misafirin gelmesi ulaşma, fikrin gelmesi akla uğrama, baharın gelmesi mevsimin başlaması anlamlarını taşır."
     },
     {
       "id": "turkce-anlam-105",
@@ -1258,7 +1258,7 @@
         "Yaptığı bu davranışla ne kadar alçak olduğunu gösterdi."
       ],
       "answer": 3,
-      "explanation": "İlk cümlede \"alçak\" onursuz, namussuz anlamında mecazdır; diğerlerinde yüksekliğin azlığı gerçek anlamıyla anlatılır."
+      "explanation": "\"Yaptığı bu davranışla ne kadar alçak olduğunu gösterdi.\" cümlesinde \"alçak\" onursuz, kötü anlamındadır; mecazdır. Alçak tavan, alçak tepe ve alçak tabure yükseklikle ilgilidir; gerçek anlamdır."
     },
     {
       "id": "turkce-anlam-106",
@@ -1714,7 +1714,7 @@
         "Hafızasını güçlendirmek için kitap okuyor."
       ],
       "answer": 1,
-      "explanation": "İlk cümlede \"hafıza\" bilgisayarın veri saklama birimi anlamında terim olarak kullanılmıştır."
+      "explanation": "\"Bilgisayarın hafızası dolunca sistem yavaşladı.\" cümlesinde \"hafıza\" bilgisayarın veri saklama birimi anlamında, yani terim olarak kullanılmıştır. Diğer cümlelerdeki hafıza insanın hatırlama yetisidir; gerçek anlamdır."
     },
     {
       "id": "turkce-anlam-144",
@@ -1774,7 +1774,7 @@
         "Kaz uçtu. - Kaz havalandı."
       ],
       "answer": 1,
-      "explanation": "İlk cümlede \"kaz\" bir hayvan, ikincisinde \"kazmak\" eylemi kökü olarak sesteş kullanılmıştır."
+      "explanation": "\"Kazları bahçeye saldı. - Bahçeyi kürekle kazdı.\" çiftinde ilk \"kaz\" bir hayvan adı, ikincisi \"kazmak\" eyleminin köküdür. Aynı yazılan ama farklı anlam taşıyan bu sözcükler sesteştir. Diğer çiftlerde \"kaz\" hep hayvan anlamındadır."
     },
     {
       "id": "turkce-anlam-149",
@@ -1786,7 +1786,7 @@
         "Gül kokusu hoştu. - Gül rengi sevdi."
       ],
       "answer": 2,
-      "explanation": "İlk cümlede \"gül\" çiçek, ikincisinde \"gülmek\" eylemi kökü olarak sesteş kullanılmıştır."
+      "explanation": "\"Vazodaki güller açtı. - Şakaya herkes güldü.\" çiftinde \"gül\" biri çiçek adı, diğeri \"gülmek\" eyleminin köküdür; sesteş kullanımdır. Diğer çiftlerde \"gül\" hep çiçek anlamındadır."
     },
     {
       "id": "turkce-anlam-150",
@@ -1798,7 +1798,7 @@
         "Türkiye'nin başkenti Ankara'dır."
       ],
       "answer": 2,
-      "explanation": "İlk cümlede kişiden kişiye değişebilecek bir beğeni yargısı vardır: özneldir."
+      "explanation": "\"Bence bu roman yılın en güzel kitabı.\" cümlesi kişinin beğenisini bildirir ve kişiden kişiye değişir; özneldir. \"100 derecede kaynar\", \"Ankara başkenttir\" ve \"saat 14.00'te başladı\" doğrulanabilir bilgilerdir."
     },
     {
       "id": "turkce-anlam-151",
@@ -1810,7 +1810,7 @@
         "Toplantı saat 14.00'te başladı."
       ],
       "answer": 3,
-      "explanation": "İlk cümledeki yargı herkesçe doğrulanabilir: nesneldir."
+      "explanation": "\"Toplantı saat 14.00'te başladı.\" cümlesi herkesçe doğrulanabilir bir olguyu bildirir; nesneldir. \"Çok lezzetliydi\", \"bence sıkıcıydı\" ve \"en güzel şehir bence İzmir\" kişisel beğeni bildirdiği için özneldir."
     },
     {
       "id": "turkce-anlam-152",

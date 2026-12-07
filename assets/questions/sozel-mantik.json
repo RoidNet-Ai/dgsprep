@@ -382,7 +382,7 @@
     "muhasebeci"
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Barış geçtiği için Barış, iki ipucunun ortak mesleğini yapar: doktor. İlk ipucunda Hakan için kalan meslek yazılımcı, ikinci ipucunda Mert için kalan meslek muhasebeci olur. Herkesin mesleği farklı olduğundan geriye kalan mühendis mesleği Onur kişisine aittir. Sorulan Mert kişisinin mesleği: muhasebeci."
   },
   {
    "id": "sozel-mantik-033",
@@ -394,7 +394,7 @@
     "3."
    ],
    "answer": 2,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Zeynep, 2. Lale, 3. Mert, 4. Canan, 5. Deniz. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Lale ve hemen arkasında Mert; Zeynep ve hemen arkasında Lale), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Canan kişisi 4. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-034",
@@ -406,7 +406,7 @@
     "Perşembe"
    ],
    "answer": 2,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Ayşe Pazartesi; Yasin Perşembe; Onur Cuma; Tolga Çarşamba. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Salı günü kalır; bu gün Kaan kişisine aittir."
   },
   {
    "id": "sozel-mantik-035",
@@ -418,7 +418,7 @@
     "hemşire"
    ],
    "answer": 1,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Kaan geçtiği için Kaan, iki ipucunun ortak mesleğini yapar: eczacı. İlk ipucunda Cem için kalan meslek hemşire, ikinci ipucunda Nazlı için kalan meslek diş hekimi olur. Herkesin mesleği farklı olduğundan geriye kalan avukat mesleği Ayşe kişisine aittir. Sorulan Ayşe kişisinin mesleği: avukat."
   },
   {
    "id": "sozel-mantik-036",
@@ -430,7 +430,7 @@
     "4."
    ],
    "answer": 1,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Barış, 2. Nazlı, 3. Burak, 4. Pelin, 5. Ayşe. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Burak ve hemen arkasında Pelin; Nazlı ve hemen arkasında Burak; Barış ve hemen arkasında Nazlı), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Burak kişisi 3. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-037",
@@ -442,7 +442,7 @@
     "Cuma"
    ],
    "answer": 1,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Cem Cuma; Aslı Perşembe; Fatma Salı; Hale Çarşamba. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Pazartesi günü kalır; bu gün Selin kişisine aittir."
   },
   {
    "id": "sozel-mantik-038",
@@ -454,7 +454,7 @@
     "diş hekimi"
    ],
    "answer": 1,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Ece geçtiği için Ece, iki ipucunun ortak mesleğini yapar: eczacı. İlk ipucunda Burak için kalan meslek yazılımcı, ikinci ipucunda Selin için kalan meslek diş hekimi olur. Herkesin mesleği farklı olduğundan geriye kalan öğretmen mesleği Barış kişisine aittir. Sorulan Barış kişisinin mesleği: öğretmen."
   },
   {
    "id": "sozel-mantik-039",
@@ -466,7 +466,7 @@
     "3."
    ],
    "answer": 1,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Zeynep, 2. Mert, 3. Kaan, 4. Lale, 5. Gamze. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Kaan ve hemen arkasında Lale), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Gamze kişisi 5. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-040",
@@ -478,7 +478,7 @@
     "Perşembe"
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Fatma Salı; Nazlı Pazartesi; Selin Cuma; Pelin Çarşamba. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Perşembe günü kalır; bu gün Yasin kişisine aittir."
   },
   {
    "id": "sozel-mantik-041",
@@ -490,7 +490,7 @@
     "eczacı"
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Ece geçtiği için Ece, iki ipucunun ortak mesleğini yapar: mimar. İlk ipucunda Mert için kalan meslek hemşire, ikinci ipucunda Burak için kalan meslek avukat olur. Herkesin mesleği farklı olduğundan geriye kalan eczacı mesleği Cem kişisine aittir. Sorulan Cem kişisinin mesleği: eczacı."
   },
   {
    "id": "sozel-mantik-042",
@@ -502,7 +502,7 @@
     "5."
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Pelin, 2. Ferhat, 3. Barış, 4. Nazlı, 5. Derya. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Ferhat ve hemen arkasında Barış), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Derya kişisi 5. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-043",
@@ -514,7 +514,7 @@
     "Pazartesi"
    ],
    "answer": 0,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Ayşe Salı; Umut Çarşamba; Deniz Perşembe; Onur Pazartesi. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Cuma günü kalır; bu gün Hale kişisine aittir."
   },
   {
    "id": "sozel-mantik-044",
@@ -526,7 +526,7 @@
     "mimar"
    ],
    "answer": 1,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Ilgın geçtiği için Ilgın, iki ipucunun ortak mesleğini yapar: mimar. İlk ipucunda Onur için kalan meslek öğretmen, ikinci ipucunda Selin için kalan meslek mühendis olur. Herkesin mesleği farklı olduğundan geriye kalan doktor mesleği Cem kişisine aittir. Sorulan Onur kişisinin mesleği: öğretmen."
   },
   {
    "id": "sozel-mantik-045",
@@ -538,7 +538,7 @@
     "4."
    ],
    "answer": 2,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Onur, 2. Aslı, 3. Barış, 4. Nazlı, 5. Hakan. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Nazlı ve hemen arkasında Hakan; Barış ve hemen arkasında Nazlı; Onur ve hemen arkasında Aslı), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Barış kişisi 3. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-046",
@@ -550,7 +550,7 @@
     "Salı"
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Selin Pazartesi; Deniz Cuma; Rıza Perşembe; Aslı Çarşamba. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Salı günü kalır; bu gün Barış kişisine aittir."
   },
   {
    "id": "sozel-mantik-047",
@@ -562,7 +562,7 @@
     "avukat"
    ],
    "answer": 2,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Ece geçtiği için Ece, iki ipucunun ortak mesleğini yapar: öğretmen. İlk ipucunda Umut için kalan meslek mimar, ikinci ipucunda Kaan için kalan meslek avukat olur. Herkesin mesleği farklı olduğundan geriye kalan eczacı mesleği Emre kişisine aittir. Sorulan Emre kişisinin mesleği: eczacı."
   },
   {
    "id": "sozel-mantik-048",
@@ -574,7 +574,7 @@
     "4."
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Gamze, 2. Emre, 3. Ayşe, 4. Yasin, 5. Fatma. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Emre ve hemen arkasında Ayşe), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Yasin kişisi 4. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-049",
@@ -586,7 +586,7 @@
     "Pazartesi"
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Işıl Çarşamba; Lale Perşembe; Zeynep Salı; Hakan Cuma. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Pazartesi günü kalır; bu gün Derya kişisine aittir."
   },
   {
    "id": "sozel-mantik-050",
@@ -598,7 +598,7 @@
     "doktor"
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Deniz geçtiği için Deniz, iki ipucunun ortak mesleğini yapar: avukat. İlk ipucunda Nazlı için kalan meslek mimar, ikinci ipucunda Barış için kalan meslek doktor olur. Herkesin mesleği farklı olduğundan geriye kalan hemşire mesleği Ayşe kişisine aittir. Sorulan Barış kişisinin mesleği: doktor."
   },
   {
    "id": "sozel-mantik-051",
@@ -610,7 +610,7 @@
     "4."
    ],
    "answer": 1,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Canan, 2. Rıza, 3. Lale, 4. Deniz, 5. Fatma. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Rıza ve hemen arkasında Lale), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Rıza kişisi 2. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-052",
@@ -622,7 +622,7 @@
     "Pazartesi"
    ],
    "answer": 1,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Onur Pazartesi; Pelin Salı; Ece Perşembe; Fatma Cuma. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Çarşamba günü kalır; bu gün Mert kişisine aittir."
   },
   {
    "id": "sozel-mantik-053",
@@ -634,7 +634,7 @@
     "eczacı"
    ],
    "answer": 0,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Canan geçtiği için Canan, iki ipucunun ortak mesleğini yapar: doktor. İlk ipucunda Rıza için kalan meslek eczacı, ikinci ipucunda Emre için kalan meslek mühendis olur. Herkesin mesleği farklı olduğundan geriye kalan hemşire mesleği Zeynep kişisine aittir. Sorulan Emre kişisinin mesleği: mühendis."
   },
   {
    "id": "sozel-mantik-054",
@@ -646,7 +646,7 @@
     "4."
    ],
    "answer": 2,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Zeynep, 2. Emre, 3. Hakan, 4. Nazlı, 5. Aslı. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Nazlı ve hemen arkasında Aslı; Hakan ve hemen arkasında Nazlı), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Emre kişisi 2. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-055",
@@ -658,7 +658,7 @@
     "Çarşamba"
    ],
    "answer": 1,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Zeynep Çarşamba; Fatma Perşembe; Tolga Cuma; Ferhat Pazartesi. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Salı günü kalır; bu gün Gamze kişisine aittir."
   },
   {
    "id": "sozel-mantik-056",
@@ -670,7 +670,7 @@
     "muhasebeci"
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Fatma geçtiği için Fatma, iki ipucunun ortak mesleğini yapar: mimar. İlk ipucunda Gökhan için kalan meslek öğretmen, ikinci ipucunda Yasin için kalan meslek muhasebeci olur. Herkesin mesleği farklı olduğundan geriye kalan hemşire mesleği Gamze kişisine aittir. Sorulan Yasin kişisinin mesleği: muhasebeci."
   },
   {
    "id": "sozel-mantik-057",
@@ -682,7 +682,7 @@
     "4."
    ],
    "answer": 2,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Mert, 2. Aslı, 3. Umut, 4. Ece, 5. Rıza. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Ece ve hemen arkasında Rıza), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Umut kişisi 3. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-058",
@@ -694,7 +694,7 @@
     "Pazartesi"
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Aslı Perşembe; Ece Salı; Emre Çarşamba; Ilgın Cuma. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Pazartesi günü kalır; bu gün Hakan kişisine aittir."
   },
   {
    "id": "sozel-mantik-059",
@@ -706,7 +706,7 @@
     "muhasebeci"
    ],
    "answer": 1,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Işıl geçtiği için Işıl, iki ipucunun ortak mesleğini yapar: avukat. İlk ipucunda Kaan için kalan meslek muhasebeci, ikinci ipucunda Derya için kalan meslek hemşire olur. Herkesin mesleği farklı olduğundan geriye kalan yazılımcı mesleği Zeynep kişisine aittir. Sorulan Derya kişisinin mesleği: hemşire."
   },
   {
    "id": "sozel-mantik-060",
@@ -718,7 +718,7 @@
     "4."
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Nazlı, 2. Mert, 3. Kaan, 4. Zeynep, 5. Gamze. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Mert ve hemen arkasında Kaan), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Zeynep kişisi 4. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-061",
@@ -730,7 +730,7 @@
     "Cuma"
    ],
    "answer": 0,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Pelin Cuma; Zeynep Perşembe; Barış Pazartesi; Emre Çarşamba. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Salı günü kalır; bu gün Ece kişisine aittir."
   },
   {
    "id": "sozel-mantik-062",
@@ -742,7 +742,7 @@
     "öğretmen"
    ],
    "answer": 1,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Ayşe geçtiği için Ayşe, iki ipucunun ortak mesleğini yapar: doktor. İlk ipucunda Derya için kalan meslek hemşire, ikinci ipucunda Selin için kalan meslek mühendis olur. Herkesin mesleği farklı olduğundan geriye kalan öğretmen mesleği Hale kişisine aittir. Sorulan Derya kişisinin mesleği: hemşire."
   },
   {
    "id": "sozel-mantik-063",
@@ -754,7 +754,7 @@
     "2."
    ],
    "answer": 1,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Nazlı, 2. Selin, 3. Derya, 4. Mert, 5. Kaan. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Nazlı ve hemen arkasında Selin; Mert ve hemen arkasında Kaan), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Nazlı kişisi 1. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-064",
@@ -766,7 +766,7 @@
     "Perşembe"
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Ece Cuma; Aslı Çarşamba; Selin Salı; Emre Pazartesi. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Perşembe günü kalır; bu gün Zeynep kişisine aittir."
   },
   {
    "id": "sozel-mantik-065",
@@ -778,7 +778,7 @@
     "mimar"
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Gamze geçtiği için Gamze, iki ipucunun ortak mesleğini yapar: doktor. İlk ipucunda Yasin için kalan meslek mimar, ikinci ipucunda Ece için kalan meslek öğretmen olur. Herkesin mesleği farklı olduğundan geriye kalan yazılımcı mesleği Umut kişisine aittir. Sorulan Yasin kişisinin mesleği: mimar."
   },
   {
    "id": "sozel-mantik-066",
@@ -790,7 +790,7 @@
     "1."
    ],
    "answer": 0,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Derya, 2. Ece, 3. Ilgın, 4. Rıza, 5. Pelin. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Ilgın ve hemen arkasında Rıza; Ece ve hemen arkasında Ilgın), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Rıza kişisi 4. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-067",
@@ -802,7 +802,7 @@
     "Çarşamba"
    ],
    "answer": 0,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Pelin Pazartesi; Kaan Salı; Ayşe Cuma; Nazlı Çarşamba. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Perşembe günü kalır; bu gün Hale kişisine aittir."
   },
   {
    "id": "sozel-mantik-068",
@@ -814,7 +814,7 @@
     "mimar"
    ],
    "answer": 1,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Işıl geçtiği için Işıl, iki ipucunun ortak mesleğini yapar: öğretmen. İlk ipucunda Mert için kalan meslek eczacı, ikinci ipucunda Umut için kalan meslek muhasebeci olur. Herkesin mesleği farklı olduğundan geriye kalan mimar mesleği Derya kişisine aittir. Sorulan Umut kişisinin mesleği: muhasebeci."
   },
   {
    "id": "sozel-mantik-069",
@@ -826,7 +826,7 @@
     "1."
    ],
    "answer": 2,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Ilgın, 2. Ferhat, 3. Hakan, 4. Hale, 5. Kaan. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Ferhat ve hemen arkasında Hakan), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Hale kişisi 4. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-070",
@@ -838,7 +838,7 @@
     "Salı"
    ],
    "answer": 0,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Nazlı Salı; Kaan Cuma; Fatma Çarşamba; Ferhat Pazartesi. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Perşembe günü kalır; bu gün Mert kişisine aittir."
   },
   {
    "id": "sozel-mantik-071",
@@ -850,7 +850,7 @@
     "öğretmen"
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Yasin geçtiği için Yasin, iki ipucunun ortak mesleğini yapar: yazılımcı. İlk ipucunda Hakan için kalan meslek hemşire, ikinci ipucunda Selin için kalan meslek öğretmen olur. Herkesin mesleği farklı olduğundan geriye kalan diş hekimi mesleği Rıza kişisine aittir. Sorulan Selin kişisinin mesleği: öğretmen."
   },
   {
    "id": "sozel-mantik-072",
@@ -862,7 +862,7 @@
     "1."
    ],
    "answer": 2,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Gökhan, 2. Lale, 3. Pelin, 4. Işıl, 5. Rıza. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Lale ve hemen arkasında Pelin), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Lale kişisi 2. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-073",
@@ -874,7 +874,7 @@
     "Cuma"
    ],
    "answer": 0,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Hakan Salı; Derya Pazartesi; Cem Çarşamba; Ece Cuma. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Perşembe günü kalır; bu gün Deniz kişisine aittir."
   },
   {
    "id": "sozel-mantik-074",
@@ -886,7 +886,7 @@
     "öğretmen"
    ],
    "answer": 0,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Lale geçtiği için Lale, iki ipucunun ortak mesleğini yapar: öğretmen. İlk ipucunda Kaan için kalan meslek yazılımcı, ikinci ipucunda Rıza için kalan meslek muhasebeci olur. Herkesin mesleği farklı olduğundan geriye kalan diş hekimi mesleği Canan kişisine aittir. Sorulan Kaan kişisinin mesleği: yazılımcı."
   },
   {
    "id": "sozel-mantik-075",
@@ -898,7 +898,7 @@
     "3."
    ],
    "answer": 2,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Yasin, 2. Tolga, 3. Cem, 4. Gamze, 5. Pelin. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Cem ve hemen arkasında Gamze; Tolga ve hemen arkasında Cem), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Tolga kişisi 2. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-076",
@@ -910,7 +910,7 @@
     "Salı"
    ],
    "answer": 2,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Işıl Salı; Mert Perşembe; Lale Cuma; Deniz Çarşamba. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Pazartesi günü kalır; bu gün Hale kişisine aittir."
   },
   {
    "id": "sozel-mantik-077",
@@ -922,7 +922,7 @@
     "yazılımcı"
    ],
    "answer": 0,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Mert geçtiği için Mert, iki ipucunun ortak mesleğini yapar: öğretmen. İlk ipucunda Pelin için kalan meslek muhasebeci, ikinci ipucunda Barış için kalan meslek avukat olur. Herkesin mesleği farklı olduğundan geriye kalan yazılımcı mesleği Burak kişisine aittir. Sorulan Pelin kişisinin mesleği: muhasebeci."
   },
   {
    "id": "sozel-mantik-078",
@@ -934,7 +934,7 @@
     "3."
    ],
    "answer": 0,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Derya, 2. Hale, 3. Yasin, 4. Pelin, 5. Mert. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Pelin ve hemen arkasında Mert; Derya ve hemen arkasında Hale), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Hale kişisi 2. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-079",
@@ -946,7 +946,7 @@
     "Cuma"
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Ayşe Pazartesi; Barış Çarşamba; Derya Salı; Emre Perşembe. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Cuma günü kalır; bu gün Işıl kişisine aittir."
   },
   {
    "id": "sozel-mantik-080",
@@ -958,7 +958,7 @@
     "avukat"
    ],
    "answer": 1,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Lale geçtiği için Lale, iki ipucunun ortak mesleğini yapar: avukat. İlk ipucunda Ayşe için kalan meslek eczacı, ikinci ipucunda Ilgın için kalan meslek hemşire olur. Herkesin mesleği farklı olduğundan geriye kalan doktor mesleği Kaan kişisine aittir. Sorulan Ilgın kişisinin mesleği: hemşire."
   },
   {
    "id": "sozel-mantik-081",
@@ -970,7 +970,7 @@
     "1."
    ],
    "answer": 2,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Lale, 2. Emre, 3. Ferhat, 4. Rıza, 5. Aslı. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Rıza ve hemen arkasında Aslı; Emre ve hemen arkasında Ferhat), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Aslı kişisi 5. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-082",
@@ -982,7 +982,7 @@
     "Cuma"
    ],
    "answer": 0,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Gökhan Pazartesi; Zeynep Çarşamba; Yasin Perşembe; Lale Cuma. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Salı günü kalır; bu gün Aslı kişisine aittir."
   },
   {
    "id": "sozel-mantik-083",
@@ -994,7 +994,7 @@
     "muhasebeci"
    ],
    "answer": 0,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Fatma geçtiği için Fatma, iki ipucunun ortak mesleğini yapar: muhasebeci. İlk ipucunda Ece için kalan meslek doktor, ikinci ipucunda Hale için kalan meslek öğretmen olur. Herkesin mesleği farklı olduğundan geriye kalan mühendis mesleği Selin kişisine aittir. Sorulan Ece kişisinin mesleği: doktor."
   },
   {
    "id": "sozel-mantik-084",
@@ -1006,7 +1006,7 @@
     "2."
    ],
    "answer": 0,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Umut, 2. Lale, 3. Rıza, 4. Hale, 5. Hakan. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Lale ve hemen arkasında Rıza; Hale ve hemen arkasında Hakan), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Hale kişisi 4. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-085",
@@ -1018,7 +1018,7 @@
     "Pazartesi"
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Gamze Perşembe; Onur Salı; Deniz Çarşamba; Gökhan Cuma. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Pazartesi günü kalır; bu gün Ferhat kişisine aittir."
   },
   {
    "id": "sozel-mantik-086",
@@ -1030,7 +1030,7 @@
     "öğretmen"
    ],
    "answer": 2,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Umut geçtiği için Umut, iki ipucunun ortak mesleğini yapar: öğretmen. İlk ipucunda Lale için kalan meslek eczacı, ikinci ipucunda Fatma için kalan meslek mimar olur. Herkesin mesleği farklı olduğundan geriye kalan yazılımcı mesleği Zeynep kişisine aittir. Sorulan Lale kişisinin mesleği: eczacı."
   },
   {
    "id": "sozel-mantik-087",
@@ -1042,7 +1042,7 @@
     "2."
    ],
    "answer": 0,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Zeynep, 2. Pelin, 3. Ece, 4. Tolga, 5. Selin. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Ece ve hemen arkasında Tolga; Pelin ve hemen arkasında Ece), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Zeynep kişisi 1. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-088",
@@ -1054,7 +1054,7 @@
     "Perşembe"
    ],
    "answer": 1,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Kaan Cuma; Derya Salı; Emre Perşembe; Hakan Çarşamba. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Pazartesi günü kalır; bu gün Rıza kişisine aittir."
   },
   {
    "id": "sozel-mantik-089",
@@ -1066,7 +1066,7 @@
     "avukat"
    ],
    "answer": 2,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Her iki ipucunda da Aslı geçtiği için Aslı, iki ipucunun ortak mesleğini yapar: diş hekimi. İlk ipucunda Fatma için kalan meslek öğretmen, ikinci ipucunda Mert için kalan meslek yazılımcı olur. Herkesin mesleği farklı olduğundan geriye kalan avukat mesleği Zeynep kişisine aittir. Sorulan Mert kişisinin mesleği: yazılımcı."
   },
   {
    "id": "sozel-mantik-090",
@@ -1078,7 +1078,7 @@
     "4."
    ],
    "answer": 0,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Koşulların hepsini sağlayan tek sıralama şudur: 1. Burak, 2. Canan, 3. Aslı, 4. Pelin, 5. Hakan. \"Hemen sonra\" ifadeleri ardışık sıraları verir (Pelin ve hemen arkasında Hakan; Aslı ve hemen arkasında Pelin; Burak ve hemen arkasında Canan), \"önce\" ifadeleri ise sıralamayı yönlendirir. Buna göre Burak kişisi 1. sırada bitirmiştir."
   },
   {
    "id": "sozel-mantik-091",
@@ -1090,7 +1090,7 @@
     "Cuma"
    ],
    "answer": 3,
-   "explanation": "İpuçları birlikte değerlendirildiğinde tek bir dağılım mümkündür; bu dağılımda sorulan kişinin durumu doğru seçenekteki gibidir."
+   "explanation": "Verilen günler: Barış Pazartesi; Tolga Perşembe; Ilgın Çarşamba; Canan Salı. Beş günün her birinde farklı bir kişi sunum yaptığına göre geriye yalnızca Cuma günü kalır; bu gün Zeynep kişisine aittir."
   }
  ]
 }
