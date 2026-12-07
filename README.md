@@ -3,10 +3,10 @@
 Exam prep for Türkiye's Dikey Geçiş Sınavı (DGS, vertical transfer exam),
 run by ÖSYM for ön lisans graduates transferring to lisans programs.
 
-- 183 original multiple-choice questions (none from real exams), each with a rationale
+- 1,001 original multiple-choice questions (none from real exams), each with a rationale
 - Six banks: Türkçe meaning, paragraph, verbal logic, core math, word problems, geometry
 - Exam structure per ÖSYM: one 135-minute session, 100 questions (50 verbal + 50 quantitative), per the 2026-DGS kılavuz
-- Free Türkçe meaning bank (30 questions); Pro unlocks the rest + timed mock (50 q / 60 min)
+- Free Türkçe meaning bank (208 questions); Pro unlocks the rest + timed mock (50 q / 60 min)
 - Offline-first, privacy: all data on-device; UI in English + Arabic, questions in Turkish
 - Sources: ÖSYM DGS kılavuzu (osym.gov.tr), MEB DGS information sheet
 
