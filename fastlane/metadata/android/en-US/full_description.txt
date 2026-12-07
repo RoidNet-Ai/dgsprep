@@ -1,13 +1,13 @@
-DGS Hazırlık helps you review for Türkiye’s Dikey Geçiş Sınavı (DGS), run by ÖSYM for graduates of two-year ön lisans programs transferring to four-year lisans programs.
+Practice for the Turkish DGS (vertical transfer) exam in one place.
 
-- 1001 original multiple-choice questions with clear rationales (none are real exam items)
-- Six banks: Türkçe word and sentence meaning, paragraph, verbal logic, core math concepts, word problems, geometry
-- Free Türkçe meaning bank (208 questions); Pro unlocks the other banks plus unlimited timed mock exams (50 questions in 60 minutes) with score history
-- Works offline; all your data stays on your device
-- UI in English and Arabic; questions in Turkish, as in the real exam
+1,000+ original DGS-style questions: Verbal Logic, Turkish Meaning, Paragraph, Basic Math, Math Problems and Geometry.
 
-Exam structure follows the ÖSYM DGS guide: one 135-minute session, 100 questions (50 verbal, 50 quantitative). Verify the current kılavuz at osym.gov.tr.
+✅ Explained answer for every question
+✅ Timed mock exam
+✅ Topic progress and a wrong-answers list
+✅ Works offline
+✅ No account
 
-Not affiliated with ÖSYM or the Republic of Türkiye. Practice questions only.
+Free to use. Pro removes all ads and unlocks all content.
 
-Contains ads (Google AdMob), which may use your device advertising ID.
+Questions are original, not past ÖSYM questions. Not affiliated with ÖSYM or any institution. Check ÖSYM's official site for dates and rules.
