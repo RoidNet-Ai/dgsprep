@@ -20,6 +20,15 @@ class HomePage extends StatefulWidget {
   State<HomePage> createState() => _HomePageState();
 }
 
+const _tints = [
+  Color(0xFFBF360C),
+  Color(0xFF00838F),
+  Color(0xFF5E35B1),
+  Color(0xFF2E7D32),
+  Color(0xFFC2185B),
+  Color(0xFF1565C0),
+];
+
 class _HomePageState extends State<HomePage> {
   bool _isPro = false;
   bool _mockUsedToday = false;
@@ -150,25 +159,52 @@ class _HomePageState extends State<HomePage> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(S.t('yourProgress'),
-                          style: const TextStyle(
-                              color: Color(0xFFFFE2CF), fontSize: 14)),
-                      const SizedBox(height: 6),
-                      Text('$done / $total',
-                          textDirection: TextDirection.ltr,
-                          style: const TextStyle(
-                              color: Colors.white,
-                              fontSize: 32,
-                              fontWeight: FontWeight.w800)),
-                      const SizedBox(height: 12),
-                      ClipRRect(
-                        borderRadius: BorderRadius.circular(8),
-                        child: LinearProgressIndicator(
-                          value: total == 0 ? 0 : done / total,
-                          minHeight: 8,
-                          color: const Color(0xFFFFC440),
-                          backgroundColor: Colors.white24,
-                        ),
+                      Row(
+                        children: [
+                          SizedBox(
+                            width: 84,
+                            height: 84,
+                            child: Stack(
+                              alignment: Alignment.center,
+                              children: [
+                                SizedBox.expand(
+                                  child: CircularProgressIndicator(
+                                    value: total == 0 ? 0 : done / total,
+                                    strokeWidth: 9,
+                                    strokeCap: StrokeCap.round,
+                                    color: const Color(0xFFFFC440),
+                                    backgroundColor: Colors.white24,
+                                  ),
+                                ),
+                                Text(
+                                    '${done > 0 ? ((done / total) * 100).ceil().clamp(1, 100) : 0}%',
+                                    style: const TextStyle(
+                                        color: Colors.white,
+                                        fontSize: 20,
+                                        fontWeight: FontWeight.w800)),
+                              ],
+                            ),
+                          ),
+                          const SizedBox(width: 18),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text(S.t('yourProgress'),
+                                    style: const TextStyle(
+                                        color: Color(0xFFFFE2CF),
+                                        fontSize: 14)),
+                                const SizedBox(height: 4),
+                                Text('$done / $total',
+                                    textDirection: TextDirection.ltr,
+                                    style: const TextStyle(
+                                        color: Colors.white,
+                                        fontSize: 28,
+                                        fontWeight: FontWeight.w800)),
+                              ],
+                            ),
+                          ),
+                        ],
                       ),
                       const SizedBox(height: 18),
                       FilledButton.icon(
@@ -188,9 +224,15 @@ class _HomePageState extends State<HomePage> {
                   child: ListTile(
                     contentPadding:
                         const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-                    leading: CircleAvatar(
-                      backgroundColor: cs.primaryContainer,
-                      child: Icon(Icons.timer_rounded, color: cs.primary),
+                    leading: Container(
+                      width: 48,
+                      height: 48,
+                      decoration: BoxDecoration(
+                        color: const Color(0xFF5E35B1).withValues(alpha: 0.14),
+                        borderRadius: BorderRadius.circular(14),
+                      ),
+                      child: const Icon(Icons.timer_rounded,
+                          color: Color(0xFF5E35B1)),
                     ),
                     title: Text(S.t('mockShort'),
                         style: const TextStyle(fontWeight: FontWeight.w700)),
@@ -212,7 +254,7 @@ class _HomePageState extends State<HomePage> {
                     style: const TextStyle(
                         fontSize: 18, fontWeight: FontWeight.w700)),
                 const SizedBox(height: 10),
-                for (final s in _subs)
+                for (final (i, s) in _subs.indexed)
                   Padding(
                     padding: const EdgeInsets.only(bottom: 10),
                     child: Card(
@@ -223,10 +265,16 @@ class _HomePageState extends State<HomePage> {
                           padding: const EdgeInsets.all(14),
                           child: Row(
                             children: [
-                              CircleAvatar(
-                                radius: 22,
-                                backgroundColor: cs.primaryContainer,
-                                child: Icon(_icon(s.icon), color: cs.primary),
+                              Container(
+                                width: 48,
+                                height: 48,
+                                decoration: BoxDecoration(
+                                  color: _tints[i % _tints.length]
+                                      .withValues(alpha: 0.14),
+                                  borderRadius: BorderRadius.circular(14),
+                                ),
+                                child: Icon(_icon(s.icon),
+                                    color: _tints[i % _tints.length]),
                               ),
                               const SizedBox(width: 14),
                               Expanded(
@@ -253,7 +301,9 @@ class _HomePageState extends State<HomePage> {
                                             : min(_done[s.id] ?? 0, s.count) /
                                                 s.count,
                                         minHeight: 6,
-                                        backgroundColor: cs.primaryContainer,
+                                        color: _tints[i % _tints.length],
+                                        backgroundColor: _tints[i % _tints.length]
+                                            .withValues(alpha: 0.15),
                                       ),
                                     ),
                                   ],
