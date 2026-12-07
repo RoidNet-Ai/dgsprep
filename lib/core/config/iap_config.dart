@@ -17,8 +17,8 @@ class IAPConfig {
 
   /// Store product ids (prefix is the applicationId).
   static const String productPrefix = 'com.roidnet.dgsprep';
-  static const String proWeekly = '\$productPrefix.pro_weekly';
-  static const String proMonthly = '\$productPrefix.pro_monthly';
+  static const String proWeekly = '$productPrefix.pro_weekly';
+  static const String proMonthly = '$productPrefix.pro_monthly';
   static const String proYearly = '$productPrefix.pro_yearly';
   static const String proLifetime = '$productPrefix.pro_lifetime';
 

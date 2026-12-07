@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:purchases_flutter/purchases_flutter.dart';
 
 import '../../app.dart';
 import '../../core/services/pro_service.dart';
@@ -13,12 +14,30 @@ class PaywallPage extends StatefulWidget {
 
 class _PaywallPageState extends State<PaywallPage> {
   bool _busy = false;
+  List<Package> _packages = [];
+  bool _loaded = false;
 
-  Future<void> _buy() async {
+  @override
+  void initState() {
+    super.initState();
+    _load();
+  }
+
+  Future<void> _load() async {
+    final o = await ProService.offering();
+    if (!mounted) return;
+    setState(() {
+      _packages = o?.availablePackages ?? [];
+      _loaded = true;
+    });
+  }
+
+  Future<void> _buy(Package p) async {
     setState(() => _busy = true);
-    await ProService.purchasePro();
+    final ok = await ProService.purchase(p);
     if (!mounted) return;
     setState(() => _busy = false);
+    if (!ok) return;
     Navigator.of(context).pop();
     ScaffoldMessenger.of(context)
         .showSnackBar(SnackBar(content: Text(S.t('purchaseSuccess'))));
@@ -55,21 +74,25 @@ class _PaywallPageState extends State<PaywallPage> {
             ),
           ),
           const SizedBox(height: 24),
-          FilledButton(
-            onPressed: _busy ? null : _buy,
-            child: _busy
-                ? const SizedBox(
-                    width: 20,
-                    height: 20,
-                    child: CircularProgressIndicator(strokeWidth: 2))
-                : Text(S.t('getPro')),
-          ),
-          const SizedBox(height: 8),
+          if (!_loaded)
+            const Center(child: CircularProgressIndicator(strokeWidth: 2))
+          else if (_packages.isEmpty)
+            Text(S.t('plansUnavailable'), textAlign: TextAlign.center)
+          else
+            for (final p in _packages)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: FilledButton(
+                  onPressed: _busy ? null : () => _buy(p),
+                  child: Text(
+                      '${p.storeProduct.title.split(' (').first} - ${p.storeProduct.priceString}'),
+                ),
+              ),
           TextButton(
             onPressed: () async {
-              await ProService.restore();
+              final ok = await ProService.restore();
               if (!context.mounted) return;
-              Navigator.of(context).pop();
+              if (ok) Navigator.of(context).pop();
             },
             child: Text(S.t('paywallRestore')),
           ),

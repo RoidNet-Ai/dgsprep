@@ -47,6 +47,7 @@ class S {
     'proSupport': {'en': 'Supports ongoing development', 'ar': 'يدعم التطوير المستمر'},
     'proFeature1': {'en': 'Five more banks (153 more questions)', 'ar': 'خمسة أقسام أخرى (153 سؤالاً إضافياً)'},
     'proFeature2': {'en': 'Unlimited timed mocks with score history', 'ar': 'اختبارات مؤقتة غير محدودة مع سجل النتائج'},
+    'plansUnavailable': {'en': 'Plans are unavailable right now. Check your connection and try again.', 'ar': 'الخطط غير متاحة حاليا. تحقق من الاتصال وحاول مرة أخرى.'},
     'getPro': {'en': 'Go Pro', 'ar': 'احصل على Pro'},
     'paywallRestore': {'en': 'Restore', 'ar': 'استعادة'},
     'iapNote': {'en': 'Payment is processed by the app store. Manage or cancel in your store account settings.', 'ar': 'تتم معالجة الدفع عبر متجر التطبيقات. يمكنك الإدارة أو الإلغاء من إعدادات حسابك في المتجر.'},
