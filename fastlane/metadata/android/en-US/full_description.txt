@@ -1,6 +1,6 @@
 DGS Hazırlık helps you review for Türkiye’s Dikey Geçiş Sınavı (DGS), run by ÖSYM for graduates of two-year ön lisans programs transferring to four-year lisans programs.
 
-- 896 original multiple-choice questions with clear rationales (none are real exam items)
+- 947 original multiple-choice questions with clear rationales (none are real exam items)
 - Six banks: Türkçe word and sentence meaning, paragraph, verbal logic, core math concepts, word problems, geometry
 - Free Türkçe meaning bank (154 questions); Pro unlocks the other banks plus unlimited timed mock exams (50 questions in 60 minutes) with score history
 - Works offline; all your data stays on your device
