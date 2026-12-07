@@ -1,6 +1,7 @@
 // Store screenshots. Run locally with:
 //   STORE_SHOTS=1 flutter test test/store_screenshots_test.dart
 // Output: build/store_shots/<lang>/<n>.png at 1290x2796. Not part of CI.
+// The fonts come from the app's own pubspec (Poppins and Almarai).
 import 'dart:io';
 import 'dart:ui' as ui;
 
@@ -32,9 +33,14 @@ void main() {
       await _font('MaterialIcons', [
         '$sdk/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf',
       ]);
-      const noto = '/usr/share/fonts/truetype/noto';
-      await _font('Roboto', ['$noto/NotoSans-Regular.ttf']);
-      await _font('NotoSansArabic', ['$noto/NotoSansArabic-Regular.ttf']);
+      await _font('Poppins', [
+        'assets/fonts/poppins/Poppins-Regular.ttf',
+        'assets/fonts/poppins/Poppins-Bold.ttf',
+      ]);
+      await _font('Almarai', [
+        'assets/fonts/almarai/Almarai-Regular.ttf',
+        'assets/fonts/almarai/Almarai-Bold.ttf',
+      ]);
 
       tester.view.physicalSize = const Size(1290, 2796);
       tester.view.devicePixelRatio = 3;
@@ -79,33 +85,70 @@ void main() {
         });
       }
 
-      // ---- EN pass ----
-      await pump(const LetPrepApp());
-      await loadAssets();
-      await shoot(); // 1 home
-      await tester.tap(find.text(S.t('subTurkceAnlam')));
-      await settle(3);
-      await shoot(); // 2 practice question
-      await tester.tap(find.byType(Card).first);
-      await settle(2);
-      await shoot(); // 3 answered with explanation
-      await pump(const LetPrepApp());
-      await loadAssets();
-      await tester.tap(find.byIcon(Icons.settings));
-      await shoot(); // 4 settings
-      await tester.tap(find.text(S.t('getPro')));
-      await shoot(); // 5 paywall
+      Future<void> open(String label) async {
+        await tester.tap(find.text(label));
+        await tester.runAsync(() async {
+          await Future<void>.delayed(const Duration(milliseconds: 500));
+        });
+        await settle(3);
+      }
 
-      // ---- AR pass ----
-      S.lang = 'ar';
-      await pump(const LetPrepApp(initialLocale: Locale('ar')));
-      await loadAssets();
-      lang = 'ar';
-      n = 0;
-      await shoot(); // ar 1 home
-      await tester.tap(find.text(S.t('subTurkceAnlam')));
-      await settle(3);
-      await shoot(); // ar 2 practice question
+      Future<void> back() async {
+        await tester.pageBack();
+        await settle(2);
+      }
+
+      Future<void> pass(String code) async {
+        S.lang = code;
+        lang = code;
+        n = 0;
+        SharedPreferences.setMockInitialValues({'is_premium': true});
+        await pump(LetPrepApp(initialLocale: Locale(code)));
+        await loadAssets();
+        await shoot(); // 1 home
+        await open(S.t('subTurkceAnlam'));
+        await shoot(); // 2 question
+        await tester.tap(find.byType(Card).first);
+        await settle(2);
+        await shoot(); // 3 answered + rationale
+        await pump(LetPrepApp(initialLocale: Locale(code)));
+        await loadAssets();
+        await open(S.t('subSozelMantik'));
+        await tester.tap(find.byType(Card).first);
+        await settle(2);
+        await shoot(); // 4 logic answered
+        await pump(LetPrepApp(initialLocale: Locale(code)));
+        await loadAssets();
+        await open(S.t('subParagraf'));
+        await tester.tap(find.byType(Card).first);
+        await settle(2);
+        await shoot(); // 5 paragraph answered
+        await pump(LetPrepApp(initialLocale: Locale(code)));
+        await loadAssets();
+        await open(S.t('subGeometri'));
+        await tester.tap(find.byType(Card).first);
+        await settle(2);
+        await shoot(); // 6 geometry answered
+        await pump(LetPrepApp(initialLocale: Locale(code)));
+        await loadAssets();
+        await open(S.t('mockExam'));
+        await shoot(); // 7 timed mock
+        await pump(LetPrepApp(initialLocale: Locale(code)));
+        await loadAssets();
+        await tester.tap(find.byIcon(Icons.settings));
+        await settle(2);
+        await shoot(); // 8 settings
+        SharedPreferences.setMockInitialValues({});
+        await pump(LetPrepApp(initialLocale: Locale(code)));
+        await loadAssets();
+        await tester.tap(find.byIcon(Icons.settings));
+        await settle(2);
+        await tester.tap(find.text(S.t('getPro')));
+        await shoot(); // 9 paywall
+      }
+
+      await pass('en');
+      await pass('ar');
     },
   );
 }
