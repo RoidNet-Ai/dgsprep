@@ -23,6 +23,7 @@ class S {
     'freeTag': {'en': 'FREE', 'ar': 'مجاني'},
     'proTag': {'en': 'PRO', 'ar': 'PRO'},
     'explanation': {'en': 'Explanation', 'ar': 'الشرح'},
+    'adLabel': {'en': 'Ad', 'ar': 'إعلان'},
     'yourProgress': {'en': 'Your progress', 'ar': 'تقدمك'},
     'quickStart': {'en': 'Quick 10 questions', 'ar': '10 أسئلة سريعة'},
     'quickTitle': {'en': 'Quick practice', 'ar': 'تدريب سريع'},

@@ -1,3 +1,4 @@
+import '../../core/ads/native_ad_card.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -204,6 +205,7 @@ class _QuizPageState extends State<QuizPage> {
                           : (i == ans ? 1 : (i == _picked ? 2 : 3)),
                     ),
                   ),
+                const NativeAdCard(),
                 if (_picked != null) ...[
                   const SizedBox(height: 6),
                   Container(
