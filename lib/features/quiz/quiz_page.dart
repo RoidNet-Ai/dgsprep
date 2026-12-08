@@ -1,6 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../core/ads/fullscreen_ads.dart';
+import '../../core/services/pro_service.dart';
+
 import '../../core/models/question.dart';
 import '../../core/quiz_layout.dart';
 import '../../core/config/free_tier.dart';
@@ -38,6 +41,17 @@ class _QuizPageState extends State<QuizPage> {
   int _answered = 0;
   int? _picked;
   bool _done = false;
+  bool _interShown = false;
+  int _dailyBonus = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    FullScreenAds.preloadInterstitial();
+    PracticeCounter.bonus().then((b) {
+      if (mounted) setState(() => _dailyBonus = b);
+    });
+  }
 
   bool get _atGate =>
       widget.freeLimit != null && _index >= widget.freeLimit!;
@@ -68,8 +82,9 @@ class _QuizPageState extends State<QuizPage> {
   void _pick(int i) {
     if (_picked != null) return;
     // Free tier: a daily practice cap. Mock exams have their own daily limit.
-    if (widget.freeLimit != null && _practiceToday >= kFreePracticePerDay) {
-      PaywallPage.open(context, source: PaywallSource.limit);
+    if (widget.freeLimit != null &&
+        _practiceToday >= kFreePracticePerDay + _dailyBonus) {
+      _offerLimitChoices();
       return;
     }
     _practiceToday++;
@@ -82,6 +97,50 @@ class _QuizPageState extends State<QuizPage> {
       if (i == ans) _score++;
     });
     _save(_index + 1);
+  }
+
+  Future<void> _offerLimitChoices() async {
+    if (ProService.proNotifier.value) {
+      PaywallPage.open(context, source: PaywallSource.limit);
+      return;
+    }
+    final choice = await showDialog<String>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: Text(S.t('limitTitle')),
+        content: Text(S.t('limitBody')),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(ctx).pop('later'),
+            child: Text(S.t('notNow')),
+          ),
+          TextButton(
+            onPressed: () => Navigator.of(ctx).pop('pro'),
+            child: Text(S.t('unlockRest')),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.of(ctx).pop('ad'),
+            child: Text(S.t('watchAdBonus')),
+          ),
+        ],
+      ),
+    );
+    if (!mounted || choice == null || choice == 'later') return;
+    if (choice == 'pro') {
+      PaywallPage.open(context, source: PaywallSource.limit);
+      return;
+    }
+    // Strictly opt-in rewarded ad: grant only on the SDK reward callback.
+    final shown = await FullScreenAds.showRewarded(onEarned: () {
+      PracticeCounter.grantBonus(10);
+    });
+    if (!mounted) return;
+    if (!shown) {
+      PaywallPage.open(context, source: PaywallSource.limit);
+      return;
+    }
+    final b = await PracticeCounter.bonus();
+    if (mounted) setState(() => _dailyBonus = b);
   }
 
   Future<void> _openPaywall() async {
@@ -229,6 +288,13 @@ class _QuizPageState extends State<QuizPage> {
   }
 
   Widget _buildResults() {
+    if (!_interShown) {
+      _interShown = true;
+      // Natural break: the quiz is finished and results are on screen.
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        FullScreenAds.maybeShowInterstitial();
+      });
+    }
     final total = _answered;
     final pct = total == 0 ? 0 : (100 * _score / total).round();
     final cs = Theme.of(context).colorScheme;

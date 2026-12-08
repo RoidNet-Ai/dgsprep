@@ -16,6 +16,7 @@ class PracticeCounter {
 
   static const _dayKey = 'practice_day';
   static const _countKey = 'practice_count';
+  static const _bonusKey = 'practice_bonus';
 
   static String _today() {
     final n = DateTime.now();
@@ -26,6 +27,23 @@ class PracticeCounter {
     final prefs = await SharedPreferences.getInstance();
     if (prefs.getString(_dayKey) != _today()) return 0;
     return prefs.getInt(_countKey) ?? 0;
+  }
+
+  /// Extra answers granted today by a rewarded ad. Opt-in only.
+  static Future<int> bonus() async {
+    final prefs = await SharedPreferences.getInstance();
+    if (prefs.getString(_dayKey) != _today()) return 0;
+    return prefs.getInt(_bonusKey) ?? 0;
+  }
+
+  static Future<int> grantBonus(int n) async {
+    final prefs = await SharedPreferences.getInstance();
+    final b = prefs.getString(_dayKey) == _today()
+        ? (prefs.getInt(_bonusKey) ?? 0)
+        : 0;
+    await prefs.setString(_dayKey, _today());
+    await prefs.setInt(_bonusKey, b + n);
+    return b + n;
   }
 
   static Future<int> bump() async {

@@ -1,5 +1,6 @@
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'core/ads/fullscreen_ads.dart';
 import 'features/onboarding/onboarding_page.dart';
 import 'features/paywall/paywall_page.dart';
 import 'package:material_ui/material_ui.dart';
@@ -74,7 +75,7 @@ class LetPrepApp extends StatefulWidget {
   State<LetPrepApp> createState() => LetPrepAppState();
 }
 
-class LetPrepAppState extends State<LetPrepApp> {
+class LetPrepAppState extends State<LetPrepApp> with WidgetsBindingObserver {
   late Locale _locale;
 
   @override
@@ -82,6 +83,20 @@ class LetPrepAppState extends State<LetPrepApp> {
     super.initState();
     _locale = widget.initialLocale ?? const Locale('en');
     S.lang = _locale.languageCode;
+    WidgetsBinding.instance.addObserver(this);
+    FullScreenAds.markLaunchSeen();
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.paused) FullScreenAds.onAppPaused();
+    if (state == AppLifecycleState.resumed) FullScreenAds.onAppResumed();
   }
 
   void toggleLanguage() {

@@ -25,6 +25,49 @@ class AdConfig {
 
   static bool get hasBanner => bannerAdUnitId.isNotEmpty;
 
+
+  // Interstitial, app open and rewarded. Same keyless pattern: real ids come
+  // from CI secrets via dart-define; debug builds use Google's test units;
+  // an empty release id disables the format entirely.
+  static const String _interAndroidRelease =
+      String.fromEnvironment('ADMOB_INTERSTITIAL_ANDROID', defaultValue: '');
+  static const String _interIosRelease =
+      String.fromEnvironment('ADMOB_INTERSTITIAL_IOS', defaultValue: '');
+  static const String _appopenAndroidRelease =
+      String.fromEnvironment('ADMOB_APPOPEN_ANDROID', defaultValue: '');
+  static const String _appopenIosRelease =
+      String.fromEnvironment('ADMOB_APPOPEN_IOS', defaultValue: '');
+  static const String _rewardedAndroidRelease =
+      String.fromEnvironment('ADMOB_REWARDED_ANDROID', defaultValue: '');
+  static const String _rewardedIosRelease =
+      String.fromEnvironment('ADMOB_REWARDED_IOS', defaultValue: '');
+
+  static const String _interAndroidTest =
+      'ca-app-pub-3940256099942544/1033173712';
+  static const String _interIosTest = 'ca-app-pub-3940256099942544/4411468910';
+  static const String _appopenAndroidTest =
+      'ca-app-pub-3940256099942544/9257395921';
+  static const String _appopenIosTest =
+      'ca-app-pub-3940256099942544/5575463023';
+  static const String _rewardedAndroidTest =
+      'ca-app-pub-3940256099942544/5224354917';
+  static const String _rewardedIosTest =
+      'ca-app-pub-3940256099942544/1712485313';
+
+  static String get interstitialAdUnitId => kReleaseMode
+      ? (_isIos ? _interIosRelease : _interAndroidRelease)
+      : (_isIos ? _interIosTest : _interAndroidTest);
+  static String get appOpenAdUnitId => kReleaseMode
+      ? (_isIos ? _appopenIosRelease : _appopenAndroidRelease)
+      : (_isIos ? _appopenIosTest : _appopenAndroidTest);
+  static String get rewardedAdUnitId => kReleaseMode
+      ? (_isIos ? _rewardedIosRelease : _rewardedAndroidRelease)
+      : (_isIos ? _rewardedIosTest : _rewardedAndroidTest);
+
+  static bool get hasInterstitial => interstitialAdUnitId.isNotEmpty;
+  static bool get hasAppOpen => appOpenAdUnitId.isNotEmpty;
+  static bool get hasRewarded => rewardedAdUnitId.isNotEmpty;
+
   static const bool tagForChildDirectedTreatment = false;
   static const String maxAdContentRating = 'PG';
 }
