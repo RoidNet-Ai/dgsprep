@@ -52,9 +52,13 @@ android {
     }
 
     buildTypes {
+        // AdMob app id: Google's public test id unless the pipeline passes
+        // -PADMOB_APP_ID_ANDROID=ca-app-pub-xxxx~yyyy (real id, release only).
+        val admobTestId = "ca-app-pub-3940256099942544~3347511713"
+        val admobAppId = (project.findProperty("ADMOB_APP_ID_ANDROID") as String?) ?: admobTestId
         debug {
             // Google official AdMob test app ID - never real impressions in dev.
-            manifestPlaceholders["admobApplicationId"] = "ca-app-pub-3940256099942544~3347511713"
+            manifestPlaceholders["admobApplicationId"] = admobTestId
         }
         release {
             isMinifyEnabled = true
@@ -63,8 +67,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            // Placeholder test app ID until the real AdMob app id is added.
-            manifestPlaceholders["admobApplicationId"] = "ca-app-pub-3940256099942544~3347511713"
+            manifestPlaceholders["admobApplicationId"] = admobAppId
             // Release key comes from CI secrets only; falls back to debug signing for test builds.
             signingConfig = if (keystorePropertiesFile.exists()) {
                 signingConfigs.getByName("release")
