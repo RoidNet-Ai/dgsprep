@@ -2,6 +2,8 @@ import 'dart:async';
 import 'dart:io' show Platform;
 
 import 'package:flutter/foundation.dart';
+import 'package:material_ui/material_ui.dart'
+    show GlobalKey, ScaffoldMessengerState, SnackBar, Text;
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -37,6 +39,18 @@ class FullScreenAds {
 
   static bool get _isTest =>
       !kIsWeb && Platform.environment.containsKey('FLUTTER_TEST');
+
+  /// Wired to MaterialApp.scaffoldMessengerKey so TEST_ADS builds can show
+  /// on-screen reasons for every fullscreen decision (he verifies formats on
+  /// a fresh install; silent skips make testing impossible).
+  static final GlobalKey<ScaffoldMessengerState> messengerKey =
+      GlobalKey<ScaffoldMessengerState>();
+
+  static void _toast(String msg) {
+    if (!AdConfig.testAds) return;
+    messengerKey.currentState
+        ?.showSnackBar(SnackBar(content: Text(msg)));
+  }
 
   static bool get _adsOff => ProService.proNotifier.value || _isTest;
 
@@ -82,7 +96,7 @@ class FullScreenAds {
 
   /// Preload during a quiz so the ad is ready at the results screen. Never
   /// shows anything by itself.
-  static Future<void> preloadInterstitial() async {
+  static Future<void> preloadInterstitial([int attempt = 0]) async {
     await AdConfig.adsInitDone;
     if (!AdConfig.adsReady.value) return;
     if (_adsOff || !AdConfig.hasInterstitial) return;
@@ -100,9 +114,35 @@ class FullScreenAds {
         onAdFailedToLoad: (_) {
           _interstitial = null;
           _interLoading = false;
+          // Transient failures (network, init still settling) must not kill
+          // the format for the whole session: bounded retry.
+          if (attempt < 2) {
+            Timer(const Duration(seconds: 5), () => preloadInterstitial(attempt + 1));
+          }
         },
       ),
     );
+  }
+
+  /// TEST_ADS only: load an interstitial on demand so the format is
+  /// demonstrably showable even when no preload completed in time.
+  static Future<InterstitialAd?> _loadInterstitialOnDemand() async {
+    for (var i = 0; i < 3; i++) {
+      final completer = Completer<InterstitialAd?>();
+      InterstitialAd.load(
+        adUnitId: AdConfig.interstitialAdUnitId,
+        request: const AdRequest(),
+        adLoadCallback: InterstitialAdLoadCallback(
+          onAdLoaded: (ad) => completer.complete(ad),
+          onAdFailedToLoad: (_) => completer.complete(null),
+        ),
+      );
+      final ad = await completer.future
+          .timeout(const Duration(seconds: 10), onTimeout: () => null);
+      if (ad != null) return ad;
+      await Future<void>.delayed(const Duration(seconds: 2));
+    }
+    return null;
   }
 
   /// Show the preloaded interstitial at a natural break (results screen).
@@ -112,9 +152,16 @@ class FullScreenAds {
         DateTime.now().difference(_startedAt).inSeconds < 90) {
       return;
     }
-    final ad = _interstitial;
+    var ad = _interstitial;
     _interstitial = null;
-    if (ad == null) return;
+    if (ad == null && AdConfig.testAds) {
+      _toast('TEST: no interstitial preloaded, loading now');
+      ad = await _loadInterstitialOnDemand();
+    }
+    if (ad == null) {
+      _toast('TEST: interstitial not shown (load failed)');
+      return;
+    }
     await _stamp(_interLastKey, _interDayKey, _interCountKey);
     ad.fullScreenContentCallback = FullScreenContentCallback(
       onAdDismissedFullScreenContent: (a) => a.dispose(),
@@ -156,11 +203,20 @@ class FullScreenAds {
 
   static Future<void> onAppResumed() async {
     if (_adsOff) return;
-    final ad = _appOpen;
+    await AdConfig.adsInitDone;
+    var ad = _appOpen;
     _appOpen = null;
-    if (ad == null) return;
+    if (ad == null && AdConfig.testAds && AdConfig.adsReady.value) {
+      _toast('TEST: no app-open ad ready, loading now');
+      ad = await _loadAppOpenOnDemand();
+    }
+    if (ad == null) {
+      _toast('TEST: app-open not shown (nothing loaded)');
+      return;
+    }
     // Do not stack on top of another full-screen ad.
-    if (DateTime.now().difference(_lastFullScreen).inSeconds < 60) {
+    if (DateTime.now().difference(_lastFullScreen).inSeconds < 60 &&
+        !AdConfig.testAds) {
       ad.dispose();
       return;
     }
@@ -172,6 +228,27 @@ class FullScreenAds {
     ad.show();
   }
 
+  /// TEST_ADS only: load an app-open ad on demand so resume demonstrably
+  /// shows the format on a fresh install.
+  static Future<AppOpenAd?> _loadAppOpenOnDemand() async {
+    for (var i = 0; i < 3; i++) {
+      final completer = Completer<AppOpenAd?>();
+      AppOpenAd.load(
+        adUnitId: AdConfig.appOpenAdUnitId,
+        request: const AdRequest(),
+        adLoadCallback: AppOpenAdLoadCallback(
+          onAdLoaded: (ad) => completer.complete(ad),
+          onAdFailedToLoad: (_) => completer.complete(null),
+        ),
+      );
+      final ad = await completer.future
+          .timeout(const Duration(seconds: 10), onTimeout: () => null);
+      if (ad != null) return ad;
+      await Future<void>.delayed(const Duration(seconds: 2));
+    }
+    return null;
+  }
+
   // ---------------- rewarded (strictly opt-in) ----------------
 
   /// Called only from an explicit button tap. Returns true when the ad was
@@ -180,6 +257,20 @@ class FullScreenAds {
     await AdConfig.adsInitDone;
     if (!AdConfig.adsReady.value) return false;
     if (_adsOff || !AdConfig.hasRewarded) return false;
+    final attempts = AdConfig.testAds ? 3 : 1;
+    for (var i = 0; i < attempts; i++) {
+      final shown = await _showRewardedOnce(onEarned: onEarned);
+      if (shown) return true;
+      if (i + 1 < attempts) {
+        await Future<void>.delayed(const Duration(seconds: 2));
+      }
+    }
+    _toast('TEST: rewarded failed to load');
+    return false;
+  }
+
+  static Future<bool> _showRewardedOnce(
+      {required void Function() onEarned}) async {
     final completer = _RewardSession(onEarned);
     RewardedAd.load(
       adUnitId: AdConfig.rewardedAdUnitId,
