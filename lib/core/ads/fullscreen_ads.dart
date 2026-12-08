@@ -47,6 +47,7 @@ class FullScreenAds {
 
   static Future<bool> _underCap(
       String lastKey, String dayKey, String countKey, int minGapSeconds, int maxPerDay) async {
+    if (AdConfig.testAds) return true; // QA builds: every format on demand.
     final prefs = await SharedPreferences.getInstance();
     final last = prefs.getInt(lastKey) ?? 0;
     final now = DateTime.now().millisecondsSinceEpoch;
@@ -105,7 +106,10 @@ class FullScreenAds {
   /// Show the preloaded interstitial at a natural break (results screen).
   static Future<void> maybeShowInterstitial() async {
     if (_adsOff) return;
-    if (DateTime.now().difference(_startedAt).inSeconds < 90) return;
+    if (!AdConfig.testAds &&
+        DateTime.now().difference(_startedAt).inSeconds < 90) {
+      return;
+    }
     final ad = _interstitial;
     _interstitial = null;
     if (ad == null) return;
@@ -124,7 +128,9 @@ class FullScreenAds {
 
   static Future<void> onAppPaused() async {
     if (_adsOff || !AdConfig.hasAppOpen) return;
-    if (_firstLaunch) return; // never on the very first launch
+    if (_firstLaunch && !AdConfig.testAds) {
+      return; // never on the very first launch
+    }
     if (!await _underCap(_aoLastKey, _aoDayKey, _aoCountKey, 4 * 3600, 3)) return;
     if (_appOpen != null || _aoLoading) return;
     _aoLoading = true;

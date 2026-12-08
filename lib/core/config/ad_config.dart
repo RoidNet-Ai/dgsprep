@@ -8,6 +8,13 @@ import 'package:flutter/foundation.dart';
 class AdConfig {
   AdConfig._();
 
+  /// QA-only switch passed by the test-ads CI build
+  /// (--dart-define=TEST_ADS=true). Every format then uses Google's official
+  /// test units and caps are relaxed so each format can be verified on
+  /// demand. Never set in production builds.
+  static const bool testAds =
+      bool.fromEnvironment('TEST_ADS', defaultValue: false);
+
   static const String _bannerAndroidRelease =
       String.fromEnvironment('ADMOB_BANNER_ANDROID', defaultValue: '');
   static const String _bannerIosRelease =
@@ -19,7 +26,7 @@ class AdConfig {
 
   static bool get _isIos => defaultTargetPlatform == TargetPlatform.iOS;
 
-  static String get bannerAdUnitId => kReleaseMode
+  static String get bannerAdUnitId => (kReleaseMode && !testAds)
       ? (_isIos ? _bannerIosRelease : _bannerAndroidRelease)
       : (_isIos ? _bannerIosTest : _bannerAndroidTest);
 
@@ -54,13 +61,13 @@ class AdConfig {
   static const String _rewardedIosTest =
       'ca-app-pub-3940256099942544/1712485313';
 
-  static String get interstitialAdUnitId => kReleaseMode
+  static String get interstitialAdUnitId => (kReleaseMode && !testAds)
       ? (_isIos ? _interIosRelease : _interAndroidRelease)
       : (_isIos ? _interIosTest : _interAndroidTest);
-  static String get appOpenAdUnitId => kReleaseMode
+  static String get appOpenAdUnitId => (kReleaseMode && !testAds)
       ? (_isIos ? _appopenIosRelease : _appopenAndroidRelease)
       : (_isIos ? _appopenIosTest : _appopenAndroidTest);
-  static String get rewardedAdUnitId => kReleaseMode
+  static String get rewardedAdUnitId => (kReleaseMode && !testAds)
       ? (_isIos ? _rewardedIosRelease : _rewardedAndroidRelease)
       : (_isIos ? _rewardedIosTest : _rewardedAndroidTest);
 
