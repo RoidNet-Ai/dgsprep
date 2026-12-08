@@ -9,7 +9,8 @@ import os
 
 # id -> expected caption substring (verified from the probe read).
 CANDIDATES = {
-    27184: "test-911",
+    27181: "test+911",
+    27187: "test+912",
 }
 
 
