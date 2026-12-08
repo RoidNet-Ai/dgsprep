@@ -18,8 +18,10 @@ import '../services/pro_service.dart';
 ///   while a quiz is running (it is only offered after results render).
 /// * Interstitial: at most one per 3 minutes and 4 per day, and never in the
 ///   first 90 seconds of a session.
-/// * App open: at most one per 4 hours and 3 per day, never on the very
-///   first launch, and never right after another full-screen ad.
+/// * App open: at most one per 4 hours and 3 per day, and never right
+///   after another full-screen ad. Eligible from the first session (his
+///   explicit instruction Dec 9 2026: the first-launch suppression was a
+///   Google recommendation, not a policy requirement).
 /// * Rewarded: shown only from an explicit user button (opt-in); the reward
 ///   is granted exclusively from the SDK's onUserEarnedReward callback.
 /// * Everything is a no-op in tests and when no unit id is configured.
@@ -35,7 +37,6 @@ class FullScreenAds {
   static const _aoLastKey = 'ad_ao_last';
   static const _aoDayKey = 'ad_ao_day';
   static const _aoCountKey = 'ad_ao_count';
-  static const _launchedKey = 'ad_seen_first_launch';
 
   static bool get _isTest =>
       !kIsWeb && Platform.environment.containsKey('FLUTTER_TEST');
@@ -77,16 +78,6 @@ class FullScreenAds {
     await prefs.setString(dayKey, _today());
     await prefs.setInt(countKey, count + 1);
     _lastFullScreen = DateTime.now();
-  }
-
-  static bool _firstLaunch = false;
-
-  /// Called once from the app shell so app-open ads can skip the first launch.
-  static Future<void> markLaunchSeen() async {
-    if (_isTest) return;
-    final prefs = await SharedPreferences.getInstance();
-    _firstLaunch = !(prefs.getBool(_launchedKey) ?? false);
-    await prefs.setBool(_launchedKey, true);
   }
 
   // ---------------- interstitial ----------------
@@ -179,9 +170,6 @@ class FullScreenAds {
     await AdConfig.adsInitDone;
     if (!AdConfig.adsReady.value) return;
     if (_adsOff || !AdConfig.hasAppOpen) return;
-    if (_firstLaunch && !AdConfig.testAds) {
-      return; // never on the very first launch
-    }
     if (!await _underCap(_aoLastKey, _aoDayKey, _aoCountKey, 4 * 3600, 3)) return;
     if (_appOpen != null || _aoLoading) return;
     _aoLoading = true;

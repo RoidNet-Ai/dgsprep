@@ -84,7 +84,6 @@ class LetPrepAppState extends State<LetPrepApp> with WidgetsBindingObserver {
     _locale = widget.initialLocale ?? const Locale('en');
     S.lang = _locale.languageCode;
     WidgetsBinding.instance.addObserver(this);
-    FullScreenAds.markLaunchSeen();
   }
 
   @override
