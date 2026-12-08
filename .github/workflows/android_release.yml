@@ -22,16 +22,16 @@ on:
         description: 'Target Build Format'
         required: true
         default: 'apk'
-      test_ads:
-        description: 'Build with Google TEST ad units (no real AdMob ids)'
-        type: boolean
-        required: false
-        default: false
         type: choice
         options:
           - aab
           - apk
           - both
+      test_ads:
+        description: 'Build with Google TEST ad units (no real AdMob ids)'
+        type: boolean
+        required: false
+        default: false
       send_telegram:
         description: '📱 Send apk to Telegram'
         required: false
