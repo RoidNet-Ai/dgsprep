@@ -31,6 +31,14 @@ class _NativeAdCardState extends State<NativeAdCard> {
     if (_isTest || ProService.proNotifier.value || !AdConfig.hasNative) {
       return;
     }
+    _loadWhenReady();
+  }
+
+  /// Never request an ad before the SDK is initialized with consent.
+  Future<void> _loadWhenReady() async {
+    await AdConfig.adsInitDone;
+    if (!mounted || _ad != null) return;
+    if (!AdConfig.adsReady.value || ProService.proNotifier.value) return;
     _ad = NativeAd(
       adUnitId: AdConfig.nativeAdUnitId,
       listener: NativeAdListener(

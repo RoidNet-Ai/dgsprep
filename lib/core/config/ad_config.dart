@@ -1,5 +1,7 @@
 import 'package:flutter/foundation.dart';
 
+import 'dart:async';
+
 /// AdMob configuration. Debug/profile builds use Google's official test unit
 /// ids. Release builds read real unit ids from dart-define; when a release id
 /// is empty, no ad is shown for that format.
@@ -74,6 +76,13 @@ class AdConfig {
   static bool get hasInterstitial => interstitialAdUnitId.isNotEmpty;
   static bool get hasAppOpen => appOpenAdUnitId.isNotEmpty;
   static bool get hasRewarded => rewardedAdUnitId.isNotEmpty;
+
+  /// Set once MobileAds.initialize() completes (with consent). Every ad
+  /// widget must wait for this before loading.
+  static final ValueNotifier<bool> adsReady = ValueNotifier(false);
+
+  /// Completes when the init attempt finished (ready or not).
+  static Future<void> adsInitDone = Future.value();
 
   static const bool tagForChildDirectedTreatment = false;
   static const String maxAdContentRating = 'PG';

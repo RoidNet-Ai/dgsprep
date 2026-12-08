@@ -26,17 +26,24 @@ class _AdBannerState extends State<AdBanner> {
     // Skip ads in widget tests: the platform channel is not available.
     if (Platform.environment.containsKey('FLUTTER_TEST')) return;
     if (!widget.isPro && AdConfig.hasBanner) {
-      _ad = BannerAd(
-        adUnitId: AdConfig.bannerAdUnitId,
-        size: AdSize.banner,
-        request: const AdRequest(),
-        listener: BannerAdListener(
-          onAdLoaded: (_) => setState(() => _loaded = true),
-          onAdFailedToLoad: (ad, _) => ad.dispose(),
-        ),
-      );
-      _ad!.load().onError((_, _) {});
+      _loadWhenReady();
     }
+  }
+
+  Future<void> _loadWhenReady() async {
+    await AdConfig.adsInitDone;
+    if (!mounted || _ad != null) return;
+    if (!AdConfig.adsReady.value || widget.isPro) return;
+    _ad = BannerAd(
+      adUnitId: AdConfig.bannerAdUnitId,
+      size: AdSize.banner,
+      request: const AdRequest(),
+      listener: BannerAdListener(
+        onAdLoaded: (_) => setState(() => _loaded = true),
+        onAdFailedToLoad: (ad, _) => ad.dispose(),
+      ),
+    );
+    _ad!.load().onError((_, _) {});
   }
 
   @override

@@ -83,6 +83,8 @@ class FullScreenAds {
   /// Preload during a quiz so the ad is ready at the results screen. Never
   /// shows anything by itself.
   static Future<void> preloadInterstitial() async {
+    await AdConfig.adsInitDone;
+    if (!AdConfig.adsReady.value) return;
     if (_adsOff || !AdConfig.hasInterstitial) return;
     if (_interstitial != null || _interLoading) return;
     if (!await _underCap(_interLastKey, _interDayKey, _interCountKey, 180, 4)) return;
@@ -127,6 +129,8 @@ class FullScreenAds {
   static bool _aoLoading = false;
 
   static Future<void> onAppPaused() async {
+    await AdConfig.adsInitDone;
+    if (!AdConfig.adsReady.value) return;
     if (_adsOff || !AdConfig.hasAppOpen) return;
     if (_firstLaunch && !AdConfig.testAds) {
       return; // never on the very first launch
@@ -173,6 +177,8 @@ class FullScreenAds {
   /// Called only from an explicit button tap. Returns true when the ad was
   /// shown; [onEarned] fires only if the SDK confirms the reward.
   static Future<bool> showRewarded({required void Function() onEarned}) async {
+    await AdConfig.adsInitDone;
+    if (!AdConfig.adsReady.value) return false;
     if (_adsOff || !AdConfig.hasRewarded) return false;
     final completer = _RewardSession(onEarned);
     RewardedAd.load(
