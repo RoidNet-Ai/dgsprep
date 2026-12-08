@@ -2,11 +2,11 @@ DGS'ye çalışırken tek yerde soru, çözüm ve deneme.
 
 1.000'den fazla özgün DGS tarzı soru; Sözel Mantık, Türkçe Anlam, Paragraf, Temel Matematik, Matematik Problemleri ve Geometri başlıklarında.
 
-✅ Her soruda açıklamalı çözüm
-✅ Süreli deneme sınavı
-✅ Konu bazlı ilerleme ve yanlış listesi
-✅ İnternet olmadan çalışır
-✅ Hesap ve kayıt yok
+- Her soruda açıklamalı çözüm
+- Süreli deneme sınavı
+- Konu bazlı ilerleme ve yanlış listesi
+- İnternet olmadan çalışır
+- Hesap ve kayıt yok
 
 Ücretsiz kullanım mümkündür. Pro: tüm reklamları kaldır ve tüm içeriğin kilidini aç.
 
