@@ -261,10 +261,6 @@ class _CompareCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
-    final small = Theme.of(context)
-        .textTheme
-        .labelMedium
-        ?.copyWith(fontWeight: FontWeight.w800);
     final rows = <(IconData, String, String, String)>[
       (
         Icons.quiz_rounded,
@@ -286,73 +282,25 @@ class _CompareCard extends StatelessWidget {
       ),
       (Icons.block_rounded, S.t('pwRowAds'), S.t('pwAFree'), S.t('pwAPro')),
     ];
-    return Card(
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(14, 14, 14, 6),
-        child: Column(
-          children: [
-            Row(children: [
-              const Expanded(flex: 5, child: SizedBox()),
-              Expanded(
-                  flex: 3,
-                  child: Center(child: Text(S.t('pwColFree'), style: small))),
-              Expanded(
-                flex: 3,
-                child: Center(
-                  child: Text(S.t('pwColPro'),
-                      style: small?.copyWith(color: scheme.primary)),
+    return Column(
+      children: [
+        for (final r in rows)
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 6),
+            child: Row(
+              children: [
+                Icon(Icons.check_circle_rounded, size: 22, color: scheme.primary),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Text(
+                    '${r.$2}: ${r.$4}',
+                    style: const TextStyle(fontSize: 15.5, fontWeight: FontWeight.w600),
+                  ),
                 ),
-              ),
-            ]),
-            const Divider(height: 16),
-            for (final r in rows)
-              Padding(
-                padding: const EdgeInsets.symmetric(vertical: 8),
-                child: Row(children: [
-                  Expanded(
-                    flex: 5,
-                    child: Row(children: [
-                      Container(
-                        width: 32,
-                        height: 32,
-                        decoration: BoxDecoration(
-                          color: scheme.primaryContainer,
-                          borderRadius: BorderRadius.circular(10),
-                        ),
-                        child: Icon(r.$1, size: 18, color: scheme.primary),
-                      ),
-                      const SizedBox(width: 10),
-                      Expanded(
-                        child: Text(r.$2,
-                            style:
-                                const TextStyle(fontWeight: FontWeight.w700)),
-                      ),
-                    ]),
-                  ),
-                  Expanded(
-                    flex: 3,
-                    child: Center(
-                      child: Text(r.$3,
-                          textAlign: TextAlign.center,
-                          style: Theme.of(context).textTheme.bodySmall),
-                    ),
-                  ),
-                  Expanded(
-                    flex: 3,
-                    child: Center(
-                      child: Text(r.$4,
-                          textAlign: TextAlign.center,
-                          style: TextStyle(
-                              fontSize: 12,
-                              fontWeight: FontWeight.w800,
-                              color: scheme.primary)),
-                    ),
-                  ),
-                ]),
-              ),
-          ],
-        ),
-      ),
+              ],
+            ),
+          ),
+      ],
     );
   }
 }
