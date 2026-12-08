@@ -3,6 +3,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../core/models/question.dart';
 import '../../core/quiz_layout.dart';
+import '../../core/config/free_tier.dart';
 import '../../l10n/strings.dart';
 import '../../widgets/choice_tile.dart';
 import '../paywall/paywall_page.dart';
@@ -62,8 +63,17 @@ class _QuizPageState extends State<QuizPage> {
     }
   }
 
+  int _practiceToday = 0;
+
   void _pick(int i) {
     if (_picked != null) return;
+    // Free tier: a daily practice cap. Mock exams have their own daily limit.
+    if (widget.freeLimit != null && _practiceToday >= kFreePracticePerDay) {
+      PaywallPage.open(context, source: PaywallSource.limit);
+      return;
+    }
+    _practiceToday++;
+    PracticeCounter.bump();
     final q = widget.questions[_index];
     final ans = laidOutAnswer(q.answer, q.choices.length, _index);
     setState(() {
@@ -75,8 +85,7 @@ class _QuizPageState extends State<QuizPage> {
   }
 
   Future<void> _openPaywall() async {
-    await Navigator.of(context)
-        .push(MaterialPageRoute(builder: (_) => const PaywallPage()));
+    await PaywallPage.open(context, source: PaywallSource.gate);
     if (!mounted) return;
     Navigator.of(context).pop(true);
   }
@@ -230,6 +239,7 @@ class _QuizPageState extends State<QuizPage> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
+            const ResultPaywallTrigger(),
             SizedBox(
               width: 150,
               height: 150,

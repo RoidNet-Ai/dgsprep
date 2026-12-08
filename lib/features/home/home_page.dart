@@ -71,9 +71,9 @@ class _HomePageState extends State<HomePage> {
     return out;
   }
 
-  Future<void> _openPaywall() async {
-    await Navigator.of(context)
-        .push(MaterialPageRoute(builder: (_) => const PaywallPage()));
+  Future<void> _openPaywall(
+      [PaywallSource source = PaywallSource.settings]) async {
+    await PaywallPage.open(context, source: source);
     _load();
   }
 
@@ -90,7 +90,7 @@ class _HomePageState extends State<HomePage> {
   }
 
   Future<void> _startMock() async {
-    if (!_isPro && _mockUsedToday) return _openPaywall();
+    if (!_isPro && _mockUsedToday) return _openPaywall(PaywallSource.mock);
     final pool = await _openPool()
       ..shuffle(Random());
     if (!_isPro) {

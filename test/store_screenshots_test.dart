@@ -101,7 +101,7 @@ void main() {
         S.lang = code;
         lang = code;
         n = 0;
-        SharedPreferences.setMockInitialValues({'done_turkce-anlam': 64, 'done_paragraf': 22, 'done_sozel-mantik': 9, 'done_mat-temel': 41, 'done_mat-problemler': 15, 'done_geometri': 6, 'best_mock': 68});
+        SharedPreferences.setMockInitialValues({'onboarded': true, 'done_turkce-anlam': 64, 'done_paragraf': 22, 'done_sozel-mantik': 9, 'done_mat-temel': 41, 'done_mat-problemler': 15, 'done_geometri': 6, 'best_mock': 68});
         await pump(LetPrepApp(initialLocale: Locale(code)));
         await loadAssets();
         await shoot(); // 1 home

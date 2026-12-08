@@ -1,3 +1,7 @@
+import 'package:shared_preferences/shared_preferences.dart';
+
+import 'features/onboarding/onboarding_page.dart';
+import 'features/paywall/paywall_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'features/home/home_page.dart';
@@ -7,7 +11,7 @@ import 'l10n/strings.dart';
 const kOrange = Color(0xFFBF360C);
 const kPaper = Color(0xFFFFF8F3);
 
-ThemeData _theme() {
+ThemeData buildAppTheme() {
   final cs = ColorScheme.fromSeed(
     seedColor: kOrange,
     brightness: Brightness.light,
@@ -95,7 +99,7 @@ class LetPrepAppState extends State<LetPrepApp> {
       locale: _locale,
       supportedLocales: const [Locale('en'), Locale('ar')],
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
-      theme: _theme(),
+      theme: buildAppTheme(),
       home: HomeShell(onToggleLanguage: toggleLanguage),
     );
   }
@@ -112,9 +116,35 @@ class HomeShell extends StatefulWidget {
 
 class HomeShellState extends State<HomeShell> {
   int _tab = 0;
+  bool _onboarded = true;
+
+  @override
+  void initState() {
+    super.initState();
+    SharedPreferences.getInstance().then((prefs) {
+      if (!mounted) return;
+      setState(() => _onboarded = prefs.getBool('onboarded') ?? false);
+      // First open: show what Pro includes once, after the home screen is up.
+      if (_onboarded) {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (!mounted) return;
+          PaywallPage.showOnce(
+              context, 'pw_shown_first', PaywallSource.firstOpen,
+              delay: const Duration(milliseconds: 1500));
+        });
+      }
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
+    if (!_onboarded) {
+      return OnboardingPage(onDone: () async {
+        final prefs = await SharedPreferences.getInstance();
+        await prefs.setBool('onboarded', true);
+        if (mounted) setState(() => _onboarded = true);
+      });
+    }
     final pages = [
       HomePage(),
       SettingsPage(onToggleLanguage: widget.onToggleLanguage),

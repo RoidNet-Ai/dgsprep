@@ -1,7 +1,40 @@
+import 'package:shared_preferences/shared_preferences.dart';
+
 /// Free versus Pro split.
 ///
-/// Every bank is open to everyone up to [kFreeLimit] questions. Pro opens the
-/// rest of each bank, unlimited timed mocks and removes all ads. One timed
-/// mock per day is free.
+/// Every bank is open to everyone up to [kFreeLimit] questions, and practice
+/// is capped at [kFreePracticePerDay] answers a day. Pro opens the rest of
+/// each bank, unlimited practice, unlimited timed mocks and removes all ads.
+/// One timed mock per day is free.
 const int kFreeLimit = 100;
 const int kFreeMocksPerDay = 1;
+const int kFreePracticePerDay = 25;
+
+/// Counts practice answers per day (mock exams have their own daily limit).
+class PracticeCounter {
+  PracticeCounter._();
+
+  static const _dayKey = 'practice_day';
+  static const _countKey = 'practice_count';
+
+  static String _today() {
+    final n = DateTime.now();
+    return '${n.year}-${n.month.toString().padLeft(2, '0')}-${n.day.toString().padLeft(2, '0')}';
+  }
+
+  static Future<int> today() async {
+    final prefs = await SharedPreferences.getInstance();
+    if (prefs.getString(_dayKey) != _today()) return 0;
+    return prefs.getInt(_countKey) ?? 0;
+  }
+
+  static Future<int> bump() async {
+    final prefs = await SharedPreferences.getInstance();
+    final n = prefs.getString(_dayKey) == _today()
+        ? (prefs.getInt(_countKey) ?? 0)
+        : 0;
+    await prefs.setString(_dayKey, _today());
+    await prefs.setInt(_countKey, n + 1);
+    return n + 1;
+  }
+}

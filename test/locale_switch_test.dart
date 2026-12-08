@@ -4,7 +4,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   testWidgets('locale toggle switches tab labels EN <-> AR', (tester) async {
-    SharedPreferences.setMockInitialValues({});
+    SharedPreferences.setMockInitialValues({'onboarded': true});
     await tester.pumpWidget(const LetPrepApp());
     await tester.pumpAndSettle();
     expect(find.text('Settings'), findsWidgets);

@@ -7,6 +7,7 @@ import '../../core/models/question.dart';
 import '../../core/quiz_layout.dart';
 import '../../l10n/strings.dart';
 import '../../widgets/choice_tile.dart';
+import '../paywall/paywall_page.dart';
 
 /// Timed mock: 50 questions / 12 minutes (or 30 / 8 for the speed drill).
 /// Score = number correct, matching the real format. Unanswered questions
@@ -154,6 +155,7 @@ class _MockExamPageState extends State<MockExamPage> {
       body: ListView(
         padding: const EdgeInsets.all(24),
         children: [
+          const ResultPaywallTrigger(),
           const SizedBox(height: 16),
           Text(
             widget.questions.length == 50

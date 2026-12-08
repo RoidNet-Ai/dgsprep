@@ -55,11 +55,15 @@ class ProService {
     return prefs.getBool(IAPConfig.premiumStatusKey) ?? false;
   }
 
-  static Future<Offering?> offering() async {
+  static Future<Offering?> offering(
+      [String id = IAPConfig.offeringDefault]) async {
     if (!_supported || !IAPConfig.isConfigured) return null;
     try {
       final o = await Purchases.getOfferings();
-      return o.all[IAPConfig.offeringDefault] ?? o.current;
+      if (id == IAPConfig.offeringDefault) {
+        return o.all[IAPConfig.offeringDefault] ?? o.current;
+      }
+      return o.all[id];
     } catch (_) {
       return null;
     }
