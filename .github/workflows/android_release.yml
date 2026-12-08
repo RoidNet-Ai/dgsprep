@@ -24,8 +24,9 @@ on:
         default: 'apk'
       test_ads:
         description: 'Build with Google TEST ad units (no real AdMob ids)'
+        type: boolean
         required: false
-        default: 'false'
+        default: false
         type: choice
         options:
           - aab
@@ -147,7 +148,7 @@ jobs:
           AD_NATIVE_IOS: ${{ secrets.ADMOB_NATIVE_IOS }}
           AD_APP_ID_ANDROID: ${{ secrets.ADMOB_APP_ID_ANDROID }}
         run: |
-          if [ "${{ github.event.inputs.test_ads }}" = "true" ]; then
+          if [ "${{ inputs.test_ads }}" = "true" ]; then
             echo "flags=" >> "$GITHUB_OUTPUT"
             echo "::notice::TEST AD BUILD: using Google test ad units, no real AdMob ids"
           else
