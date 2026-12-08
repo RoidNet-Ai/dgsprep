@@ -5,6 +5,7 @@ import '../../app.dart';
 import '../../core/services/pro_service.dart';
 import '../../l10n/strings.dart';
 import '../paywall/paywall_page.dart';
+import '../../widgets/back_scope.dart';
 
 class _IntroPage {
   const _IntroPage(this.icon, this.title, this.body);
@@ -69,7 +70,15 @@ class _OnboardingPageState extends State<OnboardingPage> {
     final pages = _pages;
     final scheme = Theme.of(context).colorScheme;
     final last = _page == pages.length - 1;
-    return Scaffold(
+    return BackScope(
+      message: S.t('pressBackAgain'),
+      onBack: () {
+        if (_page == 0) return false;
+        _controller.previousPage(
+            duration: const Duration(milliseconds: 280), curve: Curves.easeOut);
+        return true;
+      },
+      child: Scaffold(
       body: SafeArea(
         child: Column(
           children: [
@@ -149,6 +158,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
           ],
         ),
       ),
+    ),
     );
   }
 }

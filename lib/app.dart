@@ -7,6 +7,7 @@ import 'package:material_ui/material_ui.dart';
 import 'features/home/home_page.dart';
 import 'features/settings/settings_page.dart';
 import 'l10n/strings.dart';
+import 'widgets/back_scope.dart';
 
 const kOrange = Color(0xFFBF360C);
 const kPaper = Color(0xFFFFF8F3);
@@ -149,7 +150,14 @@ class HomeShellState extends State<HomeShell> {
       HomePage(),
       SettingsPage(onToggleLanguage: widget.onToggleLanguage),
     ];
-    return Scaffold(
+    return BackScope(
+      message: S.t('pressBackAgain'),
+      onBack: () {
+        if (_tab == 0) return false;
+        setState(() => _tab = 0);
+        return true;
+      },
+      child: Scaffold(
       body: IndexedStack(index: _tab, children: pages),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _tab,
@@ -161,6 +169,7 @@ class HomeShellState extends State<HomeShell> {
               icon: const Icon(Icons.settings_rounded), label: S.t('tabSettings')),
         ],
       ),
+    ),
     );
   }
 }

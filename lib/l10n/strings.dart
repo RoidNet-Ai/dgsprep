@@ -88,6 +88,7 @@ class S {
     'ob2Body': {'en': 'Türkçe and Matematik practice with step-by-step rationale. Start free, open the full banks with Pro.', 'ar': 'تدريب على اللغة التركية والرياضيات مع تعليل خطوة بخطوة. ابدأ مجانا وافتح كل الأقسام مع Pro.'},
     'ob3Title': {'en': 'Timed mock exams', 'ar': 'اختبارات تجريبية مؤقتة'},
     'ob3Body': {'en': 'One free 50-question mock a day, scored like the real exam.', 'ar': 'اختبار تجريبي مجاني من 50 سؤالا يوميا، بتصحيح يحاكي الامتحان الحقيقي.'},
+    'pressBackAgain': {'en': 'Press back again to exit', 'ar': 'اضغط رجوع مرة أخرى للخروج'},
     'obNext': {'en': 'Next', 'ar': 'التالي'},
     'obStart': {'en': 'Start', 'ar': 'ابدأ'},
     'proTitle': {'en': 'DGS Hazırlık Pro', 'ar': 'DGS Hazırlık Pro'},
