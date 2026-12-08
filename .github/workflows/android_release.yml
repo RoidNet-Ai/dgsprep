@@ -22,6 +22,10 @@ on:
         description: 'Target Build Format'
         required: true
         default: 'apk'
+      test_ads:
+        description: 'Build with Google TEST ad units (no real AdMob ids)'
+        required: false
+        default: 'false'
         type: choice
         options:
           - aab
@@ -125,15 +129,37 @@ jobs:
         # owner); empty secrets build fine with purchases disabled.
         run: >
           flutter build appbundle --release --no-pub
-          --dart-define-from-file=revenuecat.dart_defines.json --dart-define=ADMOB_BANNER_ANDROID=${{ secrets.ADMOB_BANNER_ANDROID }} --dart-define=ADMOB_BANNER_IOS=${{ secrets.ADMOB_BANNER_IOS }} --dart-define=ADMOB_INTERSTITIAL_ANDROID=${{ secrets.ADMOB_INTERSTITIAL_ANDROID }} --dart-define=ADMOB_INTERSTITIAL_IOS=${{ secrets.ADMOB_INTERSTITIAL_IOS }} --dart-define=ADMOB_APPOPEN_ANDROID=${{ secrets.ADMOB_APPOPEN_ANDROID }} --dart-define=ADMOB_APPOPEN_IOS=${{ secrets.ADMOB_APPOPEN_IOS }} --dart-define=ADMOB_REWARDED_ANDROID=${{ secrets.ADMOB_REWARDED_ANDROID }} --dart-define=ADMOB_REWARDED_IOS=${{ secrets.ADMOB_REWARDED_IOS }} --dart-define=ADMOB_NATIVE_ANDROID=${{ secrets.ADMOB_NATIVE_ANDROID }} --dart-define=ADMOB_NATIVE_IOS=${{ secrets.ADMOB_NATIVE_IOS }} -PADMOB_APP_ID_ANDROID=${{ secrets.ADMOB_APP_ID_ANDROID }}
+          --dart-define-from-file=revenuecat.dart_defines.json ${{ steps.adflags.outputs.flags }}
 
+
+      - name: Compute ad flags
+        id: adflags
+        env:
+          AD_BANNER_ANDROID: ${{ secrets.ADMOB_BANNER_ANDROID }}
+          AD_BANNER_IOS: ${{ secrets.ADMOB_BANNER_IOS }}
+          AD_INTERSTITIAL_ANDROID: ${{ secrets.ADMOB_INTERSTITIAL_ANDROID }}
+          AD_INTERSTITIAL_IOS: ${{ secrets.ADMOB_INTERSTITIAL_IOS }}
+          AD_APPOPEN_ANDROID: ${{ secrets.ADMOB_APPOPEN_ANDROID }}
+          AD_APPOPEN_IOS: ${{ secrets.ADMOB_APPOPEN_IOS }}
+          AD_REWARDED_ANDROID: ${{ secrets.ADMOB_REWARDED_ANDROID }}
+          AD_REWARDED_IOS: ${{ secrets.ADMOB_REWARDED_IOS }}
+          AD_NATIVE_ANDROID: ${{ secrets.ADMOB_NATIVE_ANDROID }}
+          AD_NATIVE_IOS: ${{ secrets.ADMOB_NATIVE_IOS }}
+          AD_APP_ID_ANDROID: ${{ secrets.ADMOB_APP_ID_ANDROID }}
+        run: |
+          if [ "${{ github.event.inputs.test_ads }}" = "true" ]; then
+            echo "flags=" >> "$GITHUB_OUTPUT"
+            echo "::notice::TEST AD BUILD: using Google test ad units, no real AdMob ids"
+          else
+            echo "flags=--dart-define=ADMOB_BANNER_ANDROID=$AD_BANNER_ANDROID --dart-define=ADMOB_BANNER_IOS=$AD_BANNER_IOS --dart-define=ADMOB_INTERSTITIAL_ANDROID=$AD_INTERSTITIAL_ANDROID --dart-define=ADMOB_INTERSTITIAL_IOS=$AD_INTERSTITIAL_IOS --dart-define=ADMOB_APPOPEN_ANDROID=$AD_APPOPEN_ANDROID --dart-define=ADMOB_APPOPEN_IOS=$AD_APPOPEN_IOS --dart-define=ADMOB_REWARDED_ANDROID=$AD_REWARDED_ANDROID --dart-define=ADMOB_REWARDED_IOS=$AD_REWARDED_IOS --dart-define=ADMOB_NATIVE_ANDROID=$AD_NATIVE_ANDROID --dart-define=ADMOB_NATIVE_IOS=$AD_NATIVE_IOS -PADMOB_APP_ID_ANDROID=$AD_APP_ID_ANDROID" >> "$GITHUB_OUTPUT"
+          fi
 
       # --- Build APKs ---
       - name: Build Release APK
         if: ${{ github.event.inputs.build_type == 'apk' || github.event.inputs.build_type == 'both' }}
         run: >
           flutter build apk --release --target-platform android-arm64 --no-pub
-          --dart-define-from-file=revenuecat.dart_defines.json --dart-define=ADMOB_BANNER_ANDROID=${{ secrets.ADMOB_BANNER_ANDROID }} --dart-define=ADMOB_BANNER_IOS=${{ secrets.ADMOB_BANNER_IOS }} --dart-define=ADMOB_INTERSTITIAL_ANDROID=${{ secrets.ADMOB_INTERSTITIAL_ANDROID }} --dart-define=ADMOB_INTERSTITIAL_IOS=${{ secrets.ADMOB_INTERSTITIAL_IOS }} --dart-define=ADMOB_APPOPEN_ANDROID=${{ secrets.ADMOB_APPOPEN_ANDROID }} --dart-define=ADMOB_APPOPEN_IOS=${{ secrets.ADMOB_APPOPEN_IOS }} --dart-define=ADMOB_REWARDED_ANDROID=${{ secrets.ADMOB_REWARDED_ANDROID }} --dart-define=ADMOB_REWARDED_IOS=${{ secrets.ADMOB_REWARDED_IOS }} --dart-define=ADMOB_NATIVE_ANDROID=${{ secrets.ADMOB_NATIVE_ANDROID }} --dart-define=ADMOB_NATIVE_IOS=${{ secrets.ADMOB_NATIVE_IOS }} -PADMOB_APP_ID_ANDROID=${{ secrets.ADMOB_APP_ID_ANDROID }}
+          --dart-define-from-file=revenuecat.dart_defines.json ${{ steps.adflags.outputs.flags }}
 
 
       # --- Create GitHub Release ---
