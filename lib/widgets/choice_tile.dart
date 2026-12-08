@@ -21,6 +21,8 @@ class ChoiceTile extends StatelessWidget {
     final cs = Theme.of(context).colorScheme;
     final (Color bg, Color border, Color badge, Color badgeFg, IconData? icon) =
         switch (state) {
+      // Pale fills need a dark ink in BOTH themes: using onSurface made the
+      // text unreadable in dark mode (light text on pale green/red).
       1 => (const Color(0xFFE6F4EA), const Color(0xFF1E7B3A), const Color(0xFF1E7B3A), Colors.white, Icons.check_rounded),
       2 => (const Color(0xFFFDECEA), const Color(0xFFB3261E), const Color(0xFFB3261E), Colors.white, Icons.close_rounded),
       3 => (cs.surface, cs.outlineVariant, cs.surfaceContainerHighest, cs.onSurfaceVariant, null),
@@ -55,9 +57,11 @@ class ChoiceTile extends StatelessWidget {
                     style: TextStyle(
                         fontSize: 16,
                         height: 1.35,
-                        color: state == 3
-                            ? cs.onSurfaceVariant
-                            : cs.onSurface)),
+                        color: switch (state) {
+                          1 || 2 => const Color(0xFF1B1B1B),
+                          3 => cs.onSurfaceVariant,
+                          _ => cs.onSurface,
+                        })),
               ),
             ],
           ),
