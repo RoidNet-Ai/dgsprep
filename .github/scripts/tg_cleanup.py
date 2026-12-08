@@ -9,7 +9,7 @@ import os
 
 # id -> expected caption substring (verified from the probe read).
 CANDIDATES = {
-    27159: "Build FAILED",
+    27188: "test-912",
 }
 
 
