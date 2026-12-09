@@ -1,6 +1,11 @@
 name: Play state (read-only)
 on:
   workflow_dispatch:
+    inputs:
+      pkgs:
+        description: space-separated package names (default: this app)
+        required: false
+        default: ''
 jobs:
   state:
     runs-on: ubuntu-latest
@@ -10,6 +15,11 @@ jobs:
       - name: Read Play state
         env:
           PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          PKGS: ${{ inputs.pkgs }}
         run: |
           printf '%s' "$PLAY_SA_JSON" > play-sa.json
-          python3 .github/play_state.py com.roidnet.dgsprep
+          targets="${PKGS:-com.roidnet.dgsprep}"
+          for pkg in $targets; do
+            echo "=== $pkg"
+            python3 .github/play_state.py "$pkg" || true
+          done
