@@ -52,12 +52,15 @@ class _HomePageState extends State<HomePage> {
     final pro = await ProService.isPro();
     final subs = await QuestionRepository.subjects();
     if (!mounted) return;
+    final unlocks = <String, int>{
+      for (final s in subs) s.id: await BankUnlocks.of(s.id),
+    };
     setState(() {
       _isPro = pro;
       _subs = subs;
       for (final s in subs) {
         _done[s.id] = prefs.getInt('done_${s.id}') ?? 0;
-        _unlocked[s.id] = prefs.getInt('unlock_${s.id}') ?? 0;
+        _unlocked[s.id] = unlocks[s.id] ?? 0;
       }
       _lastBank = prefs.getString('last_bank');
       _best = prefs.getInt('best_mock') ?? -1;
@@ -92,6 +95,8 @@ class _HomePageState extends State<HomePage> {
             questions: pool.take(10).toList(),
             title: S.t('quickTitle'),
             quizId: 'quick')));
+    // Natural transition: back home from a section.
+    FullScreenAds.maybeShowInterstitial();
     _load();
   }
 
@@ -150,6 +155,8 @@ class _HomePageState extends State<HomePage> {
             title: S.t('mockShort'),
             quizId: 'mock',
             timeLimit: const Duration(minutes: 60))));
+    // Natural transition: back home from a section.
+    FullScreenAds.maybeShowInterstitial();
     _load();
   }
 
@@ -160,6 +167,9 @@ class _HomePageState extends State<HomePage> {
     await prefs.setString('last_bank', s.id);
     if (!mounted) return;
     final done = _done[s.id] ?? 0;
+    // Natural transition: opening a bank. Caps (3-min gap, 4/day, 60s
+    // no-stack) keep this from firing on every tap.
+    FullScreenAds.maybeShowInterstitial();
     await Navigator.of(context).push<bool>(MaterialPageRoute(
         builder: (_) => QuizPage(
               questions: qs,
@@ -169,6 +179,8 @@ class _HomePageState extends State<HomePage> {
               freeLimit:
                   _isPro ? null : kFreeLimit + (_unlocked[s.id] ?? 0),
             )));
+    // Natural transition: back home from a section.
+    FullScreenAds.maybeShowInterstitial();
     _load();
   }
 

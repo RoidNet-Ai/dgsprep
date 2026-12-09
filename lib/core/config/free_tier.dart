@@ -57,24 +57,39 @@ class PracticeCounter {
   }
 }
 
-/// Permanent per-bank question unlocks earned from rewarded ads. Each
-/// completed video advances that bank's free gate by the granted amount.
+/// Per-bank question unlocks earned from rewarded ads. Each completed video
+/// advances that bank's free gate by the granted amount FOR THAT DAY ONLY:
+/// the unlocks reset every day and the gate returns to its base state.
 class BankUnlocks {
   BankUnlocks._();
 
+  static const _dayKey = 'unlock_day';
+
   static String _key(String bankId) => 'unlock_$bankId';
+
+  static String _today() {
+    final n = DateTime.now();
+    return '${n.year}-${n.month.toString().padLeft(2, '0')}-${n.day.toString().padLeft(2, '0')}';
+  }
 
   static Future<int> of(String bankId) async {
     final prefs = await SharedPreferences.getInstance();
+    if (prefs.getString(_dayKey) != _today()) return 0;
     return prefs.getInt(_key(bankId)) ?? 0;
   }
 
-  /// Grants up to [n] unlocks, capped at [cap]; returns the actual grant.
+  /// Grants up to [n] unlocks for today, capped at [cap]; returns the
+  /// actual grant.
   static Future<int> grant(String bankId, int n, int cap) async {
     final prefs = await SharedPreferences.getInstance();
-    final cur = prefs.getInt(_key(bankId)) ?? 0;
+    final cur = prefs.getString(_dayKey) == _today()
+        ? (prefs.getInt(_key(bankId)) ?? 0)
+        : 0;
     final add = n.clamp(0, cap - cur);
-    if (add > 0) await prefs.setInt(_key(bankId), cur + add);
+    if (add > 0) {
+      await prefs.setString(_dayKey, _today());
+      await prefs.setInt(_key(bankId), cur + add);
+    }
     return add;
   }
 }
