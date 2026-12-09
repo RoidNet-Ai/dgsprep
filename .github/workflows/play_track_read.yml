@@ -1,0 +1,17 @@
+name: Play track read (read-only)
+# Reads this app's Play tracks (production, beta, alpha, internal) so a draft
+# upload can be confirmed from the Play API and not only from an upload log.
+on:
+  workflow_dispatch:
+jobs:
+  tracks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install google-auth requests
+      - name: Read tracks
+        env:
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+        run: |
+          printf '%s' "$PLAY_SA_JSON" > play-sa.json
+          python3 .github/play_state.py com.roidnet.dgsprep
