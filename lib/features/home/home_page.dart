@@ -130,9 +130,8 @@ class _HomePageState extends State<HomePage> {
       final g = await BankUnlocks.grant(target.id, 10, cap);
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-          content: Text(S.t('unlockDone')
-              .replaceAll('{n}', '$g')
-              .replaceAll('{bank}', S.t(target.titleKey)))));
+          content: Text(S.t('unlockDone',
+              {'n': '$g', 'bank': S.t(target.titleKey)}))));
       _load();
     } else if (!shown) {
       ScaffoldMessenger.of(context)
@@ -415,14 +414,15 @@ class _HomePageState extends State<HomePage> {
                                                 final base = S.t('bankFreeOf')
                                                     .replaceAll(
                                                         '{n}', '$free');
-                                                final lock = S.t('lockedCount')
-                                                    .replaceAll(
-                                                        '{n}', '$locked');
+                                                final lock = S.t(
+                                                    'lockedCount',
+                                                    {'n': '$locked'});
                                                 if (u <= 0) {
                                                   return '$base · $lock';
                                                 }
-                                                final unl = S.t('unlockedCount')
-                                                    .replaceAll('{n}', '$u');
+                                                final unl = S.t(
+                                                    'unlockedCount',
+                                                    {'n': '$u'});
                                                 return '$base · $unl · $lock';
                                               }(),
                                               style: TextStyle(

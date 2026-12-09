@@ -7,7 +7,61 @@ class S {
 
   static String lang = 'en';
 
-  static String t(String key) => _v[key]?[lang] ?? _v[key]?['en'] ?? '';
+  /// Looks a key up and fills `{placeholders}`. In Arabic a numeric count
+  /// takes one of four forms (واحد / اثنان / 3-10 / 11+), plus an oblique
+  /// dual after a preposition, so counts go through [_arCountForms].
+  static String t(String key, [Map<String, String> args = const {}]) {
+    var out = _v[key]?[lang] ?? _v[key]?['en'] ?? '';
+    args.forEach((k, v) {
+      final perKey = _arCountForms[key];
+      final forms = lang == 'ar' && perKey != null ? perKey[k] : null;
+      final n = forms == null ? null : int.tryParse(v);
+      if (forms == null || n == null) {
+        out = out.replaceAll('{$k}', v);
+        return;
+      }
+      var f = n == 1
+          ? forms[0]
+          : n == 2
+              ? forms[1]
+              : (n >= 3 && n <= 10)
+                  ? forms[2]
+                  : forms[3];
+      if (n == 2 && forms.length > 4 && _arOblique(out, '{$k}')) {
+        f = forms[4];
+      }
+      out = out.replaceAll('{$k}', f.replaceAll('N', '$n'));
+    });
+    return out;
+  }
+
+  /// Prepositions and verbs that put a following dual into the oblique form
+  /// (في سؤالين / تم فتح سؤالين, not سؤالان).
+  static const Set<String> _arPrepositions = {
+    'في', 'من', 'إلى', 'على', 'عن', 'ب', 'ل', 'خلال', 'نحو', 'مع',
+    'حتى', 'مذ', 'منذ', 'بعد', 'قبل', 'بين', 'لدى', 'ضمن', 'فتح',
+  };
+
+  static bool _arOblique(String value, String placeholder) {
+    final i = value.indexOf(placeholder);
+    if (i <= 0) return false;
+    final before = value.substring(0, i).trimRight();
+    final sp = before.lastIndexOf(' ');
+    var word = sp < 0 ? before : before.substring(sp + 1);
+    word = word.replaceAll(RegExp(r'[:،.!؟?;]+$'), '');
+    return _arPrepositions.contains(word);
+  }
+
+  /// Arabic count phrases per key+arg: [one, two, few (3-10), many (11+),
+  /// oblique two]. 'N' marks where the number goes.
+  static const Map<String, Map<String, List<String>>> _arCountForms = {
+    'unlockedCount': {'n': question},
+    'lockedCount': {'n': question},
+    'unlockDone': {'n': question},
+  };
+  static const List<String> question = [
+    'سؤال واحد', 'سؤالان', 'N أسئلة', 'N سؤالًا', 'سؤالين',
+  ];
 
   static const Map<String, Map<String, String>> _v = {
     'appTitle': {'en': 'DGS Hazırlık: Dikey Geçiş', 'ar': 'مراجعة امتحان DGS التركي'},
@@ -41,10 +95,10 @@ class S {
     'homeBonusBody': {'en': 'Watch a short ad to unlock 10 locked questions today.', 'ar': 'شاهد إعلاناً قصيراً لفتح 10 أسئلة مقفلة اليوم.'},
     'adNotReady': {'en': 'Ad not ready yet, try again in a moment.', 'ar': 'الإعلان غير جاهز بعد، جرّب بعد قليل.'},
     'bankFreeOf': {'en': 'Free: first {n} (40%)', 'ar': 'مجاناً: أول {n} (40%)'},
-    'lockedCount': {'en': '{n} locked', 'ar': '{n} مقفلة'},
-    'unlockedCount': {'en': '{n} unlocked today', 'ar': '{n} مفتوحة اليوم'},
+    'lockedCount': {'en': '{n} locked', 'ar': 'مقفلة: {n}'},
+    'unlockedCount': {'en': '{n} unlocked today', 'ar': 'مفتوحة اليوم: {n}'},
     'unlockTen': {'en': 'Watch an ad to unlock 10 questions today', 'ar': 'شاهد إعلاناً لفتح 10 أسئلة اليوم'},
-    'unlockDone': {'en': '+{n} questions unlocked in {bank} today', 'ar': 'تم فتح {n} أسئلة في {bank} اليوم'},
+    'unlockDone': {'en': '+{n} questions unlocked in {bank} today', 'ar': 'تم فتح {n} في {bank} اليوم'},
     'allBanksUnlocked': {'en': 'Everything is already unlocked.', 'ar': 'كل الأسئلة مفتوحة بالفعل.'},
     'notNow': {'en': 'Not now', 'ar': 'ليس الآن'},
     'proRemoveAds': {'en': 'Remove all ads', 'ar': 'إزالة كل الإعلانات'},
