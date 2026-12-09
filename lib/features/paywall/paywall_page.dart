@@ -13,9 +13,17 @@ import '../../l10n/strings.dart';
 enum PaywallSource { firstOpen, gate, mock, result, limit, settings, welcome }
 
 class PaywallPage extends StatefulWidget {
-  const PaywallPage({super.key, this.source = PaywallSource.settings});
+  const PaywallPage({
+    super.key,
+    this.source = PaywallSource.settings,
+    this.previewPackages,
+  });
 
   final PaywallSource source;
+
+  /// Test/review hook: render these store packages instead of loading from
+  /// RevenueCat. Null in production.
+  final List<Package>? previewPackages;
 
   /// Opens the paywall; resolves when it is closed.
   static Future<void> open(BuildContext context,
@@ -61,6 +69,14 @@ class _PaywallPageState extends State<PaywallPage> {
   }
 
   Future<void> _load() async {
+    if (widget.previewPackages != null) {
+      setState(() {
+        _regular = widget.previewPackages!;
+        _packages = widget.previewPackages!;
+        _loaded = true;
+      });
+      return;
+    }
     final o = await ProService.offering();
     final w = await ProService.offering(IAPConfig.offeringWelcome);
     if (!mounted) return;
