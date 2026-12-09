@@ -78,7 +78,7 @@ class S {
     'pwMFree': {'en': '1 per day', 'ar': 'واحد يومياً'},
     'pwMPro': {'en': 'Unlimited', 'ar': 'غير محدود'},
     'pwRowAds': {'en': 'Ads', 'ar': 'الإعلانات'},
-    'pwAFree': {'en': 'Banner, interstitial & native ads', 'ar': 'إعلانات بانر وبينية ومدمجة'},
+    'pwAFree': {'en': 'Banner, interstitial, rewarded, app-open & native ads', 'ar': 'إعلانات بانر وبينية وبمكافأة وعند فتح التطبيق ومدمجة'},
     'pwAPro': {'en': 'All removed', 'ar': 'كلها مزالة'},
     'pwNotNow': {'en': 'Not now', 'ar': 'ليس الآن'},
     'pwRowDaily': {'en': 'Daily practice questions', 'ar': 'أسئلة التدريب اليومية'},

@@ -8,7 +8,7 @@ DGS'ye çalışırken tek yerde soru, çözüm ve deneme.
 - İnternet olmadan çalışır
 - Hesap ve kayıt yok
 
-Ücretsiz: her bankanın ilk 100 sorusu, günde 25 alıştırma cevabı ve günde 1 süreli deneme (50 soru / 60 dakika), reklamlarla. Pro: sınırsız alıştırma ve deneme, tüm reklamlar kaldırılır.
+Ücretsiz: her bankanın ilk 100 sorusu (sözel mantık bankasının 91 sorusunun tamamı dahil), günde 25 alıştırma cevabı ve günde 1 süreli deneme (50 soru / 60 dakika), reklamlarla. Pro: sınırsız alıştırma ve deneme, tüm reklamlar kaldırılır.
 
 Uygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.
 
