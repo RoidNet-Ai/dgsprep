@@ -62,7 +62,8 @@ class FullScreenAds {
 
   static Future<bool> _underCap(
       String lastKey, String dayKey, String countKey, int minGapSeconds, int maxPerDay) async {
-    if (AdConfig.testAds) return true; // QA builds: every format on demand.
+    // TEST_ADS builds enforce the same caps as production: the demo must
+    // show real behavior (no stacking, app-open not on every resume).
     final prefs = await SharedPreferences.getInstance();
     final last = prefs.getInt(lastKey) ?? 0;
     final now = DateTime.now().millisecondsSinceEpoch;
@@ -139,8 +140,17 @@ class FullScreenAds {
   /// Show the preloaded interstitial at a natural break (results screen).
   static Future<void> maybeShowInterstitial() async {
     if (_adsOff) return;
-    if (!AdConfig.testAds &&
-        DateTime.now().difference(_startedAt).inSeconds < 90) {
+    if (DateTime.now().difference(_startedAt).inSeconds < 90) {
+      _toast('TEST: interstitial skipped (first 90s of session)');
+      return;
+    }
+    if (!await _underCap(_interLastKey, _interDayKey, _interCountKey, 180, 4)) {
+      _toast('TEST: interstitial skipped (cap: 3-min gap, 4/day)');
+      return;
+    }
+    // Do not stack on top of another full-screen ad.
+    if (DateTime.now().difference(_lastFullScreen).inSeconds < 60) {
+      _toast('TEST: interstitial skipped (another ad just showed)');
       return;
     }
     var ad = _interstitial;
@@ -198,13 +208,18 @@ class FullScreenAds {
       _toast('TEST: no app-open ad ready, loading now');
       ad = await _loadAppOpenOnDemand();
     }
+    if (!await _underCap(_aoLastKey, _aoDayKey, _aoCountKey, 4 * 3600, 3)) {
+      _toast('TEST: app-open skipped (cap: 4h gap, 3/day)');
+      ad?.dispose();
+      return;
+    }
     if (ad == null) {
       _toast('TEST: app-open not shown (nothing loaded)');
       return;
     }
     // Do not stack on top of another full-screen ad.
-    if (DateTime.now().difference(_lastFullScreen).inSeconds < 60 &&
-        !AdConfig.testAds) {
+    if (DateTime.now().difference(_lastFullScreen).inSeconds < 60) {
+      _toast('TEST: app-open skipped (another ad just showed)');
       ad.dispose();
       return;
     }
