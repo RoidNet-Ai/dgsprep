@@ -24,7 +24,7 @@ jobs:
           PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
         run: |
           printf '%s' "$PLAY_SA_JSON" > play-sa.json
-          fastlane supply --package_name com.roidnet.dgsprep --track internal --track_promote_to production --version_code ${{ github.event.inputs.version_code }} --release_status completed --json_key play-sa.json --skip_upload_apk true --skip_upload_aab true --skip_upload_metadata true --skip_upload_images true --skip_upload_screenshots true
+          fastlane supply --package_name com.roidnet.dgsprep --track internal --track_promote_to production --version_code ${{ github.event.inputs.version_code }} --release_status draft --json_key play-sa.json --skip_upload_apk true --skip_upload_aab true --skip_upload_metadata true --skip_upload_images true --skip_upload_screenshots true
       - name: Verify production track via Play API
         env:
           PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
