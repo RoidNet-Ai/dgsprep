@@ -178,8 +178,30 @@ class FullScreenAds {
 
   static AppOpenAd? _appOpen;
   static bool _aoLoading = false;
+  static DateTime? _pausedAt;
+
+  /// An app-open ad needs a real background trip: a quick switch (a
+  /// notification peek, the app switcher) must not turn into a full-screen ad.
+  static const Duration _minBackground = Duration(seconds: 30);
+  static const Duration _suppressWindow = Duration(seconds: 60);
+
+  /// The whole app-open decision, as a pure function so it can be tested.
+  @visibleForTesting
+  static bool appOpenAllowed({
+    required DateTime now,
+    DateTime? pausedAt,
+    DateTime? lastAdClosedAt,
+  }) {
+    if (lastAdClosedAt != null &&
+        now.difference(lastAdClosedAt) < _suppressWindow) {
+      return false;
+    }
+    if (pausedAt == null) return false;
+    return now.difference(pausedAt) >= _minBackground;
+  }
 
   static Future<void> onAppPaused() async {
+    _pausedAt = DateTime.now();
     await AdConfig.adsInitDone;
     if (!AdConfig.adsReady.value) return;
     if (_adsOff || !AdConfig.hasAppOpen) return;
@@ -224,9 +246,18 @@ class FullScreenAds {
       _toast('TEST: app-open not shown (nothing loaded)');
       return;
     }
-    // Do not stack on top of another full-screen ad.
-    if (DateTime.now().difference(_lastFullScreen).inSeconds < 60) {
-      _toast('TEST: app-open skipped (another ad just showed)');
+    // Same rules ekpssprep uses: no app-open right after another full-screen ad,
+    // and none after a background trip shorter than [_minBackground].
+    final allowed = appOpenAllowed(
+      now: DateTime.now(),
+      pausedAt: _pausedAt,
+      lastAdClosedAt: _lastFullScreen ==
+              DateTime.fromMillisecondsSinceEpoch(0)
+          ? null
+          : _lastFullScreen,
+    );
+    if (!allowed) {
+      _toast('TEST: app-open skipped (another ad just showed or a quick switch)');
       ad.dispose();
       return;
     }
