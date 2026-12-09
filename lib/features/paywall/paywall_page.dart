@@ -28,7 +28,14 @@ class PaywallPage extends StatefulWidget {
   /// Opens the paywall; resolves when it is closed.
   static Future<void> open(BuildContext context,
       {PaywallSource source = PaywallSource.settings}) {
-    return Navigator.of(context).push<void>(MaterialPageRoute(
+    return openOn(Navigator.of(context), source: source);
+  }
+
+  /// Same as [open], for a caller that no longer has the context it started
+  /// with: onboarding leaves the screen before the paywall opens.
+  static Future<void> openOn(NavigatorState navigator,
+      {PaywallSource source = PaywallSource.settings}) {
+    return navigator.push<void>(MaterialPageRoute(
         fullscreenDialog: true, builder: (_) => PaywallPage(source: source)));
   }
 
@@ -105,25 +112,30 @@ class _PaywallPageState extends State<PaywallPage> {
   /// Closing a paywall opens the one-time welcome offer once, only when the
   /// store actually has a welcome offering with packages.
   Future<void> _close() async {
-    if (widget.source != PaywallSource.welcome &&
-        !await ProService.isPro()) {
-      final prefs = await SharedPreferences.getInstance();
-      final already = prefs.getBool('pw_welcome_shown') ?? false;
-      if (!already) {
-        final w = await ProService.offering(IAPConfig.offeringWelcome);
-        if (!mounted) return;
-        if (w != null && w.availablePackages.isNotEmpty) {
-          await prefs.setBool('pw_welcome_shown', true);
+    try {
+      if (widget.source != PaywallSource.welcome &&
+          !await ProService.isPro()) {
+        final prefs = await SharedPreferences.getInstance();
+        final already = prefs.getBool('pw_welcome_shown') ?? false;
+        if (!already) {
+          final w = await ProService.offering(IAPConfig.offeringWelcome);
           if (!mounted) return;
-          await Navigator.of(context, rootNavigator: true)
-              .pushReplacement<void, void>(MaterialPageRoute(
-                  fullscreenDialog: true,
-                  builder: (_) =>
-                      const PaywallPage(source: PaywallSource.welcome)));
-          return;
+          if (w != null && w.availablePackages.isNotEmpty) {
+            await prefs.setBool('pw_welcome_shown', true);
+            if (!mounted) return;
+            await Navigator.of(context, rootNavigator: true)
+                .pushReplacement<void, void>(MaterialPageRoute(
+                    fullscreenDialog: true,
+                    builder: (_) =>
+                        const PaywallPage(source: PaywallSource.welcome)));
+            return;
+          }
         }
       }
+    } catch (e) {
+      debugPrint('paywall close: $e');
     }
+    // The close button must always work, whatever the offer logic did.
     if (mounted) Navigator.of(context).pop();
   }
 

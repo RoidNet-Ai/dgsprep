@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:purchases_flutter/purchases_flutter.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../app.dart';
@@ -45,18 +46,27 @@ class _OnboardingPageState extends State<OnboardingPage> {
       return;
     }
     setState(() => _busy = true);
-    // Last step is the paywall, but only when the store plans can load, so
-    // nobody sees an empty paywall.
-    final plans = await ProService.offering();
+    // Leave onboarding for good BEFORE anything else happens. onDone() swaps
+    // this page for the app, so the paywall is opened on top of the app and
+    // its result is never awaited. Awaiting the paywall route was the dead
+    // end: closing it replaces that route with the welcome offer, which
+    // orphans the future being awaited and leaves the last button stuck.
+    final navigator = Navigator.of(context);
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool('pw_shown_first', true);
     if (!mounted) return;
-    if (plans != null) {
-      final prefs = await SharedPreferences.getInstance();
-      await prefs.setBool('pw_shown_first', true);
-      if (!mounted) return;
-      await PaywallPage.open(context, source: PaywallSource.firstOpen);
-    }
-    if (!mounted) return;
+    setState(() => _busy = false);
     widget.onDone();
+    // Only when the store plans can load, so nobody sees an empty paywall.
+    Offering? plans;
+    try {
+      plans = await ProService.offering();
+    } catch (e) {
+      debugPrint('onboarding offering: $e');
+    }
+    if (plans != null) {
+      PaywallPage.openOn(navigator, source: PaywallSource.firstOpen);
+    }
   }
 
   @override
