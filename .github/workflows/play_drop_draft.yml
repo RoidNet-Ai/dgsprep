@@ -1,0 +1,25 @@
+name: Play drop draft release (one version code, one track)
+# Removes a single DRAFT release from a track so it cannot be published by
+# mistake. Refuses unless exactly one draft with that version code is found.
+on:
+  workflow_dispatch:
+    inputs:
+      track:
+        description: 'track name (e.g. production)'
+        required: true
+        default: 'production'
+      version_code:
+        description: 'version code of the draft release to remove'
+        required: true
+jobs:
+  drop:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install google-auth requests
+      - name: Drop the draft
+        env:
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+        run: |
+          printf '%s' "$PLAY_SA_JSON" > play-sa.json
+          python3 .github/play_drop_draft.py com.roidnet.dgsprep "${{ inputs.track }}" "${{ inputs.version_code }}"
