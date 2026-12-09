@@ -196,21 +196,26 @@ class _PaywallPageState extends State<PaywallPage> {
             for (final p in _packages)
               Padding(
                 padding: const EdgeInsets.only(bottom: 8),
-                child: FilledButton(
-                  onPressed: _busy ? null : () => _buy(p),
-                  child: Text(
-                      '${p.storeProduct.title.split(' (').first} - ${p.storeProduct.priceString}'
-                      '${_compareAt(p) != null ? '  (instead of ${_compareAt(p)})' : ''}'),
+                child: Column(
+                  children: [
+                    FilledButton(
+                      onPressed: _busy ? null : () => _buy(p),
+                      child: Text(
+                          '${p.storeProduct.title.split(' (').first} - ${p.storeProduct.priceString}'
+                          '${_compareAt(p) != null ? '  (instead of ${_compareAt(p)})' : ''}'),
+                    ),
+                    if (p.packageType != PackageType.lifetime)
+                      Padding(
+                        padding: const EdgeInsets.only(top: 4),
+                        child: Text(
+                          S.t('pwRenewal'),
+                          textAlign: TextAlign.center,
+                          style: Theme.of(context).textTheme.bodySmall,
+                        ),
+                      ),
+                  ],
                 ),
               ),
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: Text(
-              S.t('pwRenewal'),
-              textAlign: TextAlign.center,
-              style: Theme.of(context).textTheme.bodySmall,
-            ),
-          ),
           TextButton(
             onPressed: _close,
             child: Text(S.t('pwNotNow')),
