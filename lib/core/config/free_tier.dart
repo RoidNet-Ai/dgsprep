@@ -2,11 +2,14 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 /// Free versus Pro split.
 ///
-/// Every bank is open to everyone for its first 40% of questions, and
-/// practice is capped at [kFreePracticePerDay] answers a day. Pro opens the
-/// rest of each bank, unlimited practice, unlimited timed mocks and removes
-/// all ads. One timed mock per day is free.
-int freeCountFor(int bankCount) => (bankCount * 0.4).round();
+/// The free allowance is a fixed number of questions per bank, not a share of
+/// the bank: the first [kFreeQuestionsPerBank] questions of every bank are open
+/// to everyone, the rest is Pro. Practice is capped at [kFreePracticePerDay]
+/// answers a day. Pro opens the rest of each bank, unlimited practice,
+/// unlimited timed mocks and removes all ads. One timed mock per day is free.
+const int kFreeQuestionsPerBank = 100;
+int freeCountFor(int bankCount) =>
+    bankCount < kFreeQuestionsPerBank ? bankCount : kFreeQuestionsPerBank;
 const int kFreeMocksPerDay = 1;
 const int kFreePracticePerDay = 25;
 
