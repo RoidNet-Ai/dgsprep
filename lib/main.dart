@@ -20,29 +20,64 @@ Future<void> main() async {
 /// rather than crashing startup. Ad widgets must wait for AdConfig.adsReady
 /// before loading - requesting an ad before SDK init can crash or ANR.
 Future<void> _startAds() async {
-  final completer = Completer<void>();
+  final consentDone = Completer<void>();
+  void finishConsent() {
+    if (!consentDone.isCompleted) consentDone.complete();
+  }
+
+  final allDone = Completer<void>();
+  AdConfig.adsInitDone = allDone.future;
+
   ConsentInformation.instance.requestConsentInfoUpdate(
     ConsentRequestParameters(),
     () async {
       await ConsentForm.loadAndShowConsentFormIfRequired((_) {});
-      if (await ConsentInformation.instance.canRequestAds()) {
-        await MobileAds.instance.initialize();
-        AdConfig.adsReady.value = true;
-      }
-      completer.complete();
+      finishConsent();
     },
-    (_) async {
+    (_) {
       // Consent request failed: still try to serve (per app policy).
-      try {
-        if (await ConsentInformation.instance.canRequestAds()) {
-          await MobileAds.instance.initialize();
-          AdConfig.adsReady.value = true;
-        }
-      } catch (_) {}
-      completer.complete();
+      finishConsent();
     },
   );
-  AdConfig.adsInitDone = completer.future;
+  await consentDone.future.timeout(
+    const Duration(seconds: 25),
+    onTimeout: finishConsent,
+  );
+  await _initAds(0);
+  if (!allDone.isCompleted) allDone.complete();
+}
+
+/// Consent can come back false on the first check (the UMP state is not ready
+/// yet on a cold start) and a failed SDK init is usually transient. Either one
+/// used to end ad loading for the whole session, so re-check canRequestAds()
+/// and retry initialize with backoff; only a successful initialize sets
+/// adsReady, so a failed attempt never latches a "done" flag.
+Future<void> _initAds(int attempt) async {
+  if (AdConfig.adsReady.value) return;
+  var allowed = false;
+  try {
+    allowed = await ConsentInformation.instance.canRequestAds();
+  } catch (_) {
+    // Treat an SDK error as "not yet": the retry below covers it.
+  }
+  if (!allowed) {
+    if (attempt < 4) {
+      await Future<void>.delayed(Duration(seconds: 3 * (attempt + 1)));
+      return _initAds(attempt + 1);
+    }
+    debugPrint('Ads: consent not granted after ${attempt + 1} checks');
+    return;
+  }
+  try {
+    await MobileAds.instance.initialize();
+    AdConfig.adsReady.value = true;
+  } catch (e) {
+    debugPrint('MobileAds init failed: $e');
+    if (attempt < 4) {
+      await Future<void>.delayed(Duration(seconds: 3 * (attempt + 1)));
+      return _initAds(attempt + 1);
+    }
+  }
 }
 
 /// Replaces Flutter's grey box so a build failure shows its own cause and the
