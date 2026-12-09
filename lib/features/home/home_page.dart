@@ -74,7 +74,7 @@ class _HomePageState extends State<HomePage> {
     final out = <Question>[];
     for (final s in _subs) {
       final bank = await QuestionRepository.bank(s.id);
-      final freeCount = kFreeLimit + (_unlocked[s.id] ?? 0);
+      final freeCount = freeCountFor(s.count) + (_unlocked[s.id] ?? 0);
       out.addAll(_isPro ? bank : bank.take(freeCount));
     }
     return out;
@@ -110,7 +110,7 @@ class _HomePageState extends State<HomePage> {
       ..._subs.where((s) => s.id != _lastBank),
     ];
     for (final s in ordered) {
-      if (s.count > kFreeLimit + (_unlocked[s.id] ?? 0)) {
+      if (s.count > freeCountFor(s.count) + (_unlocked[s.id] ?? 0)) {
         target = s;
         break;
       }
@@ -120,7 +120,7 @@ class _HomePageState extends State<HomePage> {
           .showSnackBar(SnackBar(content: Text(S.t('allBanksUnlocked'))));
       return;
     }
-    final cap = target.count - kFreeLimit;
+    final cap = target.count - freeCountFor(target.count);
     var earned = false;
     final shown = await FullScreenAds.showRewarded(onEarned: () {
       earned = true;
@@ -177,7 +177,7 @@ class _HomePageState extends State<HomePage> {
               quizId: s.id,
               startIndex: done >= qs.length ? 0 : done,
               freeLimit:
-                  _isPro ? null : kFreeLimit + (_unlocked[s.id] ?? 0),
+                  _isPro ? null : freeCountFor(s.count) + (_unlocked[s.id] ?? 0),
             )));
     // Natural transition: back home from a section.
     FullScreenAds.maybeShowInterstitial();
@@ -395,7 +395,7 @@ class _HomePageState extends State<HomePage> {
                                     ),
                                     if (!_isPro &&
                                         s.count >
-                                            kFreeLimit +
+                                            freeCountFor(s.count) +
                                                 (_unlocked[s.id] ?? 0)) ...[
                                       const SizedBox(height: 6),
                                       Row(
@@ -408,12 +408,13 @@ class _HomePageState extends State<HomePage> {
                                             child: Text(
                                               () {
                                                 final u = _unlocked[s.id] ?? 0;
+                                                final free = freeCountFor(s.count);
                                                 final locked = s.count -
-                                                    kFreeLimit -
+                                                    free -
                                                     u;
                                                 final base = S.t('bankFreeOf')
                                                     .replaceAll(
-                                                        '{n}', '$kFreeLimit');
+                                                        '{n}', '$free');
                                                 final lock = S.t('lockedCount')
                                                     .replaceAll(
                                                         '{n}', '$locked');
@@ -447,7 +448,7 @@ class _HomePageState extends State<HomePage> {
                   Padding(
                     padding: const EdgeInsets.only(top: 6),
                     child: Text(
-                        '${S.t('freeNote')} $kFreeLimit',
+                        S.t('freeNote'),
                         textAlign: TextAlign.center,
                         style: TextStyle(
                             fontSize: 13, color: cs.onSurfaceVariant)),

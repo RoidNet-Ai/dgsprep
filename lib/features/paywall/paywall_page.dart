@@ -220,7 +220,7 @@ class _Hero extends StatelessWidget {
       case PaywallSource.firstOpen:
         return (
           S.t('pwHeroFirst'),
-          S.t('pwHeroFirstSub').replaceAll('{n}', '$kFreeLimit')
+          S.t('pwHeroFirstSub')
         );
       case PaywallSource.settings:
         return (S.t('proTitle'), S.t('proSupport'));
@@ -281,7 +281,7 @@ class _CompareCard extends StatelessWidget {
       (
         Icons.quiz_rounded,
         S.t('pwRowQuestions'),
-        S.t('pwQFree').replaceAll('{n}', '$kFreeLimit'),
+        S.t('pwQFree'),
         S.t('pwQPro')
       ),
       (
