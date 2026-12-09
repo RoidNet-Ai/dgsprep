@@ -22,12 +22,6 @@ e = s.post(B + '/edits', json={})
 print('EDIT', e.status_code)
 eid = e.json()['id']
 
-t = s.get(B + f'/edits/{eid}/tracks/{track}')
-print('BEFORE', t.status_code)
-releases = t.json().get('releases', [])
-for r in releases:
-    print('BEFORE', r.get('status'), codes_of(r), r.get('name'))
-
 def codes_of(r):
     """Version codes of a release. Inside an edit the track read may carry them
     in versionCodes; the plain release read carries them on activeArtifacts."""
@@ -38,6 +32,13 @@ def codes_of(r):
 
 def is_target(r):
     return r.get('status') == 'draft' and codes_of(r) == [str(code)]
+
+
+t = s.get(B + f'/edits/{eid}/tracks/{track}')
+print('BEFORE', t.status_code)
+releases = t.json().get('releases', [])
+for r in releases:
+    print('BEFORE', r.get('status'), codes_of(r), r.get('name'))
 
 targets = [r for r in releases if is_target(r)]
 if len(targets) != 1:
