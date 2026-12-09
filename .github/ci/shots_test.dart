@@ -205,16 +205,15 @@ void main() {
       final x = _dn.subtract(Duration(days: ago));
       return '${x.year.toString().padLeft(4, '0')}-${x.month.toString().padLeft(2, '0')}-${x.day.toString().padLeft(2, '0')}';
     }
-    await sp.setInt('done_turkce-anlam', 96);
-    await sp.setInt('done_paragraf', 74);
-    await sp.setInt('done_sozel-mantik', 41);
-    await sp.setInt('done_mat-temel', 88);
-    await sp.setInt('done_mat-problemler', 39);
-    await sp.setInt('done_geometri', 52);
+    await sp.setInt('done_turkce-anlam', 138);
+    await sp.setInt('done_paragraf', 106);
+    await sp.setInt('done_sozel-mantik', 60);
+    await sp.setInt('done_mat-temel', 133);
+    await sp.setInt('done_mat-problemler', 60);
+    await sp.setInt('done_geometri', 132);
     await sp.setString('last_bank', 'turkce-anlam');
-    await sp.setInt('best_mock', 82);
+    await sp.setInt('best_mock', 88);
     await sp.setString('mock_free_day', _ds(0));
-    
     await Future.any([app.main(), Future<void>.delayed(const Duration(seconds: 45))]);
     await pumpFor(t, 7000);
 
