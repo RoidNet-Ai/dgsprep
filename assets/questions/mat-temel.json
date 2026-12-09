@@ -494,7 +494,7 @@
     },
     {
       "id": "mat-temel-042",
-      "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+      "q": "Hangisi asal sayıdır?",
       "choices": [
         "117",
         "67",
@@ -566,7 +566,7 @@
     },
     {
       "id": "mat-temel-048",
-      "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+      "q": "Aşağıdaki seçeneklerden hangisi asal sayıdır?",
       "choices": [
         "109",
         "75",
@@ -614,7 +614,7 @@
     },
     {
       "id": "mat-temel-052",
-      "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+      "q": "Verilen sayılardan hangisi asal sayıdır?",
       "choices": [
         "89",
         "100",
@@ -662,7 +662,7 @@
     },
     {
       "id": "mat-temel-056",
-      "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+      "q": "Aşağıdaki sayılardan hangisi bir asal sayıdır?",
       "choices": [
         "28",
         "32",
@@ -770,7 +770,7 @@
     },
     {
       "id": "mat-temel-065",
-      "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+      "q": "Bu seçeneklerden hangisi asal sayıdır?",
       "choices": [
         "46",
         "54",
@@ -830,7 +830,7 @@
     },
     {
       "id": "mat-temel-070",
-      "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+      "q": "Aşağıdakilerden hangisi asal sayıdır?",
       "choices": [
         "32",
         "31",
@@ -1094,7 +1094,7 @@
     },
     {
       "id": "mat-temel-092",
-      "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+      "q": "Hangi seçenekteki sayı asal sayıdır?",
       "choices": [
         "49",
         "82",
@@ -1226,7 +1226,7 @@
     },
     {
       "id": "mat-temel-103",
-      "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+      "q": "Aşağıdaki sayılardan asal olan hangisidir?",
       "choices": [
         "69",
         "28",
@@ -1286,7 +1286,7 @@
     },
     {
       "id": "mat-temel-108",
-      "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+      "q": "Seçeneklerdeki sayılardan hangisi asal sayıdır?",
       "choices": [
         "48",
         "93",
@@ -1406,7 +1406,7 @@
     },
     {
       "id": "mat-temel-118",
-      "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+      "q": "Aşağıdaki sayılardan asal sayı olan hangisidir?",
       "choices": [
         "108",
         "63",
@@ -1670,7 +1670,7 @@
     },
     {
       "id": "mat-temel-140",
-      "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+      "q": "Verilen seçeneklerden hangisi asal sayıdır?",
       "choices": [
         "65",
         "93",
@@ -1790,7 +1790,7 @@
     },
     {
       "id": "mat-temel-150",
-      "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+      "q": "Aşağıdaki sayılar arasından hangisi asal sayıdır?",
       "choices": [
         "75",
         "115",

@@ -1358,7 +1358,7 @@
     },
     {
       "id": "geometri-114",
-      "q": "Kenar uzunluğu 5 cm olan karenin alanı kaç cm²'dir?",
+      "q": "Bir kenarı 5 cm olan karenin alanı kaç cm²'dir?",
       "choices": [
         "10",
         "25",
@@ -1874,7 +1874,7 @@
     },
     {
       "id": "geometri-157",
-      "q": "Dik kenarları 6 cm ve 8 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+      "q": "Dik kenar uzunlukları 6 cm ve 8 cm olan bir dik üçgende hipotenüs kaç cm'dir?",
       "choices": [
         "12",
         "14",
@@ -1886,7 +1886,7 @@
     },
     {
       "id": "geometri-158",
-      "q": "Eşkenar üçgenin bir iç açısı kaç derecedir?",
+      "q": "Bir eşkenar üçgenin iç açılarından biri kaç derecedir?",
       "choices": [
         "60",
         "90",
@@ -1970,7 +1970,7 @@
     },
     {
       "id": "geometri-165",
-      "q": "Düzgün altıgenin bir iç açısı kaç derecedir?",
+      "q": "Bir düzgün altıgenin iç açılarından biri kaç derecedir?",
       "choices": [
         "108",
         "120",
@@ -2174,7 +2174,7 @@
     },
     {
       "id": "geometri-182",
-      "q": "Bir ayrıtı 2 cm olan küpün yüzey alanı kaç cm²'dir?",
+      "q": "Ayrıt uzunluğu 2 cm olan küpün yüzey alanı kaç cm²'dir?",
       "choices": [
         "24",
         "12",

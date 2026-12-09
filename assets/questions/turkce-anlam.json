@@ -1022,7 +1022,7 @@
     },
     {
       "id": "turkce-anlam-086",
-      "q": "Aşağıdaki cümlelerin hangisinde anlatım bozukluğu vardır?",
+      "q": "Aşağıdaki cümlelerden hangisinde anlatım bozukluğu vardır?",
       "choices": [
         "Gelmedi ama aradı.",
         "Ne aradı ne sordu.",
@@ -1730,7 +1730,7 @@
     },
     {
       "id": "turkce-anlam-145",
-      "q": "Aşağıdaki sözcük çiftlerinden hangisi eş anlamlıdır?",
+      "q": "Hangi sözcük çifti eş anlamlıdır?",
       "choices": [
         "umut - ümitsizlik",
         "var - yok",
@@ -1754,7 +1754,7 @@
     },
     {
       "id": "turkce-anlam-147",
-      "q": "Aşağıdaki sözcük çiftlerinden hangisi karşıt (zıt) anlamlıdır?",
+      "q": "Hangi sözcük çifti karşıt (zıt) anlamlıdır?",
       "choices": [
         "zeki - akıllı",
         "keder - tasa",
