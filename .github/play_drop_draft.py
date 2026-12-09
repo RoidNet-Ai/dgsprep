@@ -26,11 +26,18 @@ t = s.get(B + f'/edits/{eid}/tracks/{track}')
 print('BEFORE', t.status_code)
 releases = t.json().get('releases', [])
 for r in releases:
-    print('BEFORE', r.get('status'), [a.get('versionCode') for a in r.get('activeArtifacts', [])], r.get('name'))
+    print('BEFORE', r.get('status'), codes_of(r), r.get('name'))
+
+def codes_of(r):
+    """Version codes of a release. Inside an edit the track read may carry them
+    in versionCodes; the plain release read carries them on activeArtifacts."""
+    codes = [str(c) for c in r.get('versionCodes', [])]
+    codes += [str(a.get('versionCode')) for a in r.get('activeArtifacts', [])]
+    return sorted(set(codes))
+
 
 def is_target(r):
-    codes = [a.get('versionCode') for a in r.get('activeArtifacts', [])]
-    return r.get('status') == 'draft' and codes == [str(code)]
+    return r.get('status') == 'draft' and codes_of(r) == [str(code)]
 
 targets = [r for r in releases if is_target(r)]
 if len(targets) != 1:
@@ -55,5 +62,5 @@ eid2 = e2.json()['id']
 t2 = s.get(B + f'/edits/{eid2}/tracks/{track}')
 print('AFTER', t2.status_code)
 for r in t2.json().get('releases', []):
-    print('AFTER', r.get('status'), [a.get('versionCode') for a in r.get('activeArtifacts', [])], r.get('name'))
+    print('AFTER', r.get('status'), codes_of(r), r.get('name'))
 s.delete(B + f'/edits/{eid2}')
