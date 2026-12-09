@@ -6,6 +6,10 @@ on:
       version_code:
         description: 'Version code already on the internal track'
         required: true
+      release_name:
+        description: 'Release name shown in Play Console'
+        required: true
+        default: '1.0.4'
 
 permissions:
   contents: read
@@ -15,26 +19,39 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: '3.2'
-      - run: gem install fastlane --no-document
-      - name: Promote internal to production
+      - run: pip install google-auth requests
+      - name: Promote internal to production (draft release on a draft app)
         env:
           PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          VC: ${{ github.event.inputs.version_code }}
+          RN: ${{ github.event.inputs.release_name }}
         run: |
           printf '%s' "$PLAY_SA_JSON" > play-sa.json
-          fastlane supply --package_name com.roidnet.dgsprep --track internal --track_promote_to production --version_code ${{ github.event.inputs.version_code }} --release_status draft --json_key play-sa.json --skip_upload_apk true --skip_upload_aab true --skip_upload_metadata true --skip_upload_images true --skip_upload_screenshots true
-      - name: Verify production track via Play API
-        env:
-          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
-        run: |
-          printf '%s' "$PLAY_SA_JSON" > play-sa.json
-          gcloud auth activate-service-account --key-file=play-sa.json >/dev/null
-          T=$(gcloud auth print-access-token --scopes=https://www.googleapis.com/auth/androidpublisher)
-          B=https://androidpublisher.googleapis.com/androidpublisher/v3/applications/com.roidnet.dgsprep
-          E=$(curl -s -X POST -H "Authorization: Bearer $T" -H 'Content-Length: 0' "$B/edits" | jq -r .id)
-          echo "== production track"; curl -s -H "Authorization: Bearer $T" "$B/edits/$E/tracks/production" | jq -c '{track, releases: [.releases[]? | {name, status, versionCodes, userFraction}]}'
-          echo "== internal track"; curl -s -H "Authorization: Bearer $T" "$B/edits/$E/tracks/internal" | jq -c '{track, releases: [.releases[]? | {name, status, versionCodes}]}'
-          curl -s -X DELETE -H "Authorization: Bearer $T" "$B/edits/$E" >/dev/null
+          python3 - <<'PY'
+          import os, sys
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import AuthorizedSession
+          c = service_account.Credentials.from_service_account_file(
+              'play-sa.json',
+              scopes=['https://www.googleapis.com/auth/androidpublisher'])
+          s = AuthorizedSession(c)
+          B = ('https://androidpublisher.googleapis.com/androidpublisher/'
+               'v3/applications/com.roidnet.dgsprep')
+          vc = os.environ['VC']; rn = os.environ['RN']
+          e = s.post(B + '/edits', json={})
+          print('EDIT', e.status_code, e.text[:300])
+          if e.status_code != 200: sys.exit(1)
+          eid = e.json()['id']
+          body = {'track': 'production', 'releases': [
+              {'name': rn, 'versionCodes': [vc], 'status': 'draft'}]}
+          t = s.put(B + f'/edits/{eid}/tracks/production', json=body)
+          print('TRACK_PUT', t.status_code, t.text[:500])
+          if t.status_code != 200:
+              s.delete(B + f'/edits/{eid}'); sys.exit(1)
+          cm = s.post(B + f'/edits/{eid}:commit')
+          print('COMMIT', cm.status_code, cm.text[:500])
+          if cm.status_code != 200: sys.exit(1)
+          v = s.get(B + '/tracks/production/releases')
+          print('REL', v.status_code, v.text[:500])
+          PY
           rm -f play-sa.json
