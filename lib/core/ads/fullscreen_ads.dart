@@ -29,6 +29,8 @@ class FullScreenAds {
   FullScreenAds._();
 
   static final DateTime _startedAt = DateTime.now();
+  // At most one app-open ad per cold start (process lifetime).
+  static bool _aoShownThisSession = false;
   static DateTime _lastFullScreen = DateTime.fromMillisecondsSinceEpoch(0);
 
   static const _interLastKey = 'ad_inter_last';
@@ -201,6 +203,10 @@ class FullScreenAds {
 
   static Future<void> onAppResumed() async {
     if (_adsOff) return;
+    if (_aoShownThisSession) {
+      _toast('TEST: app-open skipped (already shown this session)');
+      return;
+    }
     await AdConfig.adsInitDone;
     var ad = _appOpen;
     _appOpen = null;
@@ -224,6 +230,7 @@ class FullScreenAds {
       return;
     }
     await _stamp(_aoLastKey, _aoDayKey, _aoCountKey);
+    _aoShownThisSession = true;
     ad.fullScreenContentCallback = FullScreenContentCallback(
       onAdDismissedFullScreenContent: (a) => a.dispose(),
       onAdFailedToShowFullScreenContent: (a, _) => a.dispose(),

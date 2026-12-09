@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../core/ads/fullscreen_ads.dart';
 import '../../core/config/free_tier.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/models/question.dart';
@@ -87,6 +88,21 @@ class _HomePageState extends State<HomePage> {
             title: S.t('quickTitle'),
             quizId: 'quick')));
     _load();
+  }
+
+  /// Visible, strictly opt-in rewarded entry point on the home screen.
+  /// Grants the bonus only on the SDK reward callback.
+  Future<void> _watchBonusAd() async {
+    final shown = await FullScreenAds.showRewarded(onEarned: () {
+      PracticeCounter.grantBonus(10);
+    });
+    if (!mounted) return;
+    if (!shown) {
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text(S.t('adNotReady'))));
+    } else {
+      _load();
+    }
   }
 
   Future<void> _startMock() async {
@@ -249,6 +265,31 @@ class _HomePageState extends State<HomePage> {
                     onTap: _subs.isEmpty ? null : _startMock,
                   ),
                 ),
+                if (!_isPro) ...[
+                  const SizedBox(height: 14),
+                  Card(
+                    child: ListTile(
+                      contentPadding: const EdgeInsets.symmetric(
+                          horizontal: 16, vertical: 6),
+                      leading: Container(
+                        width: 48,
+                        height: 48,
+                        decoration: BoxDecoration(
+                          color: const Color(0xFF2E7D32).withValues(alpha: 0.14),
+                          borderRadius: BorderRadius.circular(14),
+                        ),
+                        child: const Icon(Icons.play_circle_outline_rounded,
+                            color: Color(0xFF2E7D32)),
+                      ),
+                      title: Text(S.t('homeBonusTitle'),
+                          style: const TextStyle(fontWeight: FontWeight.w700)),
+                      subtitle: Text(S.t('homeBonusBody')),
+                      trailing:
+                          Icon(Icons.chevron_right_rounded, color: cs.primary),
+                      onTap: _watchBonusAd,
+                    ),
+                  ),
+                ],
                 const SizedBox(height: 22),
                 Text(S.t('banks'),
                     style: const TextStyle(
