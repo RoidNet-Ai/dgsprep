@@ -9,9 +9,7 @@ import os
 
 # id -> expected caption substring (verified from the probe read).
 CANDIDATES = {
-    27165: "dgsprep v1.2.0+10",
-    27163: "ekpssprep v1.2.0+6",
-    27162: "yds v1.2.0+6",
+    27190: "dgsprep v1.2.0-test-913",
 }
 
 
