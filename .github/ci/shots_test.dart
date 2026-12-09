@@ -123,6 +123,22 @@ List<Offset> navBar(WidgetTester t) {
   return out.length >= 2 ? out : const [];
 }
 
+Offset? answerRow(WidgetTester t) {
+  final size = t.view.physicalSize / t.view.devicePixelRatio;
+  Offset? best;
+  for (final e in find.byType(Text).evaluate()) {
+    final w = e.widget as Text;
+    final s = (w.data ?? '').trim();
+    if (s.length < 2) continue;
+    try {
+      final c = t.getCenter(find.byElementPredicate((x) => x == e));
+      if (c.dy < size.height * 0.42 || c.dy > size.height * 0.88) continue;
+      if (best == null || c.dy < best.dy) best = c;
+    } catch (_) {}
+  }
+  return best;
+}
+
 Offset? midRow(WidgetTester t) {
   final size = t.view.physicalSize / t.view.devicePixelRatio;
   Offset? best;
@@ -253,6 +269,15 @@ void main() {
         await t.tapAt(row);
         await pumpFor(t, 2500);
         if (pageSig(t) != sig) await shot('detail');
+      }
+    }
+    if (n < 6) {
+      final ans = answerRow(t);
+      if (ans != null) {
+        debugPrint('STEP answer');
+        await t.tapAt(ans);
+        await pumpFor(t, 3000);
+        if (pageSig(t) != sig) await shot('answer');
       }
     }
   });
