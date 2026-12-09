@@ -178,7 +178,20 @@ class _PaywallPageState extends State<PaywallPage> {
           if (!_loaded)
             const Center(child: CircularProgressIndicator(strokeWidth: 2))
           else if (_packages.isEmpty)
-            Text(S.t('plansUnavailable'), textAlign: TextAlign.center)
+            Column(
+              children: [
+                Text(S.t('plansUnavailable'), textAlign: TextAlign.center),
+                const SizedBox(height: 4),
+                TextButton.icon(
+                  onPressed: () {
+                    setState(() => _loaded = false);
+                    _load();
+                  },
+                  icon: const Icon(Icons.refresh_rounded, size: 18),
+                  label: Text(S.t('pwRetry')),
+                ),
+              ],
+            )
           else
             for (final p in _packages)
               Padding(
@@ -190,6 +203,14 @@ class _PaywallPageState extends State<PaywallPage> {
                       '${_compareAt(p) != null ? '  (instead of ${_compareAt(p)})' : ''}'),
                 ),
               ),
+          Padding(
+            padding: const EdgeInsets.only(bottom: 8),
+            child: Text(
+              S.t('pwRenewal'),
+              textAlign: TextAlign.center,
+              style: Theme.of(context).textTheme.bodySmall,
+            ),
+          ),
           TextButton(
             onPressed: _close,
             child: Text(S.t('pwNotNow')),

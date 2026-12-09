@@ -166,6 +166,16 @@ class S {
     'plansUnavailable': {'en': 'Plans are unavailable right now. Check your connection and try again.', 'ar': 'الخطط غير متاحة حالياً. تحقق من الاتصال وحاول مرة أخرى.'},
     'getPro': {'en': 'Go Pro', 'ar': 'احصل على Pro'},
     'paywallRestore': {'en': 'Restore', 'ar': 'استعادة'},
+    'pwRetry': {'en': 'Try again', 'ar': 'حاول مرة أخرى'},
+    'pwRenewal': {
+      'en': 'Payment is charged to your Google Play account when you confirm. '
+          'The subscription renews automatically unless you cancel at least 24 '
+          'hours before the end of the current period. Manage or cancel it any '
+          'time in Google Play.',
+      'ar': 'تُخصم قيمة الاشتراك من حساب Google Play عند التأكيد. يتجدد الاشتراك '
+          'تلقائياً ما لم تُلغِه قبل 24 ساعة على الأقل من نهاية الفترة الحالية. '
+          'يمكنك إدارته أو إلغاؤه في أي وقت من Google Play.'
+    },
     'iapNote': {'en': 'Payment is processed by the app store. Manage or cancel in your store account settings.', 'ar': 'تتم معالجة الدفع عبر متجر التطبيقات. يمكنك الإدارة أو الإلغاء من إعدادات حسابك في المتجر.'},
     'purchaseSuccess': {'en': 'Pro unlocked. Thank you for supporting the app!', 'ar': 'تم فتح Pro. شكراً لدعمك التطبيق!'},
     'language': {'en': 'Language', 'ar': 'اللغة'},
