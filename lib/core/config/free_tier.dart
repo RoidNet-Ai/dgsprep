@@ -2,14 +2,22 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 /// Free versus Pro split.
 ///
-/// The free allowance is a fixed number of questions per bank, not a share of
-/// the bank: the first [kFreeQuestionsPerBank] questions of every bank are open
-/// to everyone, the rest is Pro. Practice is capped at [kFreePracticePerDay]
+/// The free allowance is 35% of every bank, rounded and capped at
+/// [kFreeQuestionsPerBank], the share the owner set for every app: the first
+/// [freeCountFor] questions of a bank are open to everyone, the rest is Pro. Practice is capped at [kFreePracticePerDay]
 /// answers a day. Pro opens the rest of each bank, unlimited practice,
 /// unlimited timed mocks and removes all ads. One timed mock per day is free.
 const int kFreeQuestionsPerBank = 100;
-int freeCountFor(int bankCount) =>
-    bankCount < kFreeQuestionsPerBank ? bankCount : kFreeQuestionsPerBank;
+
+/// Questions a free user may open in a bank of [n] questions: 35% of the bank,
+/// rounded to the nearest question and capped at [kFreeQuestionsPerBank].
+/// Integer arithmetic on purpose: (n * 0.35).round() turns 10 into 3, because
+/// 0.35 is stored as 0.34999... and 3.5 then rounds down.
+int freeCountFor(int n) {
+  if (n <= 0) return 0;
+  final c = (n * 35 + 50) ~/ 100;
+  return c < kFreeQuestionsPerBank ? c : kFreeQuestionsPerBank;
+}
 const int kFreeMocksPerDay = 1;
 const int kFreePracticePerDay = 25;
 
