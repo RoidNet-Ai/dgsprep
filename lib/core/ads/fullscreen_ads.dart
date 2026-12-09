@@ -142,6 +142,7 @@ class FullScreenAds {
   /// Show the preloaded interstitial at a natural break (results screen).
   static Future<void> maybeShowInterstitial() async {
     if (_adsOff) return;
+    await AdConfig.adsInitDone;
     if (DateTime.now().difference(_startedAt).inSeconds < 90) {
       _toast('TEST: interstitial skipped (first 90s of session)');
       return;

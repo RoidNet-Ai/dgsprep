@@ -347,6 +347,25 @@ class _HomePageState extends State<HomePage> {
                                             .withValues(alpha: 0.15),
                                       ),
                                     ),
+                                    if (!_isPro && s.count > kFreeLimit) ...[
+                                      const SizedBox(height: 6),
+                                      Row(
+                                        children: [
+                                          Icon(Icons.lock_outline_rounded,
+                                              size: 14,
+                                              color: cs.onSurfaceVariant),
+                                          const SizedBox(width: 4),
+                                          Expanded(
+                                            child: Text(
+                                              '${S.t('bankFreeOf').replaceAll('{n}', '$kFreeLimit')} · ${S.t('lockedCount').replaceAll('{n}', '${s.count - kFreeLimit}')}',
+                                              style: TextStyle(
+                                                  fontSize: 12,
+                                                  color: cs.onSurfaceVariant),
+                                            ),
+                                          ),
+                                        ],
+                                      ),
+                                    ],
                                   ],
                                 ),
                               ),

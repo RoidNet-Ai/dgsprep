@@ -40,6 +40,8 @@ class S {
     'homeBonusTitle': {'en': 'Free bonus questions', 'ar': 'أسئلة إضافية مجانية'},
     'homeBonusBody': {'en': 'Watch a short ad and get +10 answers today.', 'ar': 'شاهد إعلاناً قصيراً واحصل على +10 إجابات اليوم.'},
     'adNotReady': {'en': 'Ad not ready yet, try again in a moment.', 'ar': 'الإعلان غير جاهز بعد، جرّب بعد قليل.'},
+    'bankFreeOf': {'en': 'Free: first {n}', 'ar': 'مجاناً: أول {n}'},
+    'lockedCount': {'en': '{n} locked', 'ar': '{n} مقفلة'},
     'notNow': {'en': 'Not now', 'ar': 'ليس الآن'},
     'proRemoveAds': {'en': 'Remove all ads', 'ar': 'إزالة كل الإعلانات'},
     'tabExam': {'en': 'About the DGS exam', 'ar': 'عن امتحان DGS'},
