@@ -5,6 +5,7 @@ import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'app.dart';
+import 'core/ads/fullscreen_ads.dart';
 import 'core/config/ad_config.dart';
 import 'core/services/pro_service.dart';
 
@@ -71,6 +72,7 @@ Future<void> _initAds(int attempt) async {
   try {
     await MobileAds.instance.initialize();
     AdConfig.adsReady.value = true;
+    FullScreenAds.start();
   } catch (e) {
     debugPrint('MobileAds init failed: $e');
     if (attempt < 4) {
