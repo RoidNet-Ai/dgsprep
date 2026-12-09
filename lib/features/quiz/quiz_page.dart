@@ -44,6 +44,7 @@ class _QuizPageState extends State<QuizPage> {
   bool _done = false;
   bool _interShown = false;
   int _dailyBonus = 0;
+  late int? _freeLimit = widget.freeLimit;
 
   @override
   void initState() {
@@ -54,8 +55,7 @@ class _QuizPageState extends State<QuizPage> {
     });
   }
 
-  bool get _atGate =>
-      widget.freeLimit != null && _index >= widget.freeLimit!;
+  bool get _atGate => _freeLimit != null && _index >= _freeLimit!;
 
   Future<void> _save(int doneCount) async {
     final prefs = await SharedPreferences.getInstance();
@@ -159,7 +159,15 @@ class _QuizPageState extends State<QuizPage> {
     final ans = laidOutAnswer(q.answer, q.choices.length, _index);
     final cs = Theme.of(context).colorScheme;
     final total = widget.questions.length;
-    return Scaffold(
+    return PopScope(
+      canPop: true,
+      onPopInvokedWithResult: (didPop, _) {
+        // Natural break: leaving a bank quiz early after real engagement.
+        if (didPop && _answered >= 10 && !_done) {
+          FullScreenAds.maybeShowInterstitial();
+        }
+      },
+      child: Scaffold(
       appBar: AppBar(
         title: Text(widget.title, maxLines: 1, overflow: TextOverflow.ellipsis),
         actions: [
@@ -250,7 +258,29 @@ class _QuizPageState extends State<QuizPage> {
             ),
         ],
       ),
+      ),
     );
+  }
+
+  /// Gate offer: a completed rewarded video permanently unlocks the next
+  /// 10 questions in this bank (advances the gate).
+  Future<void> _watchUnlockAd() async {
+    final limit = _freeLimit;
+    if (limit == null) return;
+    final remaining = widget.questions.length - limit;
+    if (remaining <= 0) return;
+    var earned = false;
+    final shown = await FullScreenAds.showRewarded(onEarned: () {
+      earned = true;
+    });
+    if (!mounted) return;
+    if (earned) {
+      final g = await BankUnlocks.grant(widget.quizId, 10, remaining);
+      if (g > 0 && mounted) setState(() => _freeLimit = limit + g);
+    } else if (!shown) {
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text(S.t('adNotReady'))));
+    }
   }
 
   Widget _buildGate() {
@@ -269,11 +299,24 @@ class _QuizPageState extends State<QuizPage> {
                 style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w700)),
             const SizedBox(height: 8),
             Text(
-                '${S.t('gateBody')} ${widget.freeLimit}',
+                '${S.t('gateBody')} $_freeLimit',
                 textAlign: TextAlign.center,
                 style: TextStyle(fontSize: 15, color: cs.onSurfaceVariant)),
             const SizedBox(height: 28),
             FilledButton(onPressed: _openPaywall, child: Text(S.t('unlockRest'))),
+            if (_freeLimit != null &&
+                widget.questions.length > _freeLimit!) ...[
+              const SizedBox(height: 10),
+              FilledButton.tonalIcon(
+                style: FilledButton.styleFrom(
+                    minimumSize: const Size.fromHeight(54),
+                    shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(16))),
+                onPressed: _watchUnlockAd,
+                icon: const Icon(Icons.play_circle_outline_rounded),
+                label: Text(S.t('unlockTen')),
+              ),
+            ],
             const SizedBox(height: 10),
             OutlinedButton(
               style: OutlinedButton.styleFrom(

@@ -56,3 +56,25 @@ class PracticeCounter {
     return n + 1;
   }
 }
+
+/// Permanent per-bank question unlocks earned from rewarded ads. Each
+/// completed video advances that bank's free gate by the granted amount.
+class BankUnlocks {
+  BankUnlocks._();
+
+  static String _key(String bankId) => 'unlock_$bankId';
+
+  static Future<int> of(String bankId) async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getInt(_key(bankId)) ?? 0;
+  }
+
+  /// Grants up to [n] unlocks, capped at [cap]; returns the actual grant.
+  static Future<int> grant(String bankId, int n, int cap) async {
+    final prefs = await SharedPreferences.getInstance();
+    final cur = prefs.getInt(_key(bankId)) ?? 0;
+    final add = n.clamp(0, cap - cur);
+    if (add > 0) await prefs.setInt(_key(bankId), cur + add);
+    return add;
+  }
+}

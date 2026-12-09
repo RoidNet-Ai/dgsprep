@@ -34,6 +34,8 @@ class _HomePageState extends State<HomePage> {
   bool _isPro = false;
   bool _mockUsedToday = false;
   final Map<String, int> _done = {};
+  final Map<String, int> _unlocked = {};
+  String? _lastBank;
   int _best = -1;
   List<Subject> _subs = const [];
 
@@ -55,7 +57,9 @@ class _HomePageState extends State<HomePage> {
       _subs = subs;
       for (final s in subs) {
         _done[s.id] = prefs.getInt('done_${s.id}') ?? 0;
+        _unlocked[s.id] = prefs.getInt('unlock_${s.id}') ?? 0;
       }
+      _lastBank = prefs.getString('last_bank');
       _best = prefs.getInt('best_mock') ?? -1;
       _mockUsedToday = prefs.getString('mock_free_day') == _today();
     });
@@ -67,7 +71,8 @@ class _HomePageState extends State<HomePage> {
     final out = <Question>[];
     for (final s in _subs) {
       final bank = await QuestionRepository.bank(s.id);
-      out.addAll(_isPro ? bank : bank.take(kFreeLimit));
+      final freeCount = kFreeLimit + (_unlocked[s.id] ?? 0);
+      out.addAll(_isPro ? bank : bank.take(freeCount));
     }
     return out;
   }
@@ -91,17 +96,42 @@ class _HomePageState extends State<HomePage> {
   }
 
   /// Visible, strictly opt-in rewarded entry point on the home screen.
-  /// Grants the bonus only on the SDK reward callback.
+  /// A completed video permanently unlocks 10 locked questions in the
+  /// current bank (last played, else the first bank that still has locks).
   Future<void> _watchBonusAd() async {
+    Subject? target;
+    final ordered = [
+      if (_lastBank != null) ..._subs.where((s) => s.id == _lastBank),
+      ..._subs.where((s) => s.id != _lastBank),
+    ];
+    for (final s in ordered) {
+      if (s.count > kFreeLimit + (_unlocked[s.id] ?? 0)) {
+        target = s;
+        break;
+      }
+    }
+    if (target == null) {
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text(S.t('allBanksUnlocked'))));
+      return;
+    }
+    final cap = target.count - kFreeLimit;
+    var earned = false;
     final shown = await FullScreenAds.showRewarded(onEarned: () {
-      PracticeCounter.grantBonus(10);
+      earned = true;
     });
     if (!mounted) return;
-    if (!shown) {
+    if (earned) {
+      final g = await BankUnlocks.grant(target.id, 10, cap);
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+          content: Text(S.t('unlockDone')
+              .replaceAll('{n}', '$g')
+              .replaceAll('{bank}', S.t(target.titleKey)))));
+      _load();
+    } else if (!shown) {
       ScaffoldMessenger.of(context)
           .showSnackBar(SnackBar(content: Text(S.t('adNotReady'))));
-    } else {
-      _load();
     }
   }
 
@@ -126,6 +156,9 @@ class _HomePageState extends State<HomePage> {
   Future<void> _startBank(Subject s) async {
     final qs = await QuestionRepository.bank(s.id);
     if (!mounted) return;
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString('last_bank', s.id);
+    if (!mounted) return;
     final done = _done[s.id] ?? 0;
     await Navigator.of(context).push<bool>(MaterialPageRoute(
         builder: (_) => QuizPage(
@@ -133,7 +166,8 @@ class _HomePageState extends State<HomePage> {
               title: S.t(s.titleKey),
               quizId: s.id,
               startIndex: done >= qs.length ? 0 : done,
-              freeLimit: _isPro ? null : kFreeLimit,
+              freeLimit:
+                  _isPro ? null : kFreeLimit + (_unlocked[s.id] ?? 0),
             )));
     _load();
   }
@@ -347,7 +381,10 @@ class _HomePageState extends State<HomePage> {
                                             .withValues(alpha: 0.15),
                                       ),
                                     ),
-                                    if (!_isPro && s.count > kFreeLimit) ...[
+                                    if (!_isPro &&
+                                        s.count >
+                                            kFreeLimit +
+                                                (_unlocked[s.id] ?? 0)) ...[
                                       const SizedBox(height: 6),
                                       Row(
                                         children: [
@@ -357,7 +394,24 @@ class _HomePageState extends State<HomePage> {
                                           const SizedBox(width: 4),
                                           Expanded(
                                             child: Text(
-                                              '${S.t('bankFreeOf').replaceAll('{n}', '$kFreeLimit')} · ${S.t('lockedCount').replaceAll('{n}', '${s.count - kFreeLimit}')}',
+                                              () {
+                                                final u = _unlocked[s.id] ?? 0;
+                                                final locked = s.count -
+                                                    kFreeLimit -
+                                                    u;
+                                                final base = S.t('bankFreeOf')
+                                                    .replaceAll(
+                                                        '{n}', '$kFreeLimit');
+                                                final lock = S.t('lockedCount')
+                                                    .replaceAll(
+                                                        '{n}', '$locked');
+                                                if (u <= 0) {
+                                                  return '$base · $lock';
+                                                }
+                                                final unl = S.t('unlockedCount')
+                                                    .replaceAll('{n}', '$u');
+                                                return '$base · $unl · $lock';
+                                              }(),
                                               style: TextStyle(
                                                   fontSize: 12,
                                                   color: cs.onSurfaceVariant),
