@@ -12,6 +12,11 @@ if e.status_code==200:
     for tr in t.json().get('tracks',[]):
         print('TRACK',tr['track'],[(r.get('status'),r.get('versionCodes'),r.get('name')) for r in tr.get('releases',[])])
     s.delete(B+f'/edits/{eid}')
+# Release lifecycle states (read-only, outside edits): shows NOT_APPROVED
+# for rejected releases. The rejection REASON text is Console-only.
+rl=s.get(B+'/tracks/production/releases'); print('REL',rl.status_code)
+for x in rl.json().get('releases',[]):
+    print('REL',x.get('releaseName'),x.get('releaseLifecycleState'),[a.get('versionCode') for a in x.get('activeArtifacts',[])])
 r=s.get(B+'/subscriptions'); print('SUBS',r.status_code)
 for x in r.json().get('subscriptions',[]):
     print('SUB',x['productId'],[(b['basePlanId'],b.get('state')) for b in x.get('basePlans',[])])
