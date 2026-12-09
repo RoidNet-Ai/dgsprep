@@ -50,13 +50,17 @@ kept = [r for r in releases if not is_target(r)]
 body = {'track': track, 'releases': kept}
 u = s.put(B + f'/edits/{eid}/tracks/{track}', json=body)
 print('UPDATE', u.status_code)
-if u.status_code != 200:
+# Play returns 204 No Content on a successful track update.
+if u.status_code not in (200, 204):
     print('REFUSED', u.text[:400])
     s.delete(B + f'/edits/{eid}')
     sys.exit(1)
 
 cm = s.post(B + f'/edits/{eid}:commit')
 print('COMMIT', cm.status_code)
+if cm.status_code not in (200, 204):
+    print('COMMIT FAILED', cm.text[:400])
+    sys.exit(1)
 
 e2 = s.post(B + '/edits', json={})
 eid2 = e2.json()['id']
