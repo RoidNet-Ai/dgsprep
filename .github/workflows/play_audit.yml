@@ -1,0 +1,24 @@
+name: Play listing audit (read-only)
+on:
+  workflow_dispatch:
+    inputs:
+      pkgs:
+        description: space-separated package names
+        required: true
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install google-auth requests
+      - name: Audit listings
+        env:
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          PKGS: ${{ inputs.pkgs }}
+        run: |
+          printf '%s' "$PLAY_SA_JSON" > play-sa.json
+          for pkg in $PKGS; do
+            echo "=== $pkg"
+            python3 .github/play_audit.py "$pkg" || true
+          done
+          rm -f play-sa.json
