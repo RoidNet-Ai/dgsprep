@@ -12,6 +12,7 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await ProService.init();
   if (!kIsWeb) unawaited(_startAds());
+  ErrorWidget.builder = (details) => _BuildErrorCard(details);
   runApp(const LetPrepApp());
 }
 
@@ -42,4 +43,35 @@ Future<void> _startAds() async {
     },
   );
   AdConfig.adsInitDone = completer.future;
+}
+
+/// Replaces Flutter's grey box so a build failure shows its own cause and the
+/// first frames of the stack instead of hiding the exception behind a blank
+/// screen. Shipped on purpose: it turns the next grey screen into a report.
+class _BuildErrorCard extends StatelessWidget {
+  const _BuildErrorCard(this.details);
+  final FlutterErrorDetails details;
+
+  @override
+  Widget build(BuildContext context) {
+    final stack = details.stack?.toString().split('\n').take(6).join('\n') ?? '';
+    return Directionality(
+      textDirection: TextDirection.ltr,
+      child: Container(
+        color: const Color(0xFFFDF3E7),
+        alignment: Alignment.topLeft,
+        padding: const EdgeInsets.fromLTRB(14, 40, 14, 14),
+        child: SingleChildScrollView(
+          child: Text(
+            'Build error\n\n${details.exceptionAsString()}\n\n$stack',
+            style: const TextStyle(
+              fontSize: 12,
+              height: 1.35,
+              color: Color(0xFF7A1F1F),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
 }
