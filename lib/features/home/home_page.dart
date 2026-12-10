@@ -121,8 +121,10 @@ class _HomePageState extends State<HomePage> {
       return;
     }
     final cap = target.count - freeCountFor(target.count);
-    // Three videos a bank a day: no ad is shown once the day's bonus is gone.
-    if (await BankUnlocks.grantsLeft(target.id) <= 0) {
+    // Three videos a bank a day, and never the bank's last paid question: no ad
+    // is shown once either is reached, because the ad would buy nothing.
+    if (await BankUnlocks.grantsLeft(target.id) <= 0 ||
+        BankUnlocks.roomFor(cap, _unlocked[target.id] ?? 0) <= 0) {
       if (!mounted) return;
       ScaffoldMessenger.of(context)
           .showSnackBar(SnackBar(content: Text(S.t('dailyBonusUsed'))));
