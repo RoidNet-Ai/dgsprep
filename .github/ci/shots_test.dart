@@ -191,7 +191,7 @@ Offset? answerRow(WidgetTester t) {
     if (s.length < 2) continue;
     try {
       final c = t.getCenter(find.byElementPredicate((x) => x == e));
-      if (c.dy < size.height * 0.42 || c.dy > size.height * 0.88) continue;
+      if (c.dy < size.height * 0.1 || c.dy > size.height * 0.92) continue;
       if (best == null || c.dy < best.dy) best = c;
     } catch (_) {}
   }
