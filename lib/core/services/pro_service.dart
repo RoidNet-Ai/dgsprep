@@ -9,6 +9,12 @@ import '../config/iap_config.dart';
 
 /// Pro state from RevenueCat. Degrades to "not pro" when keys are absent,
 /// on web and in tests.
+/// A screenshot capture build opens the whole app, so the store images show the
+/// real lessons, question banks and answered states instead of rows with a lock
+/// on them. Only the capture workflow passes this define; a release build never
+/// sets it, so shipped users are gated exactly as before.
+const bool captureUnlocked = bool.fromEnvironment('SHOTS_UNLOCKED');
+
 class ProService {
   ProService._();
 
@@ -25,7 +31,8 @@ class ProService {
     _initialized = true;
     try {
       final prefs = await SharedPreferences.getInstance();
-      proNotifier.value = prefs.getBool(IAPConfig.premiumStatusKey) ?? false;
+      proNotifier.value = captureUnlocked ||
+          (prefs.getBool(IAPConfig.premiumStatusKey) ?? false);
     } catch (_) {}
     final isTest = !kIsWeb && Platform.environment.containsKey('FLUTTER_TEST');
     if (!_supported || isTest) return;
