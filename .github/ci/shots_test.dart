@@ -161,6 +161,27 @@ List<Offset> navBar(WidgetTester t) {
   return out.length >= 2 ? out : const [];
 }
 
+// The letter chip of an option (A/B/C/D). The quiz draws each option as a
+// lettered row, so tapping the letter is the deterministic way to answer: the
+// mid-row heuristic finds nothing on a question whose options sit high on the
+// page, and then the answered frame never comes back.
+Offset? optionChip(WidgetTester t) {
+  final size = t.view.physicalSize / t.view.devicePixelRatio;
+  const letters = {'a', 'b', 'c', 'd', 'e'};
+  Offset? best;
+  for (final e in find.byType(Text).evaluate()) {
+    final w = e.widget as Text;
+    final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim().toLowerCase();
+    if (!letters.contains(s)) continue;
+    try {
+      final c = t.getCenter(find.byElementPredicate((x) => x == e));
+      if (c.dy < size.height * 0.12 || c.dy > size.height * 0.9) continue;
+      if (best == null || c.dy < best.dy) best = c;
+    } catch (_) {}
+  }
+  return best;
+}
+
 Offset? answerRow(WidgetTester t) {
   final size = t.view.physicalSize / t.view.devicePixelRatio;
   Offset? best;
@@ -502,7 +523,7 @@ void main() {
       }
     }
     if (n < 9) {
-      final ans = answerRow(t);
+      final ans = answerRow(t) ?? optionChip(t);
       if (ans != null) {
         debugPrint('STEP answer');
         await t.tapAt(ans);
