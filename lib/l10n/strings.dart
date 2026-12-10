@@ -14,7 +14,10 @@ class S {
   /// takes one of four forms (واحد / اثنان / 3-10 / 11+), plus an oblique
   /// dual after a preposition, so counts go through [_arCountForms].
   static String t(String key, [Map<String, String> args = const {}]) {
-    var out = _v[key]?[lang] ?? _v[key]?['en'] ?? '';
+    // A key that is missing from the table shows as its own name, not as blank
+    // text: a blank line is a defect nobody reports, a key name shows up in a
+    // screenshot.
+    var out = _v[key]?[lang] ?? _v[key]?['en'] ?? key;
     args.forEach((k, v) {
       final perKey = _arCountForms[key];
       final forms = lang == 'ar' && perKey != null ? perKey[k] : null;
