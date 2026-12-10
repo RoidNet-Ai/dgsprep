@@ -280,6 +280,50 @@ Offset? ctaButton(WidgetTester t) {
   return best;
 }
 
+// The quiz's own Next/Finish button: a FilledButton pinned to the bottom of the
+// page. Taking the lowest one keeps the walker off a header action.
+Offset? bottomButton(WidgetTester t) {
+  Offset? best;
+  for (final e in find.byType(FilledButton).evaluate()) {
+    try {
+      final c = t.getCenter(find.byElementPredicate((x) => x == e));
+      if (best == null || c.dy > best.dy) best = c;
+    } catch (_) {}
+  }
+  return best;
+}
+
+// True when the quiz's score card is on screen. The app labels it with its own
+// word for "correct", so the walker looks for that word rather than for a
+// layout that moves between devices.
+bool scoreCard(WidgetTester t) {
+  const keys = ['correct', 'do\u011fru', 'dogru', '\u0635\u062d\u064a\u062d'];
+  for (final e in find.byType(Text).evaluate()) {
+    final w = e.widget as Text;
+    final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim().toLowerCase();
+    if (s.isEmpty) continue;
+    if (keys.any((k) => s.contains(k))) return true;
+  }
+  return false;
+}
+
+// The Go Pro row on the Settings tab, in the app's own words.
+Offset? proRow(WidgetTester t) {
+  final size = t.view.physicalSize / t.view.devicePixelRatio;
+  for (final e in find.byType(Text).evaluate()) {
+    final w = e.widget as Text;
+    final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim().toLowerCase();
+    if (s.isEmpty) continue;
+    if (!(s == 'go pro' || s.contains('\u0627\u062d\u0635\u0644 \u0639\u0644\u0649'))) continue;
+    try {
+      final c = t.getCenter(find.byElementPredicate((x) => x == e));
+      if (c.dy < size.height * 0.1 || c.dy > size.height * 0.9) continue;
+      return c;
+    } catch (_) {}
+  }
+  return null;
+}
+
 void main() {
   final b = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
   testWidgets('store shots', (t) async {
@@ -532,6 +576,29 @@ void main() {
       }
     }
     if (n < 9) {
+      // Finish the round the answer step opened. The score card is a screen of
+      // its own, and a set that stops mid-round never shows it.
+      var finished = false;
+      for (var q = 0; q < 14 && !finished; q++) {
+        final opt = answerRow(t) ?? optionChip(t);
+        if (opt != null) {
+          await t.tapAt(opt);
+          await pumpFor(t, 1200);
+        }
+        final next = bottomButton(t);
+        if (next == null) break;
+        await t.tapAt(next);
+        await pumpFor(t, 1400);
+        finished = scoreCard(t);
+      }
+      if (finished) {
+        debugPrint('STEP results');
+        await shotScreen('results');
+      } else {
+        debugPrint('NOTE results: the round did not reach its score card');
+      }
+    }
+    if (n < 9) {
       // The timed mock is a page type the tab loop and the quiz flow never enter.
       // Back to the shell first: the quiz steps above run inside a pushed route,
       // where the bar is not on screen and its old coordinates hit the question.
@@ -552,6 +619,30 @@ void main() {
           debugPrint('NOTE mock: the card is there but opened no new screen; it is disabled '
               'until the store packages load, and this capture blocks the store host');
         }
+      }
+    }
+    if (n < 9) {
+      // The Pro screen: what the purchase is, which a store browser expects to
+      // see. The Settings tab carries its own row to it.
+      for (var i = 0; i < 3 && navTargets(t).length < 2; i++) {
+        await t.binding.handlePopRoute();
+        await pumpFor(t, 1200);
+      }
+      final nav = navTargets(t);
+      if (nav.length >= 2) {
+        await t.tapAt(nav.last);
+        await pumpFor(t, 2000);
+        final pro = proRow(t);
+        if (pro == null) {
+          debugPrint('NOTE pro: no Go Pro row on the Settings tab');
+        } else {
+          debugPrint('STEP pro');
+          await t.tapAt(pro);
+          await pumpFor(t, 3000);
+          await shotScreen('pro');
+        }
+      } else {
+        debugPrint('NOTE pro: the shell bar was not on screen to reach Settings');
       }
     }
   });

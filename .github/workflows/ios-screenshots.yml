@@ -63,7 +63,7 @@ jobs:
           # mock is this app's own page (the timed mock); settings is its second
           # tab, photographed under the tab family. Both are listed so a frame
           # that names one is never refused as an invented id.
-          OPTIONAL_IDS: "cta detail answer mock settings"
+          OPTIONAL_IDS: "cta detail answer mock settings results pro"
         run: |
           PKG=$(grep -hoE 'applicationId[[:space:]]*=?[[:space:]]*"[^"]+"' android/app/build.gradle android/app/build.gradle.kts 2>/dev/null | head -1 | sed -E 's/.*"([^"]+)".*/\1/')
           if [ -z "$PKG" ]; then echo "::error::could not read applicationId from the app's gradle file"; exit 1; fi
