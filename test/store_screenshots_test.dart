@@ -147,6 +147,7 @@ void main() {
       }
 
       await pass('en');
+      await pass('tr');
       await pass('ar');
     },
   );
