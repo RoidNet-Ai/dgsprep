@@ -30,6 +30,20 @@ VOCAB=${SCREENS_FILE:-tool/shots_screens.txt}
 MIN_SHOTS=${MIN_SHOTS:-5}
 MIN_DISTINCT=${MIN_DISTINCT:-5}
 MIN_SCREENS=${MIN_SCREENS:-5}
+# An iPad-scoped exception may lower the floor for that pass only. It is read from
+# the app's own screens table, so the reason sits next to the screens it applies
+# to, and it never touches the phone pass and never another app.
+case "$DIR" in
+  *pad*)
+    PAD_FLOOR=$(sed -n 's/^# ipad-min-shots: *\([0-9][0-9]*\).*/\1/p' "$VOCAB" 2>/dev/null | head -1)
+    if [ -n "${PAD_FLOOR:-}" ]; then
+      echo "iPad pass: floor lowered to $PAD_FLOOR by this app's screens table"
+      MIN_SHOTS=$PAD_FLOOR
+      MIN_DISTINCT=$PAD_FLOOR
+      MIN_SCREENS=$PAD_FLOOR
+    fi
+    ;;
+esac
 # The house standard, reported and never enforced as a floor.
 HOUSE_TARGET=${HOUSE_TARGET:-8}
 TOLERANCE=${TOLERANCE:-1}

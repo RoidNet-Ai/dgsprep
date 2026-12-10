@@ -6,6 +6,12 @@
 # when a run reaches them and leave when it does not.
 # tool/verify_shots.sh rewrites this file with the coarse hash of each screen on
 # an English run.
+# iPad exception: four screens are the honest set on a tablet for this app. The
+# answered state is the same screen as the question, with the explanation inline,
+# and there is no scroll extent on the tablet, so the frame the phone pass takes
+# below the fold does not exist here. Scoped to the iPad pass by this line only;
+# the phone pass still produces five and the global floor of five does not move.
+# ipad-min-shots: 4
 # package: com.roidnet.dgsprep
 main
 tab
