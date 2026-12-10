@@ -24,26 +24,8 @@ const _go = [
   '\u0627\u0644\u062a\u0627\u0644\u064a', '\u0645\u062a\u0627\u0628\u0639\u0629', '\u0627\u0628\u062f\u0623', '\u062a\u0645', '\u0645\u0648\u0627\u0641\u0642',
 ];
 
-List<Offset> bottomIcons(WidgetTester t) {
-  final size = t.view.physicalSize / t.view.devicePixelRatio;
-  final res = <Offset>[];
-  for (final e in find.byType(Icon).evaluate()) {
-    try {
-      final c = t.getCenter(find.byElementPredicate((x) => x == e));
-      if (c.dy > size.height * 0.86 && c.dy < size.height - 4) res.add(c);
-    } catch (_) {}
-  }
-  res.sort((a, b) => a.dx.compareTo(b.dx));
-  final out = <Offset>[];
-  for (final o in res) {
-    if (out.isEmpty || (o.dx - out.last.dx).abs() > 20) out.add(o);
-  }
-  return out;
-}
-
 // The shell's own tab bar, found by widget type: a card chevron sitting in the
-// same bottom strip is never mistaken for a tab. Falls back to the pixel
-// heuristic when an app builds its bar some other way.
+// same bottom strip is never mistaken for a tab.
 List<Offset> navTargets(WidgetTester t) {
   final res = <Offset>[];
   void collect(Finder bar, Finder dest) {
@@ -63,20 +45,32 @@ List<Offset> navTargets(WidgetTester t) {
   // bottom-strip fallback below cannot see. Without this a tablet walk finds
   // only the two places the bar happened to expose and photographs one tab.
   collect(find.byType(NavigationRail), find.byType(NavigationRailDestination));
-  if (res.length >= 2) {
-    final dySpread = res.map((o) => o.dy).reduce((a, b) => a > b ? a : b) -
-        res.map((o) => o.dy).reduce((a, b) => a < b ? a : b);
-    final dxSpread = res.map((o) => o.dx).reduce((a, b) => a > b ? a : b) -
-        res.map((o) => o.dx).reduce((a, b) => a < b ? a : b);
-    if (dySpread > dxSpread) {
-      res.sort((a, b) => a.dy.compareTo(b.dy));
-    } else {
-      res.sort((a, b) => a.dx.compareTo(b.dx));
-    }
-    return res;
-  }
-  return navBar(t);
+  // No geometry fallback and no re-sorting: the element order is the app's own
+  // destination order, which is logical order and is already correct in Arabic.
+  // A bar that cannot be read here returns empty, and requireNavTargets() is
+  // what fails loudly at the point of use.
+  return res;
 }
+
+// The tab bar, or a loud stop. A finder that cannot resolve is a broken harness,
+// not a screen without tabs, and it must never fall back to geometry: the pixel
+// fallback is what let the leftmost target be read as home in Arabic, in every
+// repo, for weeks.
+List<Offset> requireNavTargets(WidgetTester t, String where) {
+  final found = navTargets(t);
+  if (found.length >= 2) return found;
+  final texts = find
+      .byType(Text)
+      .evaluate()
+      .map((e) => ((e.widget as Text).data ?? '').trim())
+      .where((s) => s.isNotEmpty)
+      .take(10)
+      .join(' | ');
+  throw StateError('$where: the tab bar did not resolve - ${found.length} targets '
+      'from ${find.byType(NavigationBar).evaluate().length} NavigationBar widgets; '
+      'texts on screen: $texts');
+}
+
 
 Offset? goButton(WidgetTester t) {
   Offset? best;
@@ -128,43 +122,6 @@ String pageSig(WidgetTester t) {
   return parts.join('|');
 }
 
-List<Offset> navBar(WidgetTester t) {
-  final size = t.view.physicalSize / t.view.devicePixelRatio;
-  final pts = <Offset>[];
-  for (final e in find.byType(Icon).evaluate()) {
-    try {
-      final c = t.getCenter(find.byElementPredicate((x) => x == e));
-      if (c.dy > size.height * 0.78) pts.add(c);
-    } catch (_) {}
-  }
-  if (pts.length < 2) return const [];
-  final buckets = <List<Offset>>[];
-  for (final p in pts) {
-    var placed = false;
-    for (final b in buckets) {
-      if ((b.first.dy - p.dy).abs() < 14) {
-        b.add(p);
-        placed = true;
-        break;
-      }
-    }
-    if (!placed) buckets.add(<Offset>[p]);
-  }
-  buckets.removeWhere((b) => b.length < 2);
-  if (buckets.isEmpty) return const [];
-  buckets.sort((a, b) {
-    final c = b.length.compareTo(a.length);
-    if (c != 0) return c;
-    return b.first.dy.compareTo(a.first.dy);
-  });
-  final row = buckets.first;
-  row.sort((a, b) => a.dx.compareTo(b.dx));
-  final out = <Offset>[];
-  for (final o in row) {
-    if (out.isEmpty || (o.dx - out.last.dx).abs() > 30) out.add(o);
-  }
-  return out.length >= 2 ? out : const [];
-}
 
 // The letter chip of an option (A/B/C/D). The quiz draws each option as a
 // lettered row, so tapping the letter is the deterministic way to answer: the
@@ -445,7 +402,7 @@ void main() {
     }
 
     var steps = 0;
-    while (steps < 12 && navBar(t).length < 2) {
+    while (steps < 12 && navTargets(t).length < 2) {
       final p = goButton(t);
       if (p == null) break;
       debugPrint('STEP go $steps');
@@ -454,7 +411,7 @@ void main() {
       steps++;
     }
     await shotScreen('main');
-    final tabs = navTargets(t);
+    final tabs = requireNavTargets(t, 'tabs');
     // The tab loop is only meaningful on the home screen. If onboarding never
     // finished, fail here instead of photographing the same screen four times.
     if (tabs.length < 2) {

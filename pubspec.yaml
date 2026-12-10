@@ -53,6 +53,11 @@ dev_dependencies:
   flutter_launcher_icons: ^0.14.4
   flutter_test:
     sdk: flutter
+  # The capture walker lives in .github/ci and is tested from test/, so the
+  # package it imports has to be a real dependency rather than something CI
+  # adds at run time.
+  integration_test:
+    sdk: flutter
   # The capture-rule gate hashes the shared script with it.
   crypto: ^3.0.8
 
