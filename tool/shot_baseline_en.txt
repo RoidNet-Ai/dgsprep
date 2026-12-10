@@ -1,5 +1,8 @@
-# package: com.roidnet.dgsprep
 # Coarse 16x16 hashes of the English capture frames.
-# Written by tool/verify_shots.sh on an English run and committed here so a
-# non-English pass can be checked. Empty on purpose until that run happens:
-# the guard fails a non-English pass that has nothing to compare against.
+# package: com.roidnet.dgsprep
+# Written by tool/verify_shots.sh. Commit it so a non-English pass can be checked.
+1cbd217f2bd8753ebf5a935b87744de273e958ffc2c7911a16711a06fb3f0f26
+911efaca86d3e39ad8a915a65f696b646f747a599e866ee6199154aa0ce69884
+a46018ad2bd6e15486219fc4366534b4d2671eb227395ab8aa280b626350f15c
+d06689a60779ab5dfbd36b4588aedfb4ec7db806522a20b43c6143d9bfbca04b
+f7f3611250153f11059342bf58211637dd756c69532b7a46656c730ccdbbcf0b
