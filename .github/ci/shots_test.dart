@@ -214,6 +214,7 @@ void main() {
     await sp.setString('last_bank', 'turkce-anlam');
     await sp.setInt('best_mock', 88);
     await sp.setString('mock_free_day', _ds(0));
+    await sp.setBool('is_premium', true);
     await Future.any([app.main(), Future<void>.delayed(const Duration(seconds: 45))]);
     await pumpFor(t, 7000);
 
