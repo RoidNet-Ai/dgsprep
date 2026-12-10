@@ -41,13 +41,33 @@ List<Offset> bottomIcons(WidgetTester t) {
 // heuristic when an app builds its bar some other way.
 List<Offset> navTargets(WidgetTester t) {
   final res = <Offset>[];
-  for (final bar in find.byType(NavigationBar).evaluate()) {
-    for (final e in find.descendant(of: find.byElementPredicate((x) => x == bar), matching: find.byType(NavigationDestination)).evaluate()) {
-      try { res.add(t.getCenter(find.byElementPredicate((x) => x == e))); } catch (_) {}
+  void collect(Finder bar, Finder dest) {
+    for (final b in bar.evaluate()) {
+      for (final e in find.descendant(of: find.byElementPredicate((x) => x == b), matching: dest).evaluate()) {
+        try {
+          final c = t.getCenter(find.byElementPredicate((x) => x == e));
+          // Two finders can resolve to the same pixel (a rail drawn inside a
+          // bar, a destination with its own wrapper): keep one of each place.
+          if (!res.any((o) => (o - c).distance < 12)) res.add(c);
+        } catch (_) {}
+      }
     }
   }
+  collect(find.byType(NavigationBar), find.byType(NavigationDestination));
+  // A tablet shell draws the same destinations as a vertical rail, which the
+  // bottom-strip fallback below cannot see. Without this a tablet walk finds
+  // only the two places the bar happened to expose and photographs one tab.
+  collect(find.byType(NavigationRail), find.byType(NavigationRailDestination));
   if (res.length >= 2) {
-    res.sort((a, b) => a.dx.compareTo(b.dx));
+    final dySpread = res.map((o) => o.dy).reduce((a, b) => a > b ? a : b) -
+        res.map((o) => o.dy).reduce((a, b) => a < b ? a : b);
+    final dxSpread = res.map((o) => o.dx).reduce((a, b) => a > b ? a : b) -
+        res.map((o) => o.dx).reduce((a, b) => a < b ? a : b);
+    if (dySpread > dxSpread) {
+      res.sort((a, b) => a.dy.compareTo(b.dy));
+    } else {
+      res.sort((a, b) => a.dx.compareTo(b.dx));
+    }
     return res;
   }
   return navBar(t);
