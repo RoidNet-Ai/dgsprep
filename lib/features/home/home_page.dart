@@ -104,32 +104,33 @@ class _HomePageState extends State<HomePage> {
   /// A completed video permanently unlocks 10 locked questions in the
   /// current bank (last played, else the first bank that still has locks).
   Future<void> _watchBonusAd() async {
+    // The last-played bank comes first, but a bank whose three videos are used
+    // or whose last paid question is all that is left is skipped: an ad there
+    // would buy nothing, and answering "the daily bonus is used" while another
+    // bank still has room is a wrong answer, not a conservative one.
     Subject? target;
+    var anyLocked = false;
     final ordered = [
       if (_lastBank != null) ..._subs.where((s) => s.id == _lastBank),
       ..._subs.where((s) => s.id != _lastBank),
     ];
     for (final s in ordered) {
-      if (s.count > freeCountFor(s.count) + (_unlocked[s.id] ?? 0)) {
-        target = s;
-        break;
-      }
+      final open = _unlocked[s.id] ?? 0;
+      if (s.count <= freeCountFor(s.count) + open) continue;
+      anyLocked = true;
+      final cap = s.count - freeCountFor(s.count);
+      if (await BankUnlocks.grantsLeft(s.id) <= 0) continue;
+      if (BankUnlocks.roomFor(cap, open) <= 0) continue;
+      target = s;
+      break;
     }
     if (target == null) {
-      ScaffoldMessenger.of(context)
-          .showSnackBar(SnackBar(content: Text(S.t('allBanksUnlocked'))));
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+          content: Text(S.t(anyLocked ? 'dailyBonusUsed' : 'allBanksUnlocked'))));
       return;
     }
     final cap = target.count - freeCountFor(target.count);
-    // Three videos a bank a day, and never the bank's last paid question: no ad
-    // is shown once either is reached, because the ad would buy nothing.
-    if (await BankUnlocks.grantsLeft(target.id) <= 0 ||
-        BankUnlocks.roomFor(cap, _unlocked[target.id] ?? 0) <= 0) {
-      if (!mounted) return;
-      ScaffoldMessenger.of(context)
-          .showSnackBar(SnackBar(content: Text(S.t('dailyBonusUsed'))));
-      return;
-    }
     var earned = false;
     final shown = await FullScreenAds.showRewarded(onEarned: () {
       earned = true;
