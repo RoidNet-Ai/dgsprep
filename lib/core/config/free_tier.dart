@@ -68,6 +68,16 @@ class PracticeCounter {
   }
 }
 
+/// The most questions a bank's rewarded videos may open in one day: 40% of
+/// the bank's paid questions, and never the whole bank. Videos stop paying out
+/// at whichever limit is lower.
+int rewardedLimitFor(int cap) {
+  if (cap <= 1) return 0;
+  final pct = cap * 40 ~/ 100;
+  final allButOne = cap - 1;
+  return pct < allButOne ? pct : allButOne;
+}
+
 /// Per-bank question unlocks earned from rewarded ads. Each completed video
 /// advances that bank's free gate by the granted amount FOR THAT DAY ONLY:
 /// the unlocks reset every day and the gate returns to its base state.
@@ -111,7 +121,7 @@ class BankUnlocks {
   /// Paid questions a video can still open in a bank with [cap] paid questions
   /// of which [unlocked] are already open today. Zero means an ad buys nothing.
   static int roomFor(int cap, int unlocked) {
-    final limit = cap > 1 ? cap - 1 : 0;
+    final limit = rewardedLimitFor(cap);
     final room = limit - unlocked;
     return room > 0 ? room : 0;
   }
@@ -126,7 +136,7 @@ class BankUnlocks {
     final cur = fresh ? (prefs.getInt(_key(bankId)) ?? 0) : 0;
     final videos = fresh ? (prefs.getInt(_videoKey(bankId)) ?? 0) : 0;
     if (videos >= kAdGrantsPerBankPerDay) return 0;
-    final limit = cap > 1 ? cap - 1 : 0;
+    final limit = rewardedLimitFor(cap);
     final room = limit - cur;
     final add = room <= 0 ? 0 : n.clamp(0, room);
     if (add > 0) {
