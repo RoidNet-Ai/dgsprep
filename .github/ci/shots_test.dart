@@ -159,6 +159,25 @@ Offset? answerRow(WidgetTester t) {
 
 Offset? midRow(WidgetTester t) {
   final size = t.view.physicalSize / t.view.devicePixelRatio;
+  // A row is a tappable list entry, not necessarily a text of four characters or
+  // more: on a tablet the list can show short labels, the text heuristic then
+  // finds nothing, and the detail screen is never reached at all.
+  for (final finder in [find.byType(ListTile), find.byType(InkWell)]) {
+    Offset? tile;
+    var tileD = 1e9;
+    for (final e in finder.evaluate()) {
+      try {
+        final c = t.getCenter(find.byElementPredicate((x) => x == e));
+        if (c.dy < size.height * 0.22 || c.dy > size.height * 0.85) continue;
+        final d = (c.dy - size.height * 0.5).abs();
+        if (d < tileD) {
+          tileD = d;
+          tile = c;
+        }
+      } catch (_) {}
+    }
+    if (tile != null) return tile;
+  }
   Offset? best;
   var bestD = 1e9;
   for (final e in find.byType(Text).evaluate()) {
