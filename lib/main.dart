@@ -8,13 +8,14 @@ import 'app.dart';
 import 'core/ads/fullscreen_ads.dart';
 import 'core/config/ad_config.dart';
 import 'core/services/pro_service.dart';
+import 'l10n/locale_choice.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await ProService.init();
   if (!kIsWeb) unawaited(_startAds());
   ErrorWidget.builder = (details) => _BuildErrorCard(details);
-  runApp(const LetPrepApp());
+  runApp(LetPrepApp(initialLocale: await startingLocale()));
 }
 
 /// UMP consent, then the ads SDK. Fail-open: any error leaves ads disabled

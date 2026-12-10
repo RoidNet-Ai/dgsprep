@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'core/ads/fullscreen_ads.dart';
@@ -103,7 +104,14 @@ class LetPrepAppState extends State<LetPrepApp> with WidgetsBindingObserver {
       final next = _locale.languageCode == 'en' ? 'ar' : 'en';
       _locale = Locale(next);
       S.lang = next;
+      // Remember the choice so it overrides the device language from now on.
+      unawaited(_rememberLanguage(next));
     });
+  }
+
+  Future<void> _rememberLanguage(String code) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString(uiLangKey, code);
   }
 
   @override

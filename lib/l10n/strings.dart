@@ -2,6 +2,9 @@
 ///
 /// Practice questions stay in Turkish on purpose - the DGS is administered
 /// in Turkish. UI chrome is EN+AR.
+/// SharedPreferences key for the language the user picked in Settings.
+const String uiLangKey = 'uiLang';
+
 class S {
   S._();
 
