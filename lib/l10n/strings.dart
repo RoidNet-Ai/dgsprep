@@ -69,6 +69,10 @@ class S {
     'سؤال واحد', 'سؤالان', 'N أسئلة', 'N سؤالًا', 'سؤالين',
   ];
 
+  /// The whole table, for the shared locale-completeness guard.
+  /// Test-facing only; nothing in the app reads it.
+  static Map<String, Map<String, String>> get debugTables => _v;
+
   static const Map<String, Map<String, String>> _v = {
     'appTitle': {'en': 'DGS Hazırlık: Dikey Geçiş', 'ar': 'مراجعة امتحان DGS التركي', 'tr': 'DGS Hazırlık: Dikey Geçiş'},
     'tabHome': {'en': 'Practice', 'ar': 'التدريب', 'tr': 'Alıştırma'},
