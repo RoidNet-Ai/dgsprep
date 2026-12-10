@@ -137,7 +137,9 @@ void main() {
         await tester.tap(find.byIcon(Icons.settings_rounded));
         await settle(2);
         await shoot(); // 8 settings
-        SharedPreferences.setMockInitialValues({});
+        // Onboarded but not pro: clearing every key puts the app on the
+        // onboarding screen, where there is no settings icon to tap.
+        SharedPreferences.setMockInitialValues({'onboarded': true});
         await pump(LetPrepApp(initialLocale: Locale(code)));
         await loadAssets();
         await tester.tap(find.byIcon(Icons.settings_rounded));
