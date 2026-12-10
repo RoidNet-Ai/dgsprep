@@ -15,6 +15,6 @@ for loc,rawlang in (('en-US','en'),('tr-TR','tr'),('ar','ar')):
     rtl=loc=='ar'; od=f'{R}/fastlane/metadata/android/{loc}/images'; os.makedirs(od+'/phoneScreenshots',exist_ok=True)
     for i,(n,(t,s)) in enumerate(zip(order,caps[loc]),1):
         frame(f'{R}/build/store_shots/{rawlang}/{n}.png',t,s,f'{od}/phoneScreenshots/{i:02d}.png',pal,ARB if rtl else LAT,ARR if rtl else LATR,rtl=rtl,lang='ar' if rtl else None,crop_top=0)
-    ft={'en-US':('DGS Prep: Dikey Geçiş','1,001 explained questions and timed mocks'),'tr-TR':('DGS Hazırlık: Dikey Geçiş','1.001 açıklamalı soru ve süreli deneme'),'ar':('مراجعة امتحان DGS التركي','1001 سؤال بالشرح واختبارات مؤقتة')}[loc]
+    ft={'en-US':('DGS Prep: Dikey Geçiş','1,001 explained questions and timed mocks'),'tr-TR':('DGS Hazırlık: Dikey Geçiş','1.001 açıklamalı soru ve süreli deneme'),'ar':('مراجعة امتحان DGS التركي','1001 سؤال بالشرح واختبارات موقوتة')}[loc]
     feature(f'{R}/assets/icon/icon.png',ft[0],ft[1],[f'{R}/build/store_shots/{rawlang}/1.png',f'{R}/build/store_shots/{rawlang}/3.png'],f'{od}/featureGraphic.png',pal,ARB if rtl else LAT,ARR if rtl else LATR,rtl=rtl,lang='ar' if rtl else None)
 print('done')
