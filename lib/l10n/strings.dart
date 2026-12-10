@@ -100,6 +100,7 @@ class S {
     'homeBonusTitle': {'en': 'Unlock questions', 'ar': 'افتح أسئلة إضافية'},
     'homeBonusBody': {'en': 'Watch a short ad to unlock 10 locked questions today.', 'ar': 'شاهد إعلاناً قصيراً لفتح 10 أسئلة مقفلة اليوم.'},
     'adNotReady': {'en': 'Ad not ready yet, try again in a moment.', 'ar': 'الإعلان غير جاهز بعد، جرّب بعد قليل.'},
+    'dailyBonusUsed': {'en': 'The daily bonus is used up in this bank. It comes back after midnight.', 'ar': 'مكافأة اليوم في هذا البنك انتهت. تعود بعد منتصف الليل.'},
     'bankFreeOf': {'en': 'Free: first {n}', 'ar': 'مجاناً: أول {n}'},
     'lockedCount': {'en': '{n} locked', 'ar': 'مقفلة: {n}'},
     'unlockedCount': {'en': '{n} unlocked today', 'ar': 'مفتوحة اليوم: {n}'},

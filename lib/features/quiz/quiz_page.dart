@@ -269,6 +269,14 @@ class _QuizPageState extends State<QuizPage> {
     if (limit == null) return;
     final remaining = widget.questions.length - limit;
     if (remaining <= 0) return;
+    // Three videos a bank a day, and never the last paid question.
+    if (await BankUnlocks.grantsLeft(widget.quizId) <= 0 ||
+        BankUnlocks.roomFor(remaining, 0) <= 0) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text(S.t('dailyBonusUsed'))));
+      return;
+    }
     var earned = false;
     final shown = await FullScreenAds.showRewarded(onEarned: () {
       earned = true;
