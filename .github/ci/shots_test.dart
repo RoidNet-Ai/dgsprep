@@ -218,6 +218,25 @@ Offset? midRow(WidgetTester t) {
 }
 
 
+// The timed-mock card on the home screen. Its title is the app's own string,
+// so the walker looks for the words the card actually shows rather than for a
+// position that moves with the layout.
+Offset? mockCard(WidgetTester t) {
+  final size = t.view.physicalSize / t.view.devicePixelRatio;
+  for (final e in find.byType(Text).evaluate()) {
+    final w = e.widget as Text;
+    final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim().toLowerCase();
+    if (s.isEmpty) continue;
+    if (!(s.contains('timed mock') || s.contains('mock exam') || s.contains('\u0627\u062e\u062a\u0628\u0627\u0631 \u062a\u062c\u0631\u064a\u0628\u064a'))) continue;
+    try {
+      final c = t.getCenter(find.byElementPredicate((x) => x == e));
+      if (c.dy < size.height * 0.15 || c.dy > size.height * 0.9) continue;
+      return c;
+    } catch (_) {}
+  }
+  return null;
+}
+
 const _cta = [
   'mock exam', 'exam simulator', 'full exam', 'practice test', 'deneme s\u0131nav\u0131',
   'quick', 'flashcards', 'quiz', 'study plan', '\u00e7al\u0131\u015fma plan\u0131',
@@ -376,6 +395,13 @@ void main() {
     var tabNo = 0;
     for (final p in tabs) {
       if (n >= 9) break;
+      // The bar's first destination is the home screen, and the "main" frame is
+      // already that screen. Photographing it again under a tab id would claim a
+      // screen the walker never left.
+      if ((p.dx - home.dx).abs() < 8 && (p.dy - home.dy).abs() < 8) {
+        debugPrint('SKIP tab: the first destination is the home screen, which main already is');
+        continue;
+      }
       // Back to the home tab before every tab shot: a tap that lands in a nested
       // flow would otherwise leave the next tab shot photographing that flow.
       await t.tapAt(home);
@@ -390,7 +416,24 @@ void main() {
         await pumpFor(t, 1500);
         continue;
       }
-      if (await shotScreen('tab${tabNo + 1}')) tabNo++;
+      final label = 'tab${tabNo + 1}';
+      var ok = await shotScreen(label);
+      if (!ok) {
+        debugPrint('RETRY $label: the frame repeated an earlier one');
+        await t.tapAt(home);
+        await pumpFor(t, 1200);
+        await t.tapAt(p);
+        await pumpFor(t, 3000);
+        ok = navTargets(t).length >= 2 && await shotScreen(label);
+      }
+      if (!ok) {
+        // A destination that is in the bar and was tapped, but produced no frame,
+        // is a screen this run meant to take and did not. Recording nothing here
+        // is how a set of five quietly became four.
+        throw StateError('the $label destination is in the bar and was tapped, but no frame '
+            'came back for it: after a retry the shot still repeated an earlier screen');
+      }
+      tabNo++;
     }
     await t.tapAt(home);
     await pumpFor(t, 2000);
@@ -465,6 +508,29 @@ void main() {
         await t.tapAt(ans);
         await pumpFor(t, 3000);
         await shotScreen('answer');
+      }
+    }
+    if (n < 9) {
+      // The timed mock is a page type the tab loop and the quiz flow never enter.
+      // Back to the shell first: the quiz steps above run inside a pushed route,
+      // where the bar is not on screen and its old coordinates hit the question.
+      for (var i = 0; i < 3 && navTargets(t).length < 2; i++) {
+        await t.binding.handlePopRoute();
+        await pumpFor(t, 1200);
+      }
+      await t.tapAt(home);
+      await pumpFor(t, 2000);
+      final mock = mockCard(t);
+      if (mock == null) {
+        debugPrint('NOTE mock: the home screen shows no timed-mock card');
+      } else {
+        debugPrint('STEP mock');
+        await t.tapAt(mock);
+        await pumpFor(t, 3500);
+        if (!await shotScreen('mock')) {
+          debugPrint('NOTE mock: the card is there but opened no new screen; it is disabled '
+              'until the store packages load, and this capture blocks the store host');
+        }
       }
     }
   });
