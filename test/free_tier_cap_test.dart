@@ -39,6 +39,18 @@ void main() {
     expect(BankUnlocks.roomFor(10, 4), 0, reason: 'the small bank stays shut');
   });
 
+  test('the practice bonus stops at three videos a day', () async {
+    SharedPreferences.setMockInitialValues({});
+    expect(await PracticeCounter.videosLeft(), 3);
+    expect(await PracticeCounter.grantBonus(10), 10);
+    expect(await PracticeCounter.grantBonus(10), 20);
+    expect(await PracticeCounter.grantBonus(10), 30);
+    expect(await PracticeCounter.videosLeft(), 0);
+    expect(await PracticeCounter.grantBonus(10), 0,
+        reason: 'the fourth video buys nothing');
+    expect(await PracticeCounter.bonus(), 30);
+  });
+
   test('a bank with one paid question gives nothing', () async {
     expect(await BankUnlocks.grant('tiny', 10, 1), 0);
   });

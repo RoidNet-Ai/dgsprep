@@ -105,11 +105,26 @@ class _QuizPageState extends State<QuizPage> {
       PaywallPage.open(context, source: PaywallSource.limit);
       return;
     }
+    final canAd = await PracticeCounter.videosLeft() > 0;
+    if (!mounted) return;
     final choice = await showDialog<String>(
       context: context,
       builder: (ctx) => AlertDialog(
         title: Text(S.t('limitTitle')),
-        content: Text(S.t('limitBody')),
+        content: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(S.t('limitBody')),
+            // The ad button used to vanish here, which reads as a broken
+            // screen. Say the day's bonus is used up instead.
+            if (!canAd)
+              Padding(
+                padding: const EdgeInsets.only(top: 12),
+                child: Text(S.t('dailyBonusUsed')),
+              ),
+          ],
+        ),
         actions: [
           TextButton(
             onPressed: () => Navigator.of(ctx).pop('later'),
@@ -119,10 +134,11 @@ class _QuizPageState extends State<QuizPage> {
             onPressed: () => Navigator.of(ctx).pop('pro'),
             child: Text(S.t('unlockRest')),
           ),
-          FilledButton(
-            onPressed: () => Navigator.of(ctx).pop('ad'),
-            child: Text(S.t('watchAdBonus')),
-          ),
+          if (canAd)
+            FilledButton(
+              onPressed: () => Navigator.of(ctx).pop('ad'),
+              child: Text(S.t('watchAdBonus')),
+            ),
         ],
       ),
     );

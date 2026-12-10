@@ -28,6 +28,11 @@ class PracticeCounter {
   static const _dayKey = 'practice_day';
   static const _countKey = 'practice_count';
   static const _bonusKey = 'practice_bonus';
+  static const _videosKey = 'practice_bonus_videos';
+
+  /// Rewarded videos one day may pay out. Without a ceiling the +10 could be
+  /// repeated all day and the daily practice limit would never bind.
+  static const int kAdBonusVideosPerDay = 3;
 
   static String _today() {
     final n = DateTime.now();
@@ -47,13 +52,28 @@ class PracticeCounter {
     return prefs.getInt(_bonusKey) ?? 0;
   }
 
+  /// Videos still worth offering today. Zero means an ad buys nothing, so the
+  /// screen offers none.
+  static Future<int> videosLeft() async {
+    final prefs = await SharedPreferences.getInstance();
+    final used = prefs.getString(_dayKey) == _today()
+        ? (prefs.getInt(_videosKey) ?? 0)
+        : 0;
+    final left = kAdBonusVideosPerDay - used;
+    return left > 0 ? left : 0;
+  }
+
+  /// Grants [n] extra answers for today unless the day's video ceiling is
+  /// reached, in which case nothing is granted and zero comes back.
   static Future<int> grantBonus(int n) async {
     final prefs = await SharedPreferences.getInstance();
-    final b = prefs.getString(_dayKey) == _today()
-        ? (prefs.getInt(_bonusKey) ?? 0)
-        : 0;
+    final fresh = prefs.getString(_dayKey) == _today();
+    final b = fresh ? (prefs.getInt(_bonusKey) ?? 0) : 0;
+    final v = fresh ? (prefs.getInt(_videosKey) ?? 0) : 0;
+    if (v >= kAdBonusVideosPerDay) return 0;
     await prefs.setString(_dayKey, _today());
     await prefs.setInt(_bonusKey, b + n);
+    await prefs.setInt(_videosKey, v + 1);
     return b + n;
   }
 
