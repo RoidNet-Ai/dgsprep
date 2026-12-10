@@ -119,7 +119,7 @@ class LetPrepAppState extends State<LetPrepApp> with WidgetsBindingObserver {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       scaffoldMessengerKey: FullScreenAds.messengerKey,
-      title: 'DGS Hazırlık: Dikey Geçiş',
+      title: S.t('appTitle'),
       locale: _locale,
       supportedLocales: const [Locale('en'), Locale('ar')],
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
