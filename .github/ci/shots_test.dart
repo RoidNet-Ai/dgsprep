@@ -188,6 +188,9 @@ void main() {
   final b = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
   testWidgets('store shots', (t) async {
     const dirPath = String.fromEnvironment('SHOT_DIR', defaultValue: '/tmp/shots/x');
+    // The language comes from the app's own setting, not the simulator locale,
+    // so an Arabic pass really renders the Arabic UI.
+    const shotLang = String.fromEnvironment('SHOT_LANG', defaultValue: 'en');
     Directory(dirPath).createSync(recursive: true);
     var n = 0;
     Future<void> shot(String label) async {
@@ -216,6 +219,7 @@ void main() {
     await sp.setInt('best_mock', 88);
     await sp.setString('mock_free_day', _ds(0));
     await sp.setBool('is_premium', true);
+    await sp.setString('uiLang', shotLang);
     await Future.any([app.main(), Future<void>.delayed(const Duration(seconds: 45))]);
     await pumpFor(t, 7000);
 
@@ -255,7 +259,12 @@ void main() {
     await shot('main');
     var sig = pageSig(t);
     final tabs = navBar(t);
-    debugPrint('STEP tabs ${tabs.length}');
+    // The tab loop is only meaningful on the home screen. If onboarding never
+    // finished, fail here instead of photographing the same screen four times.
+    if (tabs.length < 2) {
+      throw StateError('home screen not reached: ${tabs.length} tabs after onboarding');
+    }
+    debugPrint('STEP tabs ${tabs.length} lang=$shotLang');
     for (final p in tabs) {
       if (n >= 6) break;
       await t.tapAt(p);
