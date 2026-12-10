@@ -20,7 +20,7 @@ void main() {
     for (final k in keys) {
       final tr = S.t(k);
       expect(tr.trim(), isNotEmpty, reason: k);
-      expect(tr, isNot('$k'), reason: 'key echoes itself: $k');
+      expect(tr, isNot(k), reason: 'key echoes itself: $k');
       expect(ph.allMatches(tr).map((m) => m.group(0)).toSet(),
           ph.allMatches(en[k]!).map((m) => m.group(0)).toSet(),
           reason: 'placeholders differ: $k');
