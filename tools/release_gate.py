@@ -621,6 +621,48 @@ def _g10_behaviour(app):
         cases.append(('a walker stuck on one screen',
                       run(root, shots, base, vocab), 1))
 
+        # A tablet layout can fit a page without a scroll extent. The walker then
+        # records the screen as not applicable with the reason, and the guard
+        # accepts that only with a reason it knows, only for a screen that was
+        # not photographed, and only instead of a required screen going missing.
+        root, shots, base, vocab = distinct_case(
+            'scroll_na', [b'f1', b'f2', b'f3', b'f4', b'f5'],
+            ['main', 'tab1', 'tab2', 'tab3', 'cta'])
+        with open(os.path.join(shots, 'manifest.txt'), 'a') as fh:
+            fh.write('- scroll#0 not-applicable:no-scroll-extent\n')
+        code, out = run_out(root, shots, base, vocab)
+        cases.append(('a five-screen capture whose device has no scroll extent, recorded with the '
+                      'reason', code, 0))
+        if code == 0 and 'not applicable on this device: scroll' not in out:
+            problems.append('a capture that recorded a screen as not applicable did not say so in '
+                            'its report')
+
+        root, shots, base, vocab = distinct_case(
+            'scroll_gone', [b'f1', b'f2', b'f3', b'f4', b'f5'],
+            ['main', 'tab1', 'tab2', 'tab3', 'cta'])
+        code, out = run_out(root, shots, base, vocab)
+        cases.append(('a capture that never reaches the required scroll screen and does not say why',
+                      code, 1))
+        if code == 0 or 'never reached the required screen scroll' not in out:
+            problems.append('a capture missing the required scroll screen was not refused by name: '
+                            '%r' % out[-160:])
+
+        root, shots, base, vocab = distinct_case(
+            'scroll_bad_reason', [b'f1', b'f2', b'f3', b'f4', b'f5'],
+            ['main', 'tab1', 'tab2', 'tab3', 'cta'])
+        with open(os.path.join(shots, 'manifest.txt'), 'a') as fh:
+            fh.write('- scroll#0 not-applicable:because\n')
+        cases.append(('a screen marked not applicable for a reason the guard does not know',
+                      run(root, shots, base, vocab), 1))
+
+        root, shots, base, vocab = distinct_case(
+            'scroll_both', [b'f1', b'f2', b'f3', b'f4', b'f5'],
+            ['main', 'tab1', 'tab2', 'tab3', 'scroll'])
+        with open(os.path.join(shots, 'manifest.txt'), 'a') as fh:
+            fh.write('- scroll#0 not-applicable:no-scroll-extent\n')
+        cases.append(('a screen both photographed and marked not applicable',
+                      run(root, shots, base, vocab), 1))
+
         # QA's shape: many frames, five images, eight ids, and two of those ids
         # carrying the same image. Repeats of one id are honest (a scrolled screen);
         # a shared image across ids claims a screen the walker never reached.

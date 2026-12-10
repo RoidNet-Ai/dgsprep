@@ -355,8 +355,25 @@ void main() {
     }
     await t.tapAt(home);
     await pumpFor(t, 2000);
+    // A tablet layout can fit the whole page on screen. Dragging then produces
+    // the frame we already have, the duplicate drop throws it away, and the
+    // screen looks like a walker that never reached scroll. Record what
+    // actually happened instead: no scroll extent on this device, with the
+    // reason, so the guard can tell that apart from a stuck walker.
     final sc = find.byType(Scrollable);
-    if (sc.evaluate().isNotEmpty && n < 9) {
+    var hasExtent = false;
+    if (sc.evaluate().isNotEmpty) {
+      try {
+        hasExtent = t.state<ScrollableState>(sc.first).position.maxScrollExtent > 0;
+      } catch (_) {
+        hasExtent = true;
+      }
+    }
+    if (!hasExtent) {
+      debugPrint('NA scroll: no scroll extent on this device');
+      File('$dirPath/manifest.txt')
+          .writeAsStringSync('- scroll#0 not-applicable:no-scroll-extent\n', mode: FileMode.append);
+    } else if (n < 9) {
       await t.drag(sc.first, const Offset(0, -420));
       await pumpFor(t, 1500);
       await shotScreen('scroll');
