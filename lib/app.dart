@@ -101,7 +101,13 @@ class LetPrepAppState extends State<LetPrepApp> with WidgetsBindingObserver {
 
   void toggleLanguage() {
     setState(() {
-      final next = _locale.languageCode == 'en' ? 'ar' : 'en';
+      // Three languages now, so the button cycles instead of flipping: English,
+      // Arabic, Turkish, back to English.
+      final next = switch (_locale.languageCode) {
+        'en' => 'ar',
+        'ar' => 'tr',
+        _ => 'en',
+      };
       _locale = Locale(next);
       S.lang = next;
       // Remember the choice so it overrides the device language from now on.
@@ -121,7 +127,7 @@ class LetPrepAppState extends State<LetPrepApp> with WidgetsBindingObserver {
       scaffoldMessengerKey: FullScreenAds.messengerKey,
       title: S.t('appTitle'),
       locale: _locale,
-      supportedLocales: const [Locale('en'), Locale('ar')],
+      supportedLocales: const [Locale('en'), Locale('ar'), Locale('tr')],
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
       theme: buildAppTheme(),
       home: HomeShell(onToggleLanguage: toggleLanguage),
