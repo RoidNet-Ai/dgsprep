@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:dgsprep/main.dart' as app;
+import 'package:dgsprep/app.dart' as dgsapp;
 
 Future<void> pumpFor(WidgetTester t, int ms) async {
   for (var i = 0; i < ms ~/ 100; i++) {
@@ -224,6 +225,22 @@ void main() {
       debugPrint('STEP close');
       await t.tapAt(c);
       await pumpFor(t, 2000);
+    }
+
+    // This app reaches Arabic only through its in-app toggle, never the device
+    // locale, so flip it before the first frame when a non-English run is asked for.
+    final _lang = Platform.environment['LANG_CODE'] ?? '';
+    if (_lang.isNotEmpty && _lang != 'en') {
+      try {
+        final st = t.state<dgsapp.LetPrepAppState>(find.byType(dgsapp.LetPrepApp));
+        if (st.mounted) {
+          st.toggleLanguage();
+          await pumpFor(t, 2000);
+          debugPrint('STEP toggled locale to $_lang');
+        }
+      } catch (e) {
+        debugPrint('STEP toggle failed $e');
+      }
     }
 
     var steps = 0;
