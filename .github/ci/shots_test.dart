@@ -567,7 +567,10 @@ void main() {
       }
     }
     if (n < 9) {
-      final ans = answerRow(t) ?? optionChip(t);
+      // The letter chip first: it is a single letter in a fixed column, while the
+      // label the free-text heuristic finds can be the question itself, and a tap
+      // on that answers nothing.
+      final ans = optionChip(t) ?? answerRow(t);
       if (ans != null) {
         debugPrint('STEP answer');
         await t.tapAt(ans);
@@ -580,7 +583,7 @@ void main() {
       // its own, and a set that stops mid-round never shows it.
       var finished = false;
       for (var q = 0; q < 14 && !finished; q++) {
-        final opt = answerRow(t) ?? optionChip(t);
+        final opt = optionChip(t) ?? answerRow(t);
         if (opt != null) {
           await t.tapAt(opt);
           await pumpFor(t, 1200);
@@ -645,5 +648,23 @@ void main() {
         debugPrint('NOTE pro: the shell bar was not on screen to reach Settings');
       }
     }
+    // Leave the app on its shell before the test ends. A walk that finishes on a
+    // pushed route leaves teardown waiting for the app, and the capture is then
+    // reported as failed even though every frame landed.
+    for (var i = 0; i < 4 && navTargets(t).length < 2; i++) {
+      await t.binding.handlePopRoute();
+      await pumpFor(t, 800);
+    }
+    // Bounded settle, then fail loud. A capture that dies in a minute naming the
+    // screen it was stuck on is worth more than one killed at the job timeout
+    // with no marker at all.
+    for (var i = 0; i < 10 && navTargets(t).length < 2; i++) {
+      await pumpFor(t, 500);
+    }
+    if (navTargets(t).length < 2) {
+      throw StateError('the walk never came back to the shell after its last '
+          'screen, so teardown would hang; the app is on: ${pageSig(t)}');
+    }
+    debugPrint('TEST body end shots=$n');
   });
 }
