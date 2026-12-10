@@ -159,7 +159,7 @@ class S {
     'pressBackAgain': {'en': 'Press back again to exit', 'ar': 'اضغط رجوع مرة أخرى للخروج'},
     'obNext': {'en': 'Next', 'ar': 'التالي'},
     'obStart': {'en': 'Start', 'ar': 'ابدأ'},
-    'proTitle': {'en': 'DGS Hazırlık Pro', 'ar': 'DGS Hazırlık Pro'},
+    'proTitle': {'en': 'DGS Hazırlık Pro', 'ar': 'DGS Pro'},
     'proSupport': {'en': 'Study without limits', 'ar': 'ادرس بلا حدود'},
     'proFeature1': {'en': 'Every question in all six banks', 'ar': 'كل الأسئلة في الأقسام الستة'},
     'proFeature2': {'en': 'Unlimited timed mocks with score history', 'ar': 'اختبارات مؤقتة غير محدودة مع سجل النتائج'},
