@@ -306,6 +306,34 @@ void _gap(String dirPath, String id, String why) {
       .writeAsStringSync('- $id#0 not-applicable:no-arrival\n', mode: FileMode.append);
 }
 
+/// Bring the home screen back to the top of its own content.
+///
+/// The scroll step above leaves the home screen part-way down, and a pop back to
+/// the shell does not reset a ScrollController: the offset survives the route. The
+/// call-to-action card and the timed-mock card both live above the fold, so a lookup
+/// from that offset found neither and the set lost two screens that the app shows on
+/// a fresh install.
+Future<void> homeToTop(WidgetTester t, Offset homeTab) async {
+  final nav = navTargets(t);
+  if (nav.isNotEmpty) {
+    await t.tapAt(homeTab);
+    await pumpFor(t, 1200);
+  }
+  for (var i = 0; i < 5; i++) {
+    final sc = find.byType(Scrollable);
+    if (sc.evaluate().isEmpty) return;
+    double px;
+    try {
+      px = t.state<ScrollableState>(sc.first).position.pixels;
+    } catch (_) {
+      return;
+    }
+    if (px <= 0.5) return;
+    await t.drag(sc.first, const Offset(0, 600));
+    await pumpFor(t, 900);
+  }
+}
+
 void main() {
   final b = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
   testWidgets('store shots', (t) async {
@@ -531,6 +559,13 @@ void main() {
       }
     }
     if (n < 9) {
+      // Back to the shell at the top before looking: the call-to-action card is above
+      // the fold, and the scroll step left the home screen part-way down.
+      for (var i = 0; i < 3 && navTargets(t).length < 2; i++) {
+        await t.binding.handlePopRoute();
+        await pumpFor(t, 1000);
+      }
+      await homeToTop(t, home);
       final cta = ctaButton(t);
       if (cta != null) {
         debugPrint('STEP cta');
@@ -545,6 +580,13 @@ void main() {
       }
     }
     if (n < 9) {
+      // The row tap has to happen on the shell. Run from inside the practice route the
+      // call-to-action step pushed, a row tap opens nothing, and the gap it records
+      // would blame the app for the walk's own position.
+      for (var i = 0; i < 3 && navTargets(t).length < 2; i++) {
+        await t.binding.handlePopRoute();
+        await pumpFor(t, 1000);
+      }
       final row = midRow(t);
       if (row != null) {
         debugPrint('STEP row');
@@ -580,7 +622,17 @@ void main() {
           await t.tapAt(opt);
           await pumpFor(t, 1200);
         }
-        final next = bottomButton(t);
+        var next = bottomButton(t);
+        if (next == null) {
+          // An answer that expands its explanation pushes Next below the fold, and
+          // the loop then gave up on a round that was one scroll from its score card.
+          final sc = find.byType(Scrollable);
+          if (sc.evaluate().isNotEmpty) {
+            await t.drag(sc.first, const Offset(0, -420));
+            await pumpFor(t, 900);
+            next = bottomButton(t);
+          }
+        }
         if (next == null) break;
         await t.tapAt(next);
         await pumpFor(t, 1400);
@@ -601,8 +653,7 @@ void main() {
         await t.binding.handlePopRoute();
         await pumpFor(t, 1200);
       }
-      await t.tapAt(home);
-      await pumpFor(t, 2000);
+      await homeToTop(t, home);
       final mock = mockCard(t);
       if (mock == null) {
         debugPrint('NOTE mock: the home screen shows no timed-mock card');
