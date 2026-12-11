@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       pkgs:
-        description: space-separated package names (default: this app)
+        description: "space-separated package names (default: this app)"
         required: false
         default: ''
 jobs:
