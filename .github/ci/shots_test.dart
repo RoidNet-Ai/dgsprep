@@ -131,9 +131,51 @@ String pageSig(WidgetTester t) {
 /// screen, so the question text cannot be the marker; the title can. Two tabs share
 /// one route in this app's shell, so the route alone cannot be the marker either.
 /// Both together name the screen and nothing else.
-String screenMarker(WidgetTester t) {
+/// The label drawn under the navigation destination nearest [at], or null.
+///
+/// The bottom bar is the one place the app says what a screen is called: the
+/// destination label. The walker taps a destination, so it knows which one it means,
+/// and reading the text under the tap is exact where guessing a title is not.
+String? navLabelAt(WidgetTester t, Offset at) {
+  final size = t.view.physicalSize / t.view.devicePixelRatio;
+  String? best;
+  var bestD = double.infinity;
+  for (final e in find.byType(Text).evaluate()) {
+    final w = e.widget as Text;
+    final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim();
+    if (s.isEmpty || s.length > 24) continue;
+    final ro = e.renderObject;
+    if (ro is! RenderBox || !ro.hasSize) continue;
+    final c = ro.localToGlobal(ro.size.center(Offset.zero));
+    if (c.dy < size.height * 0.85) continue;
+    final d = (c - at).distance;
+    if (d < bestD) {
+      bestD = d;
+      best = s;
+    }
+  }
+  return best;
+}
+
+/// The screen a frame belongs to, as a name two frames can be compared by.
+///
+/// Two rules, one fallback. When the bottom bar is on screen the screen is the label of
+/// the destination the walk tapped - the app's own name for it, and the only name that
+/// tells two tabs apart. When the shell is not on screen the frame is on a pushed route,
+/// and there the title at the top of the page is the name.
+///
+/// Both halves were learned the hard way. The first Text in the tree is the question on a
+/// question page, so two questions read as two screens. The topmost text is the app's own
+/// title on every tab, so two tabs read as one screen and a real surface was dropped.
+String screenMarker(WidgetTester t, {Offset? at}) {
   final top = stackTop(t)?.top ?? '';
   final route = top.replaceFirst(RegExp(r'#[^#]*$'), '');
+  if (at != null) {
+    final label = navLabelAt(t, at);
+    if (label != null && label.isNotEmpty) {
+      return route.isEmpty ? 'tab:$label' : '$route :: tab:$label';
+    }
+  }
   final size = t.view.physicalSize / t.view.devicePixelRatio;
   final cutoff = size.height * 0.22;
   final looksNumeric = RegExp(r'^[0-9:.,/ %+-]+$');
@@ -190,6 +232,27 @@ Offset? answerRow(WidgetTester t) {
     } catch (_) {}
   }
   return best;
+}
+
+/// The first question-bank row on the home screen, found by its own progress count.
+///
+/// midRow() takes whatever text sits in the middle of the screen, which on this home
+/// screen is the timed-mock card - so detail and mock both photographed the mock exam
+/// page and the set had one screen under two names. A bank row carries a progress count
+/// ("198 / 200") that no other row on this screen has, so it can be found on purpose.
+Offset? bankRow(WidgetTester t) {
+  final re = RegExp(r'[0-9]+\s*/\s*[0-9]+');
+  for (final e in find.byType(Text).evaluate()) {
+    final w = e.widget as Text;
+    final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim();
+    if (!re.hasMatch(s)) continue;
+    final ro = e.renderObject;
+    if (ro is! RenderBox || !ro.hasSize) continue;
+    final c = ro.localToGlobal(ro.size.center(Offset.zero));
+    if (c.dy < 60) continue;
+    return c;
+  }
+  return null;
 }
 
 Offset? midRow(WidgetTester t) {
@@ -467,7 +530,7 @@ void main() {
       return false;
     }
 
-    Future<bool> shot(String label) async {
+    Future<bool> shot(String label, {Offset? at, String? expect}) async {
       // A screenshot taken too early can return the previous surface, so an
       // image that repeats an earlier frame is retried before it is dropped.
       for (var attempt = 0; attempt < 3; attempt++) {
@@ -486,7 +549,15 @@ void main() {
         // Which screen this frame is, in the form two frames can be compared by: the
         // guard refuses two ids that record one marker, so this is the screen and not
         // the content that happens to be on it.
-        final mk = screenMarker(t);
+        // A heuristic that silently renames a screen is how a tab was lost this
+        // morning, so where the step declared what it meant to photograph, the derived
+        // name has to contain it and the set fails loudly, naming both, when it does not.
+        final mk = screenMarker(t, at: at);
+        if (expect != null && expect.isNotEmpty && !mk.contains(expect)) {
+          throw StateError('the step declared it was photographing "$expect" and the frame '
+              'named $label is on "$mk": the marker and the tap disagree, so the name the '
+              'guard compares by would be wrong');
+        }
         File('$dirPath/manifest.txt').writeAsStringSync(
             '$p $label#$n${mk.isEmpty ? '' : ' marker=$mk'}' + '\n',
             mode: FileMode.append);
@@ -505,7 +576,7 @@ void main() {
     // skipped real screens and missed repeats at the same time.
     final seen = <String>{};
     final usedMarkers = <String, String>{};
-    Future<bool> shotScreen(String label) async {
+    Future<bool> shotScreen(String label, {Offset? at, String? expect}) async {
       if (!seen.add(pageSig(t))) {
         debugPrint('NOTE $label: same text signature as an earlier screen');
       }
@@ -513,14 +584,14 @@ void main() {
       // app draws both ids on one surface. Record that instead of photographing it
       // twice - the guard refuses two ids on one marker, and a frame that has to be
       // dropped is better not written at all.
-      final mk = screenMarker(t);
+      final mk = screenMarker(t, at: at);
       final owner = usedMarkers[mk];
       if (mk.isNotEmpty && owner != null && owner != label) {
         _gap(dirPath, label, 'the app draws $label on the same screen as $owner',
             reason: 'one-surface');
         return true;
       }
-      final ok = await shot(label);
+      final ok = await shot(label, at: at, expect: expect);
       if (ok && mk.isNotEmpty) usedMarkers[mk] = label;
       return ok;
     }
@@ -578,7 +649,10 @@ void main() {
       await pumpFor(t, 2500);
       steps++;
     }
-    await shotScreen('main');
+    final tabs0 = navTargets(t);
+    await shotScreen('main',
+        at: tabs0.isEmpty ? null : tabs0.first,
+        expect: tabs0.isEmpty ? null : navLabelAt(t, tabs0.first));
     final tabs = requireNavTargets(t, 'tabs');
     // The tab loop is only meaningful on the home screen. If onboarding never
     // finished, fail here instead of photographing the same screen four times.
@@ -612,14 +686,18 @@ void main() {
         continue;
       }
       final label = 'tab${tabNo + 1}';
-      var ok = await shotScreen(label);
+      // The label under the destination the walk just tapped is the screen's own name,
+      // and the frame has to agree with it.
+      final tabLabel = navLabelAt(t, p);
+      var ok = await shotScreen(label, at: p, expect: tabLabel);
       if (!ok) {
         debugPrint('RETRY $label: the frame repeated an earlier one');
         await t.tapAt(home);
         await pumpFor(t, 1200);
         await t.tapAt(p);
         await pumpFor(t, 3000);
-        ok = navTargets(t).length >= 2 && await shotScreen(label);
+        ok = navTargets(t).length >= 2 &&
+            await shotScreen(label, at: p, expect: tabLabel);
       }
       if (!ok) {
         // A destination that is in the bar and was tapped, but produced no frame,
@@ -711,7 +789,9 @@ void main() {
         await t.binding.handlePopRoute();
         await pumpFor(t, 1000);
       }
-      final row = midRow(t);
+      // The bank row first: it opens the bank's own screen, where midRow lands on the
+      // timed-mock card and photographs the mock exam page a second time.
+      final row = bankRow(t) ?? midRow(t);
       if (row != null) {
         debugPrint('STEP row');
         final before = stackTop(t);
