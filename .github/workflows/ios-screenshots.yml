@@ -96,6 +96,11 @@ jobs:
           # tab, photographed under the tab family. Both are listed so a frame
           # that names one is never refused as an invented id.
           OPTIONAL_IDS: "cta detail answer mock settings results pro"
+          # Screens whose pixels carry what the app computed: a quick-practice question
+          # is drawn at random and the score card shows this run's score, so their
+          # hashes differ between two honest runs of the same source. They are checked
+          # structurally and recorded, not compared.
+          CONTENT_IDS: "cta results"
           # Empty when the input is not set, and the verifier reads an empty or
           # absent WRITE_TABLE as 0, so a dispatch that ignores this input records
           # nothing.
