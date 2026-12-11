@@ -28,8 +28,8 @@
    "id": "paragraf-003",
    "q": "Şehirlerde yeşil alanların azalması, yalnızca estetik bir kayıp değildir. Araştırmalar, parklara ve ağaçlara erişimi olan insanların stres düzeylerinin daha düşük olduğunu gösteriyor. Yeşil alan, kentlinin ruhsal sağlığı için altyapı kadar gereklidir.\nParçanın ana düşüncesi nedir?",
    "choices": [
-    "Araştırmaların şehirleşmeyi desteklediği",
-    "Stresin yalnızca yeşil alanla azaltılabileceği",
+    "Araştırmaların şehirleşmeyi desteklediği ve hızlandırdığı",
+    "Stresin yalnızca yeşil alanla ve düzenli sporla azaltılabileceği, başka yol olmadığı",
     "Yeşil alanların kent sakinlerinin ruhsal sağlığı için zorunlu bir ihtiyaç olduğu",
     "Şehirlerin estetik açıdan daha güzel tasarlanması gerektiği"
    ],
@@ -41,9 +41,9 @@
    "q": "Başarılı insanların ortak özelliği, yetenekten çok sürekliliktir. Küçük ama düzenli adımlar, aralıklı büyük çabalardan daha kalıcı sonuç verir. Bir günde on saat çalışıp bir hafta bırakmaktansa, her gün bir saat çalışmak daha verimlidir.\nBu parçada vurgulanan düşünce nedir?",
    "choices": [
     "Yeteneğin başarı için yeterli olduğu",
-    "Günde on saat çalışmanın gerekliliği",
+    "Günde on saat aralıksız çalışmanın zorunlu olduğu",
     "Düzenli çabanın aralıklı yoğun çabalardan daha etkili olduğu",
-    "Başarının şansa bağlı olduğu"
+    "Başarının tamamen şansa bağlı olduğu ve çalışmayla ilgisiz kaldığı"
    ],
    "answer": 2,
    "explanation": "Parça, süreklilik ve düzenli çalışmanın önemini vurguluyor."
@@ -52,9 +52,9 @@
    "id": "paragraf-005",
    "q": "Dijital çağda bilgiye ulaşmak kolaylaştı; ama doğru bilgiye ulaşmak zorlaştı. Herkes içerik üretebildiği için güvenilir kaynağı ayırt etmek, okuryazarlığın yeni biçimi hâline geldi. Eleştirel düşünme, bu yüzden okulların en temel kazanımı olmalıdır.\nBu parçadan çıkarılabilecek sonuç nedir?",
    "choices": [
-    "İnternetteki bilgilerin tamamı yanlıştır",
+    "İnternetteki bilgilerin tamamı yanlış ve güvenilmezdir, bu yüzden zararlıdır",
     "İçerik üretmek tamamen yasaklanmalıdır",
-    "Okullar artık gereksiz hâle gelmiştir",
+    "Okullar artık tamamen gereksiz hâle gelmiştir",
     "Günümüzde eleştirel düşünme becerisinin önemi artmıştır"
    ],
    "answer": 3,
@@ -64,10 +64,10 @@
    "id": "paragraf-006",
    "q": "Bir dili öğrenmenin en etkili yolu, o dili günlük yaşamın parçası hâline getirmektir. Dilbilgisi kurallarını ezberlemek tek başına yeterli değildir; dili duymak, konuşmak ve hata yapmaktan korkmamak gerekir. Hata, öğrenmenin doğal bir basamağıdır.\nParçaya göre dil öğreniminde belirleyici olan nedir?",
    "choices": [
-    "Dilbilgisi kurallarının eksiksiz ezberlenmesi",
+    "Dilbilgisi kurallarının eksiksiz ezberlenmesi ve sınavda uygulanması",
     "Yalnızca yazılı kaynaklarla çalışılması",
     "Dilin günlük yaşamda aktif olarak kullanılması",
-    "Hata yapmaktan tamamen kaçınılması"
+    "Hata yapmaktan tamamen kaçınılması ve susulması"
    ],
    "answer": 2,
    "explanation": "Parça, aktif kullanımın ve hata korkusunun aşılmasının önemini belirtiyor."
@@ -76,10 +76,10 @@
    "id": "paragraf-007",
    "q": "Uyku, öğrenmenin görünmez ortağıdır. Gün içinde edinilen bilgiler, derin uyku sırasında belleğe yerleşir. Bu nedenle sınavdan önce sabahlamak, bilgiyi korumak yerine onu riske atmak demektir.\nBu parçada uykunun öğrenmeyle ilişkisi nasıl açıklanmaktadır?",
    "choices": [
-    "Uykunun sınav kaygısını artırdığı",
+    "Uykunun sınav kaygısını artırdığı ve başarıyı düşürdüğü",
     "Uykunun öğrenmeyi yavaşlattığı",
     "Uykunun öğrenilen bilgilerin kalıcılaşmasında rol oynadığı",
-    "Az uyumanın hafızayı güçlendirdiği"
+    "Az uyumanın hafızayı güçlendirdiği ve öğrenmeyi hızlandırdığı"
    ],
    "answer": 2,
    "explanation": "Parça, derin uykunun bilgileri belleğe yerleştirdiğini söylüyor."
@@ -112,10 +112,10 @@
    "id": "paragraf-010",
    "q": "İklim değişikliği, gelecek kuşakların sorunu değil; bugünün gerçeğidir. Kuraklık, sel ve aşırı hava olayları artık haberlerin sıradan başlıkları hâline geldi. Çözüm, bireysel küçük adımların yanında sistemli ve kararlı politikalar gerektirir.\nBu parçada altı çizilen düşünce nedir?",
    "choices": [
-    "Haberlerin iklim konusunu abarttığı",
+    "Haberlerin iklim konusunu abarttığı ve kamuoyunu yanılttığı",
     "İklim değişikliğinin yalnızca geleceği ilgilendirdiği",
     "İklim değişikliğiyle mücadelede hem bireysel hem kurumsal çaba gerektiği",
-    "Bireysel çabaların tek başına yeterli olduğu"
+    "Bireysel çabaların tek başına yeterli olduğu ve kurumlara gerek kalmadığı"
    ],
    "answer": 2,
    "explanation": "Parça, çözümün iki düzeyde (birey ve politika) gerektiğini belirtiyor."
@@ -126,8 +126,8 @@
    "choices": [
     "Yenilgiyi kabullenip tekrar deneme alışkanlığı kazandırması",
     "Çocukları profesyonel sporcu yapması",
-    "Rekabet duygusunu tamamen yok etmesi",
-    "Ders başarısını doğrudan yükseltmesi"
+    "Rekabet duygusunu tamamen yok etmesi ve hırsı ortadan kaldırması",
+    "Ders başarısını doğrudan yükseltmesi ve notları artırması"
    ],
    "answer": 0,
    "explanation": "Parçada asıl kazanımın yenilgiyle baş etme olduğu söyleniyor."
@@ -137,8 +137,8 @@
    "q": "Bir fikri savunmanın en sağlam yolu, karşı görüşü iyi bilmekten geçer. Kendi tezine güvenen kişi, karşı kanıtları incelemekten çekinmez; çünkü sağlam düşünce, sorgulamadan güçlenerek çıkar.\nParçaya göre karşı görüşü incelemenin yararı nedir?",
    "choices": [
     "Tartışmadan kaçınmayı öğretmesi",
-    "Karşı tarafı ikna etmeyi garantilemesi",
-    "Kendi tezinden vazgeçilmesine yol açması",
+    "Karşı tarafı ikna etmeyi kesin olarak garantilemesi",
+    "Kendi tezinden hemen vazgeçilmesine yol açması",
     "Kendi düşüncesinin sağlamlığını sınamayı sağlaması"
    ],
    "answer": 3,
@@ -149,9 +149,9 @@
    "q": "Şehir yaşamının hızı, insanları birbirine yabancılaştırıyor. Apartmanda yıllarca yan yana yaşayıp birbirini tanımayan komşular, modern kentin sıradan manzarası oldu. Oysa dayanışma, kenti yaşanır kılan görünmez altyapıdır.\nParçada \"görünmez altyapı\" sözüyle ne anlatılmak istenmiştir?",
    "choices": [
     "Komşuluk ilişkilerinin kent yaşamının temel bir öğesi olduğu",
-    "Apartmanlarda güvenlik önlemlerinin yetersizliği",
+    "Apartmanlarda güvenlik önlemlerinin yetersiz kalması",
     "Kentin yol ve su şebekesinin yenilenmesi gerektiği",
-    "Kentin betonlaşmasının hız kazanması"
+    "Kentin hızla betonlaşması ve yeşil alanların giderek yok olması"
    ],
    "answer": 0,
    "explanation": "Mecaz, dayanışmanın kent yaşamını ayakta tutan temel olduğunu anlatıyor."
@@ -161,9 +161,9 @@
    "q": "Bazı insanlar kitapları bir kez okur, bazıları defalarca. İkinci okumada metin değişmez; değişen okurdur. Hayat tecrübesi arttıkça aynı satırlar yeni anlamlar kazanır.\nBu parçadan çıkarılabilecek yargı nedir?",
    "choices": [
     "Aynı kitabın farklı dönemlerde farklı anlamlar taşıyabileceği",
-    "Kitapların bir kez okunmasının yeterli olduğu",
+    "Kitapların bir kez okunmasının yeterli olduğu ve tekrar gerekmediği",
     "Okumanın yaşla birlikte azaldığı",
-    "Eski kitapların yenilerinden üstün olduğu"
+    "Eski kitapların yenilerinden her bakımdan daha üstün sayılması gerektiği"
    ],
    "answer": 0,
    "explanation": "Parça, okurun değişimiyle metnin anlamının da değiştiğini anlatıyor."
@@ -173,8 +173,8 @@
    "q": "Gönüllülük, yalnızca yardım edilene değil, yardım edene de kazandırır. Araştırmalar, düzenli gönüllülük yapanların yaşam doyumlarının daha yüksek olduğunu ortaya koyuyor. Vermek, görünüşte kaybettirir; gerçekte çoğaltır.\nParçanın son cümlesinde anlatılmak istenen nedir?",
    "choices": [
     "Vermenin kişiyi yoksullaştırdığı",
-    "Gönüllülüğün maddi kayıplara yol açtığı",
-    "Araştırmaların gönüllülüğü desteklemediği",
+    "Gönüllülüğün maddi kayıplara yol açtığı ve zaman kaybettirdiği",
+    "Araştırmaların gönüllülüğü desteklemediği ve gereksiz gördüğü",
     "Yardım etmenin kişiye ruhsal kazanç sağladığı"
    ],
    "answer": 3,
@@ -209,8 +209,8 @@
    "q": "Tarım, yalnızca toprağı işlemek değildir; suyu, iklimi ve pazarı birlikte okumaktır. Bilgiyle tarım yapan çiftçi, gelenekle yetinen çiftçiden her koşulda bir adım öndedir.\nBu parçada çiftçiliğin hangi yönü öne çıkarılmaktadır?",
    "choices": [
     "Yalnızca fiziksel güç istemesi",
-    "Pazardan tamamen bağımsız olması",
-    "Geleneksel yöntemlerin üstünlüğü",
+    "Pazardan tamamen bağımsız olması ve fiyatları etkilememesi",
+    "Geleneksel yöntemlerin her zaman daha üstün sayılması",
     "Çok yönlü bilgi gerektiren bir uğraş olması"
    ],
    "answer": 3,
@@ -222,8 +222,8 @@
    "choices": [
     "Uyku düzeninin başarıyla ilgisiz olduğu",
     "Verimliliğin kişinin kendi ritmine uygun planlamayla sağlandığı",
-    "Gece çalışmanın zararlı olduğu",
-    "Erken kalkanın her zaman başarılı olduğu"
+    "Gece çalışmanın zararlı olduğu ve verimi düşürdüğü",
+    "Erken kalkanın her zaman başarılı olduğu ve geç kalkanın kaybettiği"
    ],
    "answer": 1,
    "explanation": "Parça, kişisel ritmi tanıyıp planlamanın önemini savunuyor."
@@ -232,8 +232,8 @@
    "id": "paragraf-020",
    "q": "Müzeler, tarihin sessiz tanıklarını bugüne taşır. Bir toplum, geçmişini müzelerinde sakladıkça kimliğini geleceğe aktarır. Müzeyi korumak, hafızayı korumaktır.\nParçada müzelerin toplum için önemi nasıl açıklanmaktadır?",
    "choices": [
-    "Eski eşyaları depolamaları",
-    "Turizm gelirini artırmaları",
+    "Eski eşyaları depolamaları ve saklamaları",
+    "Turizm gelirini artırmaları ve ülkeye çok sayıda yabancı turist çekmeleri",
     "Yalnızca araştırmacılara hizmet vermeleri",
     "Kültürel kimliğin kuşaktan kuşağa aktarılmasını sağlamaları"
    ],
@@ -244,8 +244,8 @@
    "id": "paragraf-021",
    "q": "Dinleme, iletişimin yarısıdır; ama en ihmal edilen yarısı. İyi bir dinleyici, cevap hazırlamak için değil, anlamak için dinler. Bu fark, ilişkilerin kalitesini belirler.\nParçaya göre iyi dinlemeyi kötü dinlemeden ayıran nedir?",
    "choices": [
-    "Hiç konuşmamak",
-    "Karşıdakini onaylamak",
+    "Karşıdaki konuşurken hiç konuşmamak",
+    "Karşıdakini her söylediğinde koşulsuz onaylamak",
     "Konuyu çabuk değiştirmek",
     "Cevap vermek yerine anlamaya odaklanması"
    ],
@@ -256,9 +256,9 @@
    "id": "paragraf-022",
    "q": "Trafik kazalarının büyük bölümü insan hatasından kaynaklanır. Hız tutkusu, dikkatsizlik ve kurallara saygısızlık, her yıl binlerce yaşamı karartır. En gelişmiş güvenlik sistemi bile sorumlu sürücünün yerini tutamaz.\nParçanın ana düşüncesi nedir?",
    "choices": [
-    "Hız limitlerinin kaldırılması gerektiği",
+    "Hız limitlerinin tamamen kaldırılması gerektiği ve denetimin bırakılması",
     "Kazaların önlenmesinde sürücü sorumluluğunun belirleyici olduğu",
-    "Güvenlik sistemlerinin gereksiz olduğu",
+    "Güvenlik sistemlerinin gereksiz ve pahalı olduğu",
     "Kazaların kaçınılmaz olduğu"
    ],
    "answer": 1,
@@ -269,9 +269,9 @@
    "q": "Bir ülkenin kalkınması, ürettiği bilgiyle ölçülür. Hammadde satan ekonomiler kırılgan; bilgi üreten ekonomiler dirençlidir. Bu yüzden eğitime yapılan yatırım, geleceğe yapılan en kârlı yatırımdır.\nParçadan çıkarılabilecek sonuç nedir?",
    "choices": [
     "Kalkınmanın yalnızca sanayiye bağlı olduğu",
-    "Bilginin ekonomiyle ilgisiz olduğu",
+    "Bilginin ekonomiyle hiç ilgisi olmadığı",
     "Eğitim yatırımının ekonomik direnç için temel olduğu",
-    "Hammadde satışının en kârlı yol olduğu"
+    "Hammadde satışının kalkınmanın en kârlı ve en kısa yolu olduğu"
    ],
    "answer": 2,
    "explanation": "Parça, bilgi üretimini eğitim yatırımına bağlıyor."
@@ -281,8 +281,8 @@
    "q": "Sanat, insana kendini tanıma aynasıdır. Bir tablo, bir şiir ya da bir melodi; insanın söze dökemediği duyguları görünür kılar. Sanatsız kalan toplum, iç sesinden yoksun kalır.\nParçada sanatın işlevi nasıl tanımlanmaktadır?",
    "choices": [
     "İnsanın duygularını dışavurmasına aracılık etmesi",
-    "Günlük sorunları unutturması",
-    "Maddi kazanç sağlaması",
+    "Günlük sorunları unutturması ve rahatlatması",
+    "Maddi kazanç sağlaması ve sanatçıya gelir getirmesi",
     "Toplumu eğlendirmesi"
    ],
    "answer": 0,
@@ -292,10 +292,10 @@
    "id": "paragraf-025",
    "q": "Başarıya giden yolda yetenek bir bilet, çalışma ise yolculuğun kendisidir. Bileti olup trene binmeyen, istasyonda kalır.\nBu parçadaki benzetmeyle ne anlatılmak istenmiştir?",
    "choices": [
-    "Başarının tamamen şansa bağlı olduğu",
+    "Başarının tamamen şansa ve rastlantılara bağlı olduğu, çalışmanın önemsiz kaldığı",
     "Yeteneğin tek başına yeterli olmadığı, çalışmanın asıl belirleyici olduğu",
-    "Yeteneğin gereksiz olduğu",
-    "Çalışmanın yetenek olmadan anlamsız olduğu"
+    "Yeteneğin hiçbir işe yaramadığı, bu yüzden gereksiz sayılması gerektiği",
+    "Çalışmanın yetenek olmadan hiçbir anlam taşımadığı, tek başına boşa gideceği"
    ],
    "answer": 1,
    "explanation": "Benzetme, yeteneğin potansiyel, çalışmanın ise gerçekleştirici olduğunu anlatıyor."
@@ -304,10 +304,10 @@
    "id": "paragraf-026",
    "q": "Yerel yönetimlerin en görünmez ama en hayati hizmeti altyapıdır. Kimsenin fark etmediği kanalizasyon, arızalandığı gün kentin gündemine oturur. İyi yönetim, sorun çıkmadan önce bakım yapan yönetimdir.\nParçada vurgulanan yönetim anlayışı nedir?",
    "choices": [
-    "Arıza sonrası hızlı müdahale edilmesi",
+    "Arıza sonrası hızlı müdahale edilmesi ve onarılması",
     "Yalnızca görünür yatırımlara öncelik verilmesi",
     "Sorunlar ortaya çıkmadan önleyici bakım yapılması",
-    "Altyapının özel sektöre devredilmesi"
+    "Altyapının özel sektöre devredilmesi ve işletilmesi"
    ],
    "answer": 2,
    "explanation": "Parça, önleyici yönetim anlayışını övüyor."
@@ -329,9 +329,9 @@
    "q": "Geri dönüşüm, bireysel bir tercih değil, toplumsal bir sorumluluktur. Her atık, doğaya ya bir yük ya bir kaynak olarak döner. Seçimi yapan, çöpü atarken birkaç saniye ayıran herkestir.\nParçada geri dönüşümün kimin sorumluluğu olduğu söylenmektedir?",
    "choices": [
     "Her bireyin günlük seçimleriyle katıldığı toplumsal bir sorumluluk",
-    "Yalnızca belediyelerin sorumluluğu",
-    "Sadece sanayinin görevi",
-    "Gönüllü kuruluşların işi"
+    "Yalnızca belediyelerin ve valiliklerin yerine getirmesi gereken sorumluluk",
+    "Sadece sanayi kuruluşlarının kendi başına üstlenmesi gereken bir görev",
+    "Gönüllü kuruluşların kendi istekleriyle üstlendiği bir iş alanı"
    ],
    "answer": 0,
    "explanation": "Parça, sorumluluğun her bireye ait olduğunu vurguluyor."
@@ -341,9 +341,9 @@
    "q": "Tarih, ezberlenecek tarihler listesi değil; neden-sonuç ilişkilerinin bütünüdür. Olayları bağlamlarıyla kavrayan kişi, bugünü de daha sağlıklı okur.\nParçaya göre tarih öğrenmenin yararı nedir?",
    "choices": [
     "Günümüz olaylarını daha doğru yorumlama becerisi kazandırması",
-    "Geçmişe özlem duyurması",
-    "Ezber yeteneğini geliştirmesi",
-    "Meslek seçiminde yardımcı olması"
+    "Geçmişteki olaylara karşı insanda güçlü bir özlem duyurması",
+    "Olayları tarih sırasıyla ezberlemeye dayalı bir yeteneği geliştirmesi",
+    "Öğrencinin meslek seçiminde ona yardımcı olması ve yol göstermesi"
    ],
    "answer": 0,
    "explanation": "Parça, tarihsel düşünmenin bugünü anlamayı kolaylaştırdığını söylüyor."
@@ -353,9 +353,9 @@
    "q": "Bütçe yapmak, parayı kısmak değil, öncelikleri netleştirmektir. Nereye harcadığını bilen kişi, aynı gelirle daha çok biriktirir; çünkü savurganlık çoğu zaman fark edilmez bir alışkanlıktır.\nParçada savurganlığın özelliği olarak ne vurgulanmaktadır?",
    "choices": [
     "Çoğu zaman farkında olunmadan sürdürülen bir alışkanlık olması",
-    "Yalnızca lüks harcamalardan kaynaklanması",
+    "Yalnızca lüks harcamalardan kaynaklanması ve gereksiz sayılması",
     "Yalnızca yüksek gelirlilerde görülmesi",
-    "Tamamen engellenemez bir durum olması"
+    "Tamamen engellenemez bir durum olması ve önüne hiç geçilememesi"
    ],
    "answer": 0,
    "explanation": "Parça, savurganlığın fark edilmeyen alışkanlık olduğunu belirtiyor."
@@ -400,9 +400,9 @@
    "id": "paragraf-034",
    "q": "Kitap okuma alışkanlığının temeli çocukluk çağında atılır. Evde okuyan yetişkinleri örnek alan çocuk, kitaba yabancılık çekmez. Erken yaşta kitapla buluşan çocukların söz varlığı da akranlarından ileride olur.\nBu parçada asıl vurgulanan düşünce nedir?",
    "choices": [
-    "Kelime dağarcığının yaşla birlikte kendiliğinden geliştiği",
+    "Kelime dağarcığının yaşla birlikte kendiliğinden geliştiği ve genişlediği",
     "Okuma alışkanlığının temelinin ailede ve erken yaşta atıldığı",
-    "Kitap okumanın yalnızca okulda kazanılabileceği",
+    "Kitap okumanın yalnızca okul yıllarında kazanılabileceği bir alışkanlık",
     "Çocukların televizyondan çok kitaba ilgi duyduğu"
    ],
    "answer": 1,
@@ -413,8 +413,8 @@
    "q": "Kitap okuma alışkanlığının temeli çocukluk çağında atılır. Evde okuyan yetişkinleri örnek alan çocuk, kitaba yabancılık çekmez. Erken yaşta kitapla buluşan çocukların söz varlığı da akranlarından ileride olur.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
     "Çocukların televizyondan çok kitaba ilgi duyduğu",
-    "Kitap okumanın yalnızca okulda kazanılabileceği",
-    "Kelime dağarcığının yaşla birlikte kendiliğinden geliştiği",
+    "Kitap okumanın yalnızca okul yıllarında kazanılabileceği bir alışkanlık",
+    "Kelime dağarcığının yaşla birlikte kendiliğinden geliştiği ve genişlediği",
     "Okuma alışkanlığının temelinin ailede ve erken yaşta atıldığı"
    ],
    "answer": 3,
@@ -474,8 +474,8 @@
    "choices": [
     "Toplumların değer yargılarını ve ruh hâlini yansıtan bir kaynak oluşuna",
     "Yalnızca ünlü sanatçıların hayatını inceleyen bir alan oluşuna",
-    "Eserlerin maddi değerini belirleyen bir ölçüt sunmasına",
-    "Teknik ayrıntılarla ilgilenen dar bir uzmanlık dalı olmasına"
+    "Eserlerin maddi değerini belirleyen bir ölçüt sunmasına ve fiyatları etkilemesine",
+    "Teknik ayrıntılarla ilgilenen ve yalnızca uzmanlara hitap eden dar bir dal olmasına"
    ],
    "answer": 0,
    "explanation": "Parça, bir dönemin resim, müzik ve edebiyatından o dönemin kaygı, umut ve değerlerinin okunabileceğini söyler. Vurgulanan yön, sanatın toplumun değerlerini ve ruh hâlini yansıtan bir kaynak olmasıdır. Maddi değer, teknik ayrıntı ve yalnızca ünlü sanatçıların hayatı parçada yer almaz."
@@ -485,9 +485,9 @@
    "q": "Sanat, toplumun aynasıdır derler. Bir dönemin resmine, müziğine, edebiyatına baktığımızda o dönemin kaygılarını, umutlarını ve değerlerini okuyabiliriz. Bu yüzden sanat tarihi, aynı zamanda bir toplum tarihi çalışmasıdır.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
     "Toplumların değer yargılarını ve ruh hâlini yansıtan bir kaynak oluşuna",
-    "Eserlerin maddi değerini belirleyen bir ölçüt sunmasına",
+    "Eserlerin maddi değerini belirleyen bir ölçüt sunmasına ve fiyatları etkilemesine",
     "Yalnızca ünlü sanatçıların hayatını inceleyen bir alan oluşuna",
-    "Teknik ayrıntılarla ilgilenen dar bir uzmanlık dalı olmasına"
+    "Teknik ayrıntılarla ilgilenen ve yalnızca uzmanlara hitap eden dar bir dal olmasına"
    ],
    "answer": 0,
    "explanation": "Parça, bir dönemin resim, müzik ve edebiyatından o dönemin kaygı, umut ve değerlerinin okunabileceğini söyler. Vurgulanan yön, sanatın toplumun değerlerini ve ruh hâlini yansıtan bir kaynak olmasıdır. Maddi değer, teknik ayrıntı ve yalnızca ünlü sanatçıların hayatı parçada yer almaz."
@@ -497,8 +497,8 @@
    "q": "Sanat eserleri, üretildikleri çağın ruhunu taşır. Dönemin tablolarına, şarkılarına, romanlarına bakanlar; o günün insanının derdini, hayalini ve dünya görüşünü anlar. Sanat tarihi bu yönüyle toplum tarihinden ayrı düşünülemez.\nBu parçada sanat tarihinin hangi yönüne dikkat çekilmektedir?",
    "choices": [
     "Toplumların değer yargılarını ve ruh hâlini yansıtan bir kaynak oluşuna",
-    "Teknik ayrıntılarla ilgilenen dar bir uzmanlık dalı olmasına",
-    "Eserlerin maddi değerini belirleyen bir ölçüt sunmasına",
+    "Teknik ayrıntılarla ilgilenen ve yalnızca uzmanlara hitap eden dar bir dal olmasına",
+    "Eserlerin maddi değerini belirleyen bir ölçüt sunmasına ve fiyatları etkilemesine",
     "Yalnızca ünlü sanatçıların hayatını inceleyen bir alan oluşuna"
    ],
    "answer": 0,
@@ -510,8 +510,8 @@
    "choices": [
     "Toplumların değer yargılarını ve ruh hâlini yansıtan bir kaynak oluşuna",
     "Yalnızca ünlü sanatçıların hayatını inceleyen bir alan oluşuna",
-    "Teknik ayrıntılarla ilgilenen dar bir uzmanlık dalı olmasına",
-    "Eserlerin maddi değerini belirleyen bir ölçüt sunmasına"
+    "Teknik ayrıntılarla ilgilenen ve yalnızca uzmanlara hitap eden dar bir dal olmasına",
+    "Eserlerin maddi değerini belirleyen bir ölçüt sunmasına ve fiyatları etkilemesine"
    ],
    "answer": 0,
    "explanation": "Parça, bir dönemin resim, müzik ve edebiyatından o dönemin kaygı, umut ve değerlerinin okunabileceğini söyler. Vurgulanan yön, sanatın toplumun değerlerini ve ruh hâlini yansıtan bir kaynak olmasıdır. Maddi değer, teknik ayrıntı ve yalnızca ünlü sanatçıların hayatı parçada yer almaz."
@@ -520,8 +520,8 @@
    "id": "paragraf-044",
    "q": "Uyku, öğrenmenin görünmez ortağıdır. Gün içinde öğrenilen bilgiler, uyku sırasında beynin bellek süzgecinden geçerek kalıcı hâle gelir. Sınav öncesi uykudan keserek çalışmak, çoğu zaman öğrenmeyi güçlendirmek yerine zayıflatır.\nBu parçada uykunun hangi işlevi üzerinde durulmaktadır?",
    "choices": [
-    "Gün boyu yorulan kasların dinlenmesine olanak vermesi",
-    "Bağışıklık sistemini hastalıklara karşı güçlendirmesi",
+    "Gün boyu yorulan kasların dinlenmesine ve onarılmasına olanak vermesi",
+    "Bağışıklık sistemini hastalıklara karşı güçlendirmesi ve direnç kazandırması",
     "Rüya görme yoluyla hayal gücünü geliştirmesi",
     "Öğrenilen bilgilerin kalıcı belleğe yerleşmesini sağlaması"
    ],
@@ -544,9 +544,9 @@
    "id": "paragraf-046",
    "q": "Öğrenme ile uyku arasında sıkı bir bağ vardır. Beyin, gündüz edinilen bilgiyi uykuda işler ve kalıcı belleğe taşır. Bu yüzden sınav arifesinde uykusuz kalmak, sanılanın aksine öğrenmeye yarar sağlamaz, zarar verir.\nBu parçada uykunun hangi işlevi üzerinde durulmaktadır?",
    "choices": [
-    "Gün boyu yorulan kasların dinlenmesine olanak vermesi",
+    "Gün boyu yorulan kasların dinlenmesine ve onarılmasına olanak vermesi",
     "Rüya görme yoluyla hayal gücünü geliştirmesi",
-    "Bağışıklık sistemini hastalıklara karşı güçlendirmesi",
+    "Bağışıklık sistemini hastalıklara karşı güçlendirmesi ve direnç kazandırması",
     "Öğrenilen bilgilerin kalıcı belleğe yerleşmesini sağlaması"
    ],
    "answer": 3,
@@ -556,8 +556,8 @@
    "id": "paragraf-047",
    "q": "Öğrenme ile uyku arasında sıkı bir bağ vardır. Beyin, gündüz edinilen bilgiyi uykuda işler ve kalıcı belleğe taşır. Bu yüzden sınav arifesinde uykusuz kalmak, sanılanın aksine öğrenmeye yarar sağlamaz, zarar verir.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
-    "Gün boyu yorulan kasların dinlenmesine olanak vermesi",
-    "Bağışıklık sistemini hastalıklara karşı güçlendirmesi",
+    "Gün boyu yorulan kasların dinlenmesine ve onarılmasına olanak vermesi",
+    "Bağışıklık sistemini hastalıklara karşı güçlendirmesi ve direnç kazandırması",
     "Öğrenilen bilgilerin kalıcı belleğe yerleşmesini sağlaması",
     "Rüya görme yoluyla hayal gücünü geliştirmesi"
    ],
@@ -628,8 +628,8 @@
    "id": "paragraf-053",
    "q": "Gıda israfı, yalnızca ekonomik değil ahlaki bir sorundur. Her yıl milyonlarca ton yiyecek çöpe giderken, dünyanın birçok bölgesinde insanlar yetersiz besleniyor. Bilinçli alışveriş ve porsiyon planlaması, israfı azaltmanın ilk adımıdır.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
-    "Restoranlarda büyük porsiyonların yasaklanması",
-    "Gıda fiyatlarının devlet eliyle düşürülmesi",
+    "Restoranlarda büyük porsiyonların yasaklanması ve menülerin küçültülmesi",
+    "Gıda fiyatlarının devlet eliyle düşürülmesi ve denetlenmesi",
     "İthal gıdalara ek gümrük vergisi konulması",
     "Bilinçli alışveriş yapmak ve porsiyonları planlamak"
    ],
@@ -642,8 +642,8 @@
    "choices": [
     "Bilinçli alışveriş yapmak ve porsiyonları planlamak",
     "İthal gıdalara ek gümrük vergisi konulması",
-    "Restoranlarda büyük porsiyonların yasaklanması",
-    "Gıda fiyatlarının devlet eliyle düşürülmesi"
+    "Restoranlarda büyük porsiyonların yasaklanması ve menülerin küçültülmesi",
+    "Gıda fiyatlarının devlet eliyle düşürülmesi ve denetlenmesi"
    ],
    "answer": 0,
    "explanation": "Parça israfı azaltmanın 'ilk adımı' olarak bilinçli alışveriş ve porsiyon planlamasını gösterir. Gümrük vergisi, fiyat düşürme ve porsiyon yasağı parçada önerilmez; bunlar bireysel adımı değil dışarıdan yeni müdahaleleri anlatır."
@@ -652,8 +652,8 @@
    "id": "paragraf-055",
    "q": "Yiyecek israfı sadece para kaybı değil, vicdani bir meseledir. Tonlarca gıda atılırken yeryüzünde açlık çeken milyonlarca insan vardır. İhtiyaç kadar alışveriş yapmak ve porsiyonları ayarlamak, israfa karşı ilk önlemdir.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
-    "Restoranlarda büyük porsiyonların yasaklanması",
-    "Gıda fiyatlarının devlet eliyle düşürülmesi",
+    "Restoranlarda büyük porsiyonların yasaklanması ve menülerin küçültülmesi",
+    "Gıda fiyatlarının devlet eliyle düşürülmesi ve denetlenmesi",
     "İthal gıdalara ek gümrük vergisi konulması",
     "Bilinçli alışveriş yapmak ve porsiyonları planlamak"
    ],
@@ -714,8 +714,8 @@
    "choices": [
     "Yalnızca büyük şehirlerde açılmış olması",
     "Mezunlarının kendi köylerinde öğretmenlik yaparak eğitimi yayması",
-    "Sadece tarım derslerine yer vermesi",
-    "Yabancı uzmanlar tarafından yönetilmesi"
+    "Sadece tarım derslerine ve köylerde uygulamalı çiftçilik eğitimine yer vermesi",
+    "Yabancı uzmanlar tarafından yönetilmesi ve denetlenmesi"
    ],
    "answer": 1,
    "explanation": "Parça, köy enstitülerinde yetişen öğretmenlerin kendi köylerine dönerek eğitimi yaygınlaştırdığını söyler. Öne çıkan özellik budur. Enstitüler büyük şehirlerde değil köylerde kurulmuştur; çocuklar hem okumuş hem üretmiştir, yani yalnızca tarım dersi söz konusu değildir; yabancı yönetimden bahsedilmez."
@@ -736,9 +736,9 @@
    "id": "paragraf-062",
    "q": "Köy enstitüleri, erken Cumhuriyet döneminin en özgün eğitim projelerindendi. Köylü çocuklar bu okullarda hem öğrenim gördü hem iş başında öğrendi. Mezunlar köylerine öğretmen olarak dönüp eğitim seferberliğini büyüttü.\nBu parçada köy enstitülerinin hangi özelliği öne çıkarılmaktadır?",
    "choices": [
-    "Sadece tarım derslerine yer vermesi",
+    "Sadece tarım derslerine ve köylerde uygulamalı çiftçilik eğitimine yer vermesi",
     "Mezunlarının kendi köylerinde öğretmenlik yaparak eğitimi yayması",
-    "Yabancı uzmanlar tarafından yönetilmesi",
+    "Yabancı uzmanlar tarafından yönetilmesi ve denetlenmesi",
     "Yalnızca büyük şehirlerde açılmış olması"
    ],
    "answer": 1,
@@ -749,9 +749,9 @@
    "q": "Köy enstitüleri, erken Cumhuriyet döneminin en özgün eğitim projelerindendi. Köylü çocuklar bu okullarda hem öğrenim gördü hem iş başında öğrendi. Mezunlar köylerine öğretmen olarak dönüp eğitim seferberliğini büyüttü.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
     "Yalnızca büyük şehirlerde açılmış olması",
-    "Yabancı uzmanlar tarafından yönetilmesi",
+    "Yabancı uzmanlar tarafından yönetilmesi ve denetlenmesi",
     "Mezunlarının kendi köylerinde öğretmenlik yaparak eğitimi yayması",
-    "Sadece tarım derslerine yer vermesi"
+    "Sadece tarım derslerine ve köylerde uygulamalı çiftçilik eğitimine yer vermesi"
    ],
    "answer": 2,
    "explanation": "Parça, köy enstitülerinde yetişen öğretmenlerin kendi köylerine dönerek eğitimi yaygınlaştırdığını söyler. Öne çıkan özellik budur. Enstitüler büyük şehirlerde değil köylerde kurulmuştur; çocuklar hem okumuş hem üretmiştir, yani yalnızca tarım dersi söz konusu değildir; yabancı yönetimden bahsedilmez."
@@ -761,8 +761,8 @@
    "q": "İklim değişikliği artık uzak bir tehdit değil, günlük hayatın parçası. Kurak geçen kışlar, ani sel baskınları ve mevsim kaymaları sıradan haberler hâline geldi. Bireysel önlemler önemli olsa da çözüm, uluslararası iş birliğinden geçiyor.\nBu parçanın ana düşüncesi nedir?",
    "choices": [
     "İklim değişikliğinin etkilerinin yaşandığı ve çözümün uluslararası iş birliği gerektirdiği",
-    "Hava olaylarının geçmişte daha düzenli seyrettiği",
-    "Bireysel önlemlerin iklim sorununu tek başına çözebileceği",
+    "Hava olaylarının geçmişte bugünküne göre çok daha düzenli seyrettiği ve mevsimlerin şaşmadığı",
+    "Bireysel önlemlerin iklim sorununu tek başına çözebileceği, uluslararası iş birliğine gerek olmadığı",
     "İklim değişikliğinin yalnızca kutup bölgelerini ilgilendirdiği"
    ],
    "answer": 0,
@@ -773,9 +773,9 @@
    "q": "İklim değişikliği artık uzak bir tehdit değil, günlük hayatın parçası. Kurak geçen kışlar, ani sel baskınları ve mevsim kaymaları sıradan haberler hâline geldi. Bireysel önlemler önemli olsa da çözüm, uluslararası iş birliğinden geçiyor.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
     "İklim değişikliğinin etkilerinin yaşandığı ve çözümün uluslararası iş birliği gerektirdiği",
-    "İklim değişikliğinin yalnızca kutup bölgelerini ilgilendirdiği",
-    "Hava olaylarının geçmişte daha düzenli seyrettiği",
-    "Bireysel önlemlerin iklim sorununu tek başına çözebileceği"
+    "İklim değişikliğinin yalnızca kutup bölgelerini ve buzulları ilgilendiren uzak bir sorun olduğu",
+    "Hava olaylarının geçmişte bugünküne göre çok daha düzenli seyrettiği ve mevsimlerin şaşmadığı",
+    "Bireysel önlemlerin iklim sorununu tek başına çözebileceği, iş birliğine gerek olmadığı"
    ],
    "answer": 0,
    "explanation": "Parça kuraklık, sel ve mevsim kaymalarını örnek vererek etkilerin artık günlük hayatta yaşandığını söyler, sonunda ise çözümün uluslararası iş birliğinden geçtiğini belirtir. İki yargıyı birlikte taşıyan seçenek budur. 'Bireysel önlemler tek başına yeter' parçayla çelişir, 'yalnızca kutuplar' parçada yoktur."
@@ -810,8 +810,8 @@
    "choices": [
     "İmza günlerinin tamamen kaldırılmasından",
     "Ticari yönün ağır basmasıyla kitapla sakin ilgilenme imkânının azalmasından",
-    "Fuarlara katılan yayınevi sayısının her yıl düşmesinden",
-    "Fuarların küçük şehirlere hiç uğramamasından"
+    "Fuarlara katılan yayınevi sayısının her yıl düşmesi ve küçük yayınevlerinin çekilmesinden",
+    "Fuarların küçük şehirlere ve taşraya hiç uğramamasından"
    ],
    "answer": 1,
    "explanation": "Parça, fuarlarda imza günü kuyruklarının öne çıkıp kitapla baş başa kalınan sakin köşelerin azaldığını söyler ve ticaret ile kültür dengesine dikkat çeker. Yakınılan değişim, ticari yönün ağır basmasıdır. İmza günlerinin kaldırılması, yayınevi sayısı ya da küçük şehirler parçada konu değildir."
@@ -821,8 +821,8 @@
    "q": "Kitap fuarları, yayıncılarla okuru buluşturan en geniş platformlardır. Ancak son yıllarda fuarlarda imza günü kuyrukları öne çıkarken, kitapla baş başa kalınan sakin köşeler azaldı. Fuarcılığın ruhu, ticaret ile kültür arasındaki dengede gizlidir.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
     "İmza günlerinin tamamen kaldırılmasından",
-    "Fuarların küçük şehirlere hiç uğramamasından",
-    "Fuarlara katılan yayınevi sayısının her yıl düşmesinden",
+    "Fuarların küçük şehirlere ve taşraya hiç uğramamasından",
+    "Fuarlara katılan yayınevi sayısının her yıl düşmesi ve küçük yayınevlerinin çekilmesinden",
     "Ticari yönün ağır basmasıyla kitapla sakin ilgilenme imkânının azalmasından"
    ],
    "answer": 3,
@@ -845,9 +845,9 @@
    "q": "Kitap fuarları yayınevi ile okuyucuyu aynı çatı altında toplar. Ne var ki son dönemde imza kuyrukları ve kampanyalar ön plana geçti; kitabı inceleyerek seçme imkânı daraldı. Fuarın özü, satış ile kültürel buluşma arasındaki uyumdadır.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
     "Ticari yönün ağır basmasıyla kitapla sakin ilgilenme imkânının azalmasından",
-    "Fuarların küçük şehirlere hiç uğramamasından",
+    "Fuarların küçük şehirlere ve taşraya hiç uğramamasından",
     "İmza günlerinin tamamen kaldırılmasından",
-    "Fuarlara katılan yayınevi sayısının her yıl düşmesinden"
+    "Fuarlara katılan yayınevi sayısının her yıl düşmesi ve küçük yayınevlerinin çekilmesinden"
    ],
    "answer": 0,
    "explanation": "Parça, fuarlarda imza günü kuyruklarının öne çıkıp kitapla baş başa kalınan sakin köşelerin azaldığını söyler ve ticaret ile kültür dengesine dikkat çeker. Yakınılan değişim, ticari yönün ağır basmasıdır. İmza günlerinin kaldırılması, yayınevi sayısı ya da küçük şehirler parçada konu değildir."
@@ -858,8 +858,8 @@
    "choices": [
     "Dil, düşüncenin biçimini ve sınırlarını belirleyen bir kalıptır.",
     "Kavramlar, dil olmadan da eksiksiz anlaşılabilir.",
-    "Düşünce, dilden tamamen bağımsız gelişen bir süreçtir.",
-    "Dil, yalnızca gündelik iletişimi düzenleyen bir araçtır."
+    "Düşünce, dilden tamamen bağımsız gelişen ve dilin sınırlamadığı bir süreçtir.",
+    "Dil, yalnızca gündelik iletişimi düzenleyen ve düşünceyi etkilemeyen bir araçtır."
    ],
    "answer": 0,
    "explanation": "Parça dili 'düşünme biçimi' olarak tanımlar ve adlandıramadığı kavramı düşünmekte zorlanan topluluğu örnek verir; yani dil düşüncenin biçimini ve sınırlarını belirler. 'Dilden bağımsız düşünce', 'dil olmadan da anlaşılır kavramlar' ve 'yalnızca iletişim aracı' yargıları parçanın ilk cümlesiyle çelişir."
@@ -869,8 +869,8 @@
    "q": "Dil, yalnızca iletişim aracı değil, düşünme biçimidir. Bir kavramı adlandıramayan topluluk, onu düşünmekte de zorlanır. Bu yüzden yeni kavramlara karşılık bulma çabası, dilin değil düşüncenin sınırlarını genişletir.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
     "Dil, düşüncenin biçimini ve sınırlarını belirleyen bir kalıptır.",
-    "Düşünce, dilden tamamen bağımsız gelişen bir süreçtir.",
-    "Dil, yalnızca gündelik iletişimi düzenleyen bir araçtır.",
+    "Düşünce, dilden tamamen bağımsız gelişen ve dilin sınırlamadığı bir süreçtir.",
+    "Dil, yalnızca gündelik iletişimi düzenleyen ve düşünceyi etkilemeyen bir araçtır.",
     "Kavramlar, dil olmadan da eksiksiz anlaşılabilir."
    ],
    "answer": 0,
@@ -892,9 +892,9 @@
    "id": "paragraf-075",
    "q": "Dil sadece haberleşme vasıtası sayılamaz; düşüncemizin kalıbıdır. Adını koyamadığımız kavramı zihnimizde netleştirmekte güçlük çekeriz. Yeni kavramlara karşılık üretmek, aslında düşünce dünyamızın ufkunu açar.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
-    "Dil, yalnızca gündelik iletişimi düzenleyen bir araçtır.",
+    "Dil, yalnızca gündelik iletişimi düzenleyen ve düşünceyi etkilemeyen bir araçtır.",
     "Kavramlar, dil olmadan da eksiksiz anlaşılabilir.",
-    "Düşünce, dilden tamamen bağımsız gelişen bir süreçtir.",
+    "Düşünce, dilden tamamen bağımsız gelişen ve dilin sınırlamadığı bir süreçtir.",
     "Dil, düşüncenin biçimini ve sınırlarını belirleyen bir kalıptır."
    ],
    "answer": 3,
@@ -905,8 +905,8 @@
    "q": "Yerel yönetimlerin en görünmez hizmeti altyapıdır. Yollar, su şebekeleri ve kanalizasyonlar sorunsuz çalıştığında kimse fark etmez; ancak küçük bir arıza, hayatı bir anda durdurur. Bu yüzden altyapı yatırımı, gösterişsiz ama hayatidir.\nBu parçada altyapı hizmetlerinin hangi yönü vurgulanmaktadır?",
    "choices": [
     "Kentlerin en pahalı yatırım kalemi oluşu",
-    "Görünür projelerden daha kolay tamamlanması",
-    "Yalnızca yeni yerleşim yerlerinde gerekli oluşu",
+    "Görünür projelerden daha kolay ve çok daha hızlı tamamlanabilmesi",
+    "Yalnızca yeni yerleşim yerlerinde ve sitelerde gerekli oluşu",
     "Ancak aksadığında fark edilen, buna karşılık vazgeçilmez niteliği"
    ],
    "answer": 3,
@@ -916,9 +916,9 @@
    "id": "paragraf-077",
    "q": "Yerel yönetimlerin en görünmez hizmeti altyapıdır. Yollar, su şebekeleri ve kanalizasyonlar sorunsuz çalıştığında kimse fark etmez; ancak küçük bir arıza, hayatı bir anda durdurur. Bu yüzden altyapı yatırımı, gösterişsiz ama hayatidir.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
-    "Görünür projelerden daha kolay tamamlanması",
+    "Görünür projelerden daha kolay ve çok daha hızlı tamamlanabilmesi",
     "Ancak aksadığında fark edilen, buna karşılık vazgeçilmez niteliği",
-    "Yalnızca yeni yerleşim yerlerinde gerekli oluşu",
+    "Yalnızca yeni yerleşim yerlerinde ve sitelerde gerekli oluşu",
     "Kentlerin en pahalı yatırım kalemi oluşu"
    ],
    "answer": 1,
@@ -928,8 +928,8 @@
    "id": "paragraf-078",
    "q": "Altyapı, belediyeciliğin en az fark edilen hizmetidir. Yol, su ve kanalizasyon düzgün işlediğinde varlığı hissedilmez; ufak bir aksaklık ise kenti felç eder. Altyapı yatırımı bu nedenle şatafatsız fakat yaşamsaldır.\nBu parçada altyapı hizmetlerinin hangi yönü vurgulanmaktadır?",
    "choices": [
-    "Görünür projelerden daha kolay tamamlanması",
-    "Yalnızca yeni yerleşim yerlerinde gerekli oluşu",
+    "Görünür projelerden daha kolay ve çok daha hızlı tamamlanabilmesi",
+    "Yalnızca yeni yerleşim yerlerinde ve sitelerde gerekli oluşu",
     "Kentlerin en pahalı yatırım kalemi oluşu",
     "Ancak aksadığında fark edilen, buna karşılık vazgeçilmez niteliği"
    ],
@@ -941,8 +941,8 @@
    "q": "Altyapı, belediyeciliğin en az fark edilen hizmetidir. Yol, su ve kanalizasyon düzgün işlediğinde varlığı hissedilmez; ufak bir aksaklık ise kenti felç eder. Altyapı yatırımı bu nedenle şatafatsız fakat yaşamsaldır.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
     "Ancak aksadığında fark edilen, buna karşılık vazgeçilmez niteliği",
-    "Yalnızca yeni yerleşim yerlerinde gerekli oluşu",
-    "Görünür projelerden daha kolay tamamlanması",
+    "Yalnızca yeni yerleşim yerlerinde ve sitelerde gerekli oluşu",
+    "Görünür projelerden daha kolay ve çok daha hızlı tamamlanabilmesi",
     "Kentlerin en pahalı yatırım kalemi oluşu"
    ],
    "answer": 0,
@@ -1000,8 +1000,8 @@
    "id": "paragraf-084",
    "q": "Ağız ve diş sağlığı, genel sağlığın ayrılmaz parçasıdır. Diş eti iltihaplarının kalp damar hastalıklarıyla ilişkisi bilimsel çalışmalarla ortaya konmuştur. Düzenli diş fırçalama ve yılda iki kez hekim kontrolü, birçok sorunu başlamadan önler.\nBu parçada hangi ilişkiye dikkat çekilmektedir?",
    "choices": [
-    "Ağız kokusu ile sindirim sistemi arasındaki bağlantıya",
-    "Diş fırçası seçimi ile diş beyazlığı arasındaki bağlantıya",
+    "Ağız kokusu ile sindirim sistemi arasındaki bağlantıya ve mide rahatsızlıklarına",
+    "Diş fırçası seçimi ile diş beyazlığı arasındaki bağlantıya ve estetik kaygılara",
     "Diş eti iltihapları ile kalp damar hastalıkları arasındaki bağlantıya",
     "Şeker tüketimi ile göz sağlığı arasındaki bağlantıya"
    ],
@@ -1037,8 +1037,8 @@
    "q": "Ağız sağlığı, beden sağlığından ayrı düşünülemez. Diş eti iltihabı ile kalp damar rahatsızlıkları arasındaki bağlantı araştırmalarla kanıtlanmıştır. Günde iki kez fırçalama ve düzenli kontrol, pek çok hastalığı erkenden engeller.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
     "Şeker tüketimi ile göz sağlığı arasındaki bağlantıya",
-    "Diş fırçası seçimi ile diş beyazlığı arasındaki bağlantıya",
-    "Ağız kokusu ile sindirim sistemi arasındaki bağlantıya",
+    "Diş fırçası seçimi ile diş beyazlığı arasındaki bağlantıya ve estetik kaygılara",
+    "Ağız kokusu ile sindirim sistemi arasındaki bağlantıya ve mide rahatsızlıklarına",
     "Diş eti iltihapları ile kalp damar hastalıkları arasındaki bağlantıya"
    ],
    "answer": 3,
@@ -1049,8 +1049,8 @@
    "q": "Tarihî eser kaçakçılığı, kültürel hafızanın yok edilmesidir. Bir heykelcik yerinden söküldüğünde, onu anlamlı kılan bağlam da kaybolur. Eserin bulunduğu toprak, en az eserin kendisi kadar bilgi taşır.\nBu parçada kaçakçılığın asıl zararı ne olarak gösterilmektedir?",
    "choices": [
     "Turist sayısının azalması",
-    "Eserlerin yurt dışında daha pahalıya satılması",
-    "Müzelerin gelir kaybetmesi",
+    "Eserlerin yurt dışında daha pahalıya satılması ve kaçakçılığın artması",
+    "Müzelerin gelir kaybetmesi ve ziyaretçi sayısının azalması",
     "Eserin bağlamından koparılarak taşıdığı bilginin yok edilmesi"
    ],
    "answer": 3,
@@ -1061,9 +1061,9 @@
    "q": "Tarihî eser kaçakçılığı, kültürel hafızanın yok edilmesidir. Bir heykelcik yerinden söküldüğünde, onu anlamlı kılan bağlam da kaybolur. Eserin bulunduğu toprak, en az eserin kendisi kadar bilgi taşır.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
     "Eserin bağlamından koparılarak taşıdığı bilginin yok edilmesi",
-    "Müzelerin gelir kaybetmesi",
+    "Müzelerin gelir kaybetmesi ve ziyaretçi sayısının azalması",
     "Turist sayısının azalması",
-    "Eserlerin yurt dışında daha pahalıya satılması"
+    "Eserlerin yurt dışında daha pahalıya satılması ve kaçakçılığın artması"
    ],
    "answer": 0,
    "explanation": "Parça kaçakçılığı 'kültürel hafızanın yok edilmesi' olarak tanımlar: eser yerinden sökülünce onu anlamlı kılan bağlam kaybolur. Asıl zarar bu bilgi kaybıdır. Turist sayısı, yurt dışı fiyatı ve müze geliri parçada geçmez."
@@ -1073,8 +1073,8 @@
    "q": "Tarihî eser kaçakçılığı yalnızca bir hırsızlık değil, kültürel belleğin silinmesidir. Eser, çıkarıldığı yerden koparıldığında hikâyesini anlatan çevre bilgisi de yiter. Bir buluntu için bulunduğu katman, kendisi kadar değerlidir.\nBu parçada kaçakçılığın asıl zararı ne olarak gösterilmektedir?",
    "choices": [
     "Eserin bağlamından koparılarak taşıdığı bilginin yok edilmesi",
-    "Müzelerin gelir kaybetmesi",
-    "Eserlerin yurt dışında daha pahalıya satılması",
+    "Müzelerin gelir kaybetmesi ve ziyaretçi sayısının azalması",
+    "Eserlerin yurt dışında daha pahalıya satılması ve kaçakçılığın artması",
     "Turist sayısının azalması"
    ],
    "answer": 0,
@@ -1085,8 +1085,8 @@
    "q": "Tarihî eser kaçakçılığı yalnızca bir hırsızlık değil, kültürel belleğin silinmesidir. Eser, çıkarıldığı yerden koparıldığında hikâyesini anlatan çevre bilgisi de yiter. Bir buluntu için bulunduğu katman, kendisi kadar değerlidir.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
     "Eserin bağlamından koparılarak taşıdığı bilginin yok edilmesi",
-    "Müzelerin gelir kaybetmesi",
-    "Eserlerin yurt dışında daha pahalıya satılması",
+    "Müzelerin gelir kaybetmesi ve ziyaretçi sayısının azalması",
+    "Eserlerin yurt dışında daha pahalıya satılması ve kaçakçılığın artması",
     "Turist sayısının azalması"
    ],
    "answer": 0,
@@ -1120,9 +1120,9 @@
    "id": "paragraf-094",
    "q": "Çocukluk çağında yapılan sporun faydası kas gelişimiyle sınırlı değildir. Takım sporları paylaşmayı, ferdi sporlar iradeyi besler. Yenilgiyle küçük yaşta tanışmak, ileride karşılaşılacak zorluklara karşı direnç oluşturur.\nBu parçada sporun çocuklara hangi katkısı öne çıkarılmaktadır?",
    "choices": [
-    "Boy uzamasını hızlandırması",
+    "Boy uzamasını hızlandırması ve çocuğun fiziksel gelişimini desteklemesi",
     "Profesyonel sporcu olma şansını artırması",
-    "Okul başarısını doğrudan yükseltmesi",
+    "Okul başarısını doğrudan yükseltmesi ve notları artırması",
     "İş birliği, öz disiplin ve yenilgiyle baş etme becerisi kazandırması"
    ],
    "answer": 3,
@@ -1132,10 +1132,10 @@
    "id": "paragraf-095",
    "q": "Çocukluk çağında yapılan sporun faydası kas gelişimiyle sınırlı değildir. Takım sporları paylaşmayı, ferdi sporlar iradeyi besler. Yenilgiyle küçük yaşta tanışmak, ileride karşılaşılacak zorluklara karşı direnç oluşturur.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
-    "Boy uzamasını hızlandırması",
+    "Boy uzamasını hızlandırması ve çocuğun fiziksel gelişimini desteklemesi",
     "İş birliği, öz disiplin ve yenilgiyle baş etme becerisi kazandırması",
     "Profesyonel sporcu olma şansını artırması",
-    "Okul başarısını doğrudan yükseltmesi"
+    "Okul başarısını doğrudan yükseltmesi ve notları artırması"
    ],
    "answer": 1,
    "explanation": "Parça sporun karakteri geliştirdiğini söyler ve üç katkı sayar: takım oyunlarında iş birliği, bireysel dallarda öz disiplin, kaybetmeyi tatmaktan gelen dayanıklılık. Okul başarısı, profesyonellik ve boy uzaması parçada yer almaz."
@@ -1158,8 +1158,8 @@
    "choices": [
     "Yazılım hatalarını firmaya bildirme",
     "Üretilen içeriği doğruluğu ve yanlılığı açısından sorgulama",
-    "Sisteme daha fazla veri yükleyerek onu eğitme",
-    "Teknolojiyi mümkün olduğunca az kullanma"
+    "Sisteme daha fazla veri yükleyerek onu kendi kendine eğitme",
+    "Teknolojiyi mümkün olduğunca az kullanma ve uzak durma"
    ],
    "answer": 1,
    "explanation": "Parça, araçların çıktısının beslendikleri veriler kadar tarafsız olabileceğini söyler ve kullanıcıya düşen görevi verir: çıktıyı sorgulamadan benimsememek. Hata bildirmek, veri yüklemek ya da teknolojiden uzak durmak parçada önerilmez."
@@ -1168,8 +1168,8 @@
    "id": "paragraf-098",
    "q": "Yapay zekâ uygulamaları çeviri, tasarım ve metin işlerinde büyük kolaylık sağlıyor. Fakat bu sistemlerin ürettikleri, eğitildikleri verilerin sınırlarını ve yanlılıklarını taşır. Kullanıcının görevi, sonucu eleştirel süzgeçten geçirmektir.\nBu parçada yapay zekâ kullanıcısına hangi sorumluluk yüklenmektedir?",
    "choices": [
-    "Teknolojiyi mümkün olduğunca az kullanma",
-    "Sisteme daha fazla veri yükleyerek onu eğitme",
+    "Teknolojiyi mümkün olduğunca az kullanma ve uzak durma",
+    "Sisteme daha fazla veri yükleyerek onu kendi kendine eğitme",
     "Üretilen içeriği doğruluğu ve yanlılığı açısından sorgulama",
     "Yazılım hatalarını firmaya bildirme"
    ],
@@ -1181,8 +1181,8 @@
    "q": "Yapay zekâ uygulamaları çeviri, tasarım ve metin işlerinde büyük kolaylık sağlıyor. Fakat bu sistemlerin ürettikleri, eğitildikleri verilerin sınırlarını ve yanlılıklarını taşır. Kullanıcının görevi, sonucu eleştirel süzgeçten geçirmektir.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
     "Yazılım hatalarını firmaya bildirme",
-    "Sisteme daha fazla veri yükleyerek onu eğitme",
-    "Teknolojiyi mümkün olduğunca az kullanma",
+    "Sisteme daha fazla veri yükleyerek onu kendi kendine eğitme",
+    "Teknolojiyi mümkün olduğunca az kullanma ve uzak durma",
     "Üretilen içeriği doğruluğu ve yanlılığı açısından sorgulama"
    ],
    "answer": 3,
@@ -1192,8 +1192,8 @@
    "id": "paragraf-100",
    "q": "Anadolu'da halı dokumacılığı, yüzyıllardır süren bir hafıza işidir. Her motif, bir dileğin ya da bir haberin simgesidir. Genç kuşakların ilgisizliğiyle bu zanaat gerilerken, kooperatifler kadın dokumacılara yeni pazarlar açıyor.\nBu parçada halı motiflerinin hangi özelliği belirtilmektedir?",
    "choices": [
-    "Yalnızca süsleme amacıyla kullanılmaları",
-    "Bütün bölgelerde aynı biçimde dokunmaları",
+    "Yalnızca süsleme amacıyla kullanılmaları ve hediye edilmeleri",
+    "Bütün bölgelerde aynı biçimde dokunmaları ve aynı deseni vermeleri",
     "Modern makinelerle üretilmeleri",
     "Dilek ve haberleri simgeleyen bir anlam taşımaları"
    ],
@@ -1205,9 +1205,9 @@
    "q": "Anadolu'da halı dokumacılığı, yüzyıllardır süren bir hafıza işidir. Her motif, bir dileğin ya da bir haberin simgesidir. Genç kuşakların ilgisizliğiyle bu zanaat gerilerken, kooperatifler kadın dokumacılara yeni pazarlar açıyor.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
     "Modern makinelerle üretilmeleri",
-    "Bütün bölgelerde aynı biçimde dokunmaları",
+    "Bütün bölgelerde aynı biçimde dokunmaları ve aynı deseni vermeleri",
     "Dilek ve haberleri simgeleyen bir anlam taşımaları",
-    "Yalnızca süsleme amacıyla kullanılmaları"
+    "Yalnızca süsleme amacıyla kullanılmaları ve hediye edilmeleri"
    ],
    "answer": 2,
    "explanation": "Parça 'her motif bir dileğin ya da bir haberin simgesidir' der. Motiflerin özelliği bu simgesel anlamdır. Yalnızca süs olmaları, her yerde aynı dokunmaları ya da makineyle üretilmeleri parçada söylenmez."
@@ -1228,8 +1228,8 @@
    "id": "paragraf-103",
    "q": "Halı dokumak Anadolu'da asırlık bir anlatım geleneğidir. Motiflerin her biri bir temenniyi ya da bir mesajı simgeler. Gençlerin yüz çevirmesiyle zanaat kan kaybederken, kadın kooperatifleri dokuyuculara yeni satış kapıları aralıyor.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
-    "Bütün bölgelerde aynı biçimde dokunmaları",
-    "Yalnızca süsleme amacıyla kullanılmaları",
+    "Bütün bölgelerde aynı biçimde dokunmaları ve aynı deseni vermeleri",
+    "Yalnızca süsleme amacıyla kullanılmaları ve hediye edilmeleri",
     "Dilek ve haberleri simgeleyen bir anlam taşımaları",
     "Modern makinelerle üretilmeleri"
    ],
@@ -1312,9 +1312,9 @@
    "id": "paragraf-110",
    "q": "Denizlerdeki kirliliğin sinsi boyutu mikroplastiklerdedir. Milimetreden küçük bu tanecikler, su canlıları yoluyla nihayet insan vücuduna geçiyor. Okyanus sağlığını korumanın ilk koşulu, plastik kullanımını kısmaktır.\nBu parçaya göre mikroplastikler insana nasıl ulaşmaktadır?",
    "choices": [
-    "Deniz suyunun buharlaşıp yağmura karışmasıyla",
+    "Deniz suyunun buharlaşıp yağmura karışması ve yeniden toprağa dönmesiyle",
     "Plaj kumuna temas ederek",
-    "Deniz taşımacılığındaki kazalarla",
+    "Deniz taşımacılığındaki kazalar ve tanker sızıntılarıyla",
     "Deniz canlıları aracılığıyla besin zincirinden geçerek"
    ],
    "answer": 3,
@@ -1337,9 +1337,9 @@
    "q": "Nüfusunun yaşlanması, gelişmiş ekonomilerin ortak sorunudur. Çalışan başına düşen emekli sayısı arttıkça sosyal güvenlik sistemi zorlanır. Bu tablo, ülkeleri hem aile desteklerini hem de üretkenlik yatırımlarını gözden geçirmeye zorluyor.\nBu parçada yaşlanan nüfusun hangi sonucuna değinilmektedir?",
    "choices": [
     "Sosyal güvenlik sisteminin çalışan-emekli dengesinin bozulmasına",
-    "Gençlerin yurt dışına göç etmesine",
-    "Konut fiyatlarının hızla düşmesine",
-    "Ortalama yaşam süresinin kısalmasına"
+    "Gençlerin daha iyi yaşam koşulları için yurt dışına göç etmesine",
+    "Konut fiyatlarının kısa sürede hızla düşmesine ve satışların durmasına",
+    "Ortalama yaşam süresinin belirgin biçimde kısalarak azalmasına"
    ],
    "answer": 0,
    "explanation": "Parça, çalışan başına düşen emekli sayısı arttıkça sosyal güvenlik sisteminin zorlandığını söyler. Değinilen sonuç çalışan-emekli dengesinin bozulmasıdır. Göç, konut fiyatları ve yaşam süresinin kısalması parçada geçmez; yaşlanma yaşam süresinin kısalmasıyla da zaten çelişir."
@@ -1348,9 +1348,9 @@
    "id": "paragraf-113",
    "q": "Nüfusunun yaşlanması, gelişmiş ekonomilerin ortak sorunudur. Çalışan başına düşen emekli sayısı arttıkça sosyal güvenlik sistemi zorlanır. Bu tablo, ülkeleri hem aile desteklerini hem de üretkenlik yatırımlarını gözden geçirmeye zorluyor.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
-    "Konut fiyatlarının hızla düşmesine",
-    "Gençlerin yurt dışına göç etmesine",
-    "Ortalama yaşam süresinin kısalmasına",
+    "Konut fiyatlarının kısa sürede hızla düşmesine ve satışların durmasına",
+    "Gençlerin daha iyi yaşam koşulları için yurt dışına göç etmesine",
+    "Ortalama yaşam süresinin belirgin biçimde kısalarak azalmasına",
     "Sosyal güvenlik sisteminin çalışan-emekli dengesinin bozulmasına"
    ],
    "answer": 3,
@@ -1372,10 +1372,10 @@
    "id": "paragraf-115",
    "q": "Yaşlanan nüfus, refah düzeyi yüksek ülkelerin paylaştığı bir sınamadır. Emekliye oranla çalışan sayısı azaldıkça emeklilik sistemleri gerilir. Ülkeler bu yüzden aile politikalarını ve verimlilik hamlelerini yeniden ele almak durumunda kalıyor.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
-    "Gençlerin yurt dışına göç etmesine",
-    "Ortalama yaşam süresinin kısalmasına",
+    "Gençlerin daha iyi yaşam koşulları için yurt dışına göç etmesine",
+    "Ortalama yaşam süresinin belirgin biçimde kısalarak azalmasına",
     "Sosyal güvenlik sisteminin çalışan-emekli dengesinin bozulmasına",
-    "Konut fiyatlarının hızla düşmesine"
+    "Konut fiyatlarının kısa sürede hızla düşmesine ve satışların durmasına"
    ],
    "answer": 2,
    "explanation": "Parça, çalışan başına düşen emekli sayısı arttıkça sosyal güvenlik sisteminin zorlandığını söyler. Değinilen sonuç çalışan-emekli dengesinin bozulmasıdır. Göç, konut fiyatları ve yaşam süresinin kısalması parçada geçmez; yaşlanma yaşam süresinin kısalmasıyla da zaten çelişir."
@@ -1384,9 +1384,9 @@
    "id": "paragraf-116",
    "q": "Eleştirel okuryazarlık, haberi tüketirken kaynağını, tarihini ve amacını sorgulamayı gerektirir. Sosyal medyada hızla yayılan bir iddia, çoğu kez bağlamından koparılmıştır. Paylaşmadan önce durup doğrulamak, dijital çağın yurttaşlık görevidir.\nBu parçada okura önerilen davranış nedir?",
    "choices": [
-    "Sosyal medya hesaplarını tamamen kapatmak",
+    "Sosyal medya hesaplarını tamamen kapatıp hiç haber izlememek",
     "Yalnızca resmî kurumların duyurularını okumak",
-    "Gördüğü her haberi arşivlemek",
+    "Gördüğü her haberi hiç sorgulamadan arşivleyip başkalarıyla paylaşmak",
     "Bir bilgiyi paylaşmadan önce kaynağını ve bağlamını doğrulamak"
    ],
    "answer": 3,
@@ -1408,10 +1408,10 @@
    "id": "paragraf-118",
    "q": "Eleştirel okuryazarlık; okuduğumuz haberin kaynağına, güncelliğine ve niyetine bakmayı öğretir. Sosyal medyada yıldırım hızıyla dolaşan bilgi, sıklıkla eksik ya da çarpıtılmıştır. Paylaş tuşuna basmadan önce doğrulatmak, çağımızın vatandaşlık borcudur.\nBu parçada okura önerilen davranış nedir?",
    "choices": [
-    "Sosyal medya hesaplarını tamamen kapatmak",
+    "Sosyal medya hesaplarını tamamen kapatıp hiç haber izlememek",
     "Yalnızca resmî kurumların duyurularını okumak",
     "Bir bilgiyi paylaşmadan önce kaynağını ve bağlamını doğrulamak",
-    "Gördüğü her haberi arşivlemek"
+    "Gördüğü her haberi hiç sorgulamadan arşivleyip başkalarıyla paylaşmak"
    ],
    "answer": 2,
    "explanation": "Parça, haberi tüketirken kaynağı, tarihi ve amacı sorgulamayı ve paylaşmadan önce doğrulamayı yurttaşlık görevi sayar. Hesapları kapatmak, yalnızca resmî duyurulara bakmak ve her haberi arşivlemek parçada önerilmez."
@@ -1421,9 +1421,9 @@
    "q": "Eleştirel okuryazarlık; okuduğumuz haberin kaynağına, güncelliğine ve niyetine bakmayı öğretir. Sosyal medyada yıldırım hızıyla dolaşan bilgi, sıklıkla eksik ya da çarpıtılmıştır. Paylaş tuşuna basmadan önce doğrulatmak, çağımızın vatandaşlık borcudur.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
     "Bir bilgiyi paylaşmadan önce kaynağını ve bağlamını doğrulamak",
-    "Gördüğü her haberi arşivlemek",
+    "Gördüğü her haberi hiç sorgulamadan arşivleyip başkalarıyla paylaşmak",
     "Yalnızca resmî kurumların duyurularını okumak",
-    "Sosyal medya hesaplarını tamamen kapatmak"
+    "Sosyal medya hesaplarını tamamen kapatıp hiç haber izlememek"
    ],
    "answer": 0,
    "explanation": "Parça, haberi tüketirken kaynağı, tarihi ve amacı sorgulamayı ve paylaşmadan önce doğrulamayı yurttaşlık görevi sayar. Hesapları kapatmak, yalnızca resmî duyurulara bakmak ve her haberi arşivlemek parçada önerilmez."
@@ -1480,10 +1480,10 @@
    "id": "paragraf-124",
    "q": "Edebiyat, insanı kendi hayatının dışına çıkarıp başka hayatları deneyimletir. Bir roman kahramanının seçimlerini izlerken, kendi değer yargılarımızı da sınarız. Bu yüzden edebiyat, en eski ve en etkili empati okuludur.\nBu parçada edebiyatın hangi işlevi vurgulanmaktadır?",
    "choices": [
-    "Tarihî olayları belgelemesi",
+    "Tarihî olayları belgeleyerek geçmişe ışık tutması ve kaynaklık etmesi",
     "Başka hayatları deneyimleterek empati becerisini geliştirmesi",
-    "Dil bilgisi kurallarını öğretmesi",
-    "Okura meslek edindirmesi"
+    "Dil bilgisi kurallarını öğreterek yazım yanlışlarını düzeltmesi",
+    "Okura bir meslek edindirmesi ve iş bulmasını kolaylaştırması"
    ],
    "answer": 1,
    "explanation": "Parça edebiyatın insanı başka hayatları deneyimlemeye götürdüğünü ve bu yüzden 'empati okulu' olduğunu söyler. Vurgulanan işlev empati gelişimidir. Tarihî belge, dil bilgisi ve meslek edindirme parçada anılmaz."
@@ -1492,10 +1492,10 @@
    "id": "paragraf-125",
    "q": "Edebiyat, insanı kendi hayatının dışına çıkarıp başka hayatları deneyimletir. Bir roman kahramanının seçimlerini izlerken, kendi değer yargılarımızı da sınarız. Bu yüzden edebiyat, en eski ve en etkili empati okuludur.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
-    "Dil bilgisi kurallarını öğretmesi",
+    "Dil bilgisi kurallarını öğreterek yazım yanlışlarını düzeltmesi",
     "Başka hayatları deneyimleterek empati becerisini geliştirmesi",
-    "Okura meslek edindirmesi",
-    "Tarihî olayları belgelemesi"
+    "Okura bir meslek edindirmesi ve iş bulmasını kolaylaştırması",
+    "Tarihî olayları belgeleyerek geçmişe ışık tutması ve kaynaklık etmesi"
    ],
    "answer": 1,
    "explanation": "Parça edebiyatın insanı başka hayatları deneyimlemeye götürdüğünü ve bu yüzden 'empati okulu' olduğunu söyler. Vurgulanan işlev empati gelişimidir. Tarihî belge, dil bilgisi ve meslek edindirme parçada anılmaz."
@@ -1505,9 +1505,9 @@
    "q": "Edebiyatın gücü, okuru kendi dünyasından alıp bambaşka yaşamların içine sokmasındadır. Roman kişilerinin tercihlerine tanık olurken kendi ilkelerimizi de tartarız. Edebiyat bu nedenle en kadim empati mektebi sayılır.\nBu parçada edebiyatın hangi işlevi vurgulanmaktadır?",
    "choices": [
     "Başka hayatları deneyimleterek empati becerisini geliştirmesi",
-    "Okura meslek edindirmesi",
-    "Tarihî olayları belgelemesi",
-    "Dil bilgisi kurallarını öğretmesi"
+    "Okura bir meslek edindirmesi ve iş bulmasını kolaylaştırması",
+    "Tarihî olayları belgeleyerek geçmişe ışık tutması ve kaynaklık etmesi",
+    "Dil bilgisi kurallarını öğreterek yazım yanlışlarını düzeltmesi"
    ],
    "answer": 0,
    "explanation": "Parça edebiyatın insanı başka hayatları deneyimlemeye götürdüğünü ve bu yüzden 'empati okulu' olduğunu söyler. Vurgulanan işlev empati gelişimidir. Tarihî belge, dil bilgisi ve meslek edindirme parçada anılmaz."
@@ -1516,10 +1516,10 @@
    "id": "paragraf-127",
    "q": "Edebiyatın gücü, okuru kendi dünyasından alıp bambaşka yaşamların içine sokmasındadır. Roman kişilerinin tercihlerine tanık olurken kendi ilkelerimizi de tartarız. Edebiyat bu nedenle en kadim empati mektebi sayılır.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
-    "Okura meslek edindirmesi",
-    "Tarihî olayları belgelemesi",
+    "Okura bir meslek edindirmesi ve iş bulmasını kolaylaştırması",
+    "Tarihî olayları belgeleyerek geçmişe ışık tutması ve kaynaklık etmesi",
     "Başka hayatları deneyimleterek empati becerisini geliştirmesi",
-    "Dil bilgisi kurallarını öğretmesi"
+    "Dil bilgisi kurallarını öğreterek yazım yanlışlarını düzeltmesi"
    ],
    "answer": 2,
    "explanation": "Parça edebiyatın insanı başka hayatları deneyimlemeye götürdüğünü ve bu yüzden 'empati okulu' olduğunu söyler. Vurgulanan işlev empati gelişimidir. Tarihî belge, dil bilgisi ve meslek edindirme parçada anılmaz."
@@ -1529,8 +1529,8 @@
    "q": "Kütüphaneler, dijital çağda da işlevini yitirmedi; biçim değiştirdi. Bugün birçok kütüphane e-kitap erişimi, çalışma alanı ve ücretsiz kurslar sunuyor. Kütüphane, bilgiye eşit erişimin hâlâ en güçlü kurumudur.\nBu parçanın ana düşüncesi nedir?",
    "choices": [
     "Kütüphanelerin yalnızca öğrencilere hizmet verdiği",
-    "Dijitalleşmenin kütüphaneleri gereksiz kıldığı",
-    "Basılı kitabın tamamen ortadan kalktığı",
+    "Dijitalleşmenin kütüphaneleri gereksiz ve işlevsiz duruma getirdiği",
+    "Basılı kitabın tamamen ortadan kalktığı ve kâğıdın bittiği",
     "Kütüphanelerin dönüşerek bilgiye eşit erişim görevini sürdürdüğü"
    ],
    "answer": 3,
@@ -1541,9 +1541,9 @@
    "q": "Kütüphaneler, dijital çağda da işlevini yitirmedi; biçim değiştirdi. Bugün birçok kütüphane e-kitap erişimi, çalışma alanı ve ücretsiz kurslar sunuyor. Kütüphane, bilgiye eşit erişimin hâlâ en güçlü kurumudur.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
     "Kütüphanelerin yalnızca öğrencilere hizmet verdiği",
-    "Basılı kitabın tamamen ortadan kalktığı",
+    "Basılı kitabın tamamen ortadan kalktığı ve kâğıdın bittiği",
     "Kütüphanelerin dönüşerek bilgiye eşit erişim görevini sürdürdüğü",
-    "Dijitalleşmenin kütüphaneleri gereksiz kıldığı"
+    "Dijitalleşmenin kütüphaneleri gereksiz ve işlevsiz duruma getirdiği"
    ],
    "answer": 2,
    "explanation": "Parça kütüphanelerin işlevini yitirmediğini, biçim değiştirdiğini (e-kitap, çalışma alanı, kurslar) ve hâlâ bilgiye eşit erişimin güçlü kurumu olduğunu söyler. 'Gereksiz kaldı', 'yalnızca öğrenciye hizmet verir' ve 'basılı kitap bitti' yargıları parçayla çelişir."
@@ -1552,8 +1552,8 @@
    "id": "paragraf-130",
    "q": "Kütüphaneler dijital dönüşüme ayak uydurarak varlığını sürdürüyor. E-kitap koleksiyonları, ders çalışma salonları ve halka açık eğitimlerle hizmet alanını genişletti. Bilgiye parasız ve eşit ulaşımın en köklü kurumu olma özelliğini koruyor.\nBu parçanın ana düşüncesi nedir?",
    "choices": [
-    "Dijitalleşmenin kütüphaneleri gereksiz kıldığı",
-    "Basılı kitabın tamamen ortadan kalktığı",
+    "Dijitalleşmenin kütüphaneleri gereksiz ve işlevsiz duruma getirdiği",
+    "Basılı kitabın tamamen ortadan kalktığı ve kâğıdın bittiği",
     "Kütüphanelerin yalnızca öğrencilere hizmet verdiği",
     "Kütüphanelerin dönüşerek bilgiye eşit erişim görevini sürdürdüğü"
    ],
@@ -1577,9 +1577,9 @@
    "q": "Geleneksel el sanatları, seri üretim karşısında zor ayakta kalıyor. Oysa el emeği ürün, hem üreticisinin hikâyesini hem de yöresinin kimliğini taşır. Tasarımcılarla zanaatkârları buluşturan projeler, bu mirası çağdaş pazara taşıyor.\nBu parçada el sanatlarının korunması için önerilen yol nedir?",
    "choices": [
     "Tasarımcılar ile zanaatkârları ortak projelerde buluşturmak",
-    "El yapımı ürünlere yüksek vergi uygulamak",
+    "El yapımı ürünlere yüksek vergi uygulamak ve satışı kısıtlamak",
     "Seri üretimi tamamen durdurmak",
-    "El sanatlarını yalnızca müzelerde sergilemek"
+    "El sanatlarını yalnızca müzelerde sergilemek ve korumak"
    ],
    "answer": 0,
    "explanation": "Parça, el sanatlarının seri üretim karşısında zorlandığını belirttikten sonra tasarımcılarla zanaatkârları buluşturan projelerin bu mirası çağdaş pazara taşıdığını söyler. Yüksek vergi, seri üretimi durdurma ve yalnızca müzede sergileme önerisi parçada yoktur."
@@ -1589,9 +1589,9 @@
    "q": "Geleneksel el sanatları, seri üretim karşısında zor ayakta kalıyor. Oysa el emeği ürün, hem üreticisinin hikâyesini hem de yöresinin kimliğini taşır. Tasarımcılarla zanaatkârları buluşturan projeler, bu mirası çağdaş pazara taşıyor.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
     "Tasarımcılar ile zanaatkârları ortak projelerde buluşturmak",
-    "El sanatlarını yalnızca müzelerde sergilemek",
+    "El sanatlarını yalnızca müzelerde sergilemek ve korumak",
     "Seri üretimi tamamen durdurmak",
-    "El yapımı ürünlere yüksek vergi uygulamak"
+    "El yapımı ürünlere yüksek vergi uygulamak ve satışı kısıtlamak"
    ],
    "answer": 0,
    "explanation": "Parça, el sanatlarının seri üretim karşısında zorlandığını belirttikten sonra tasarımcılarla zanaatkârları buluşturan projelerin bu mirası çağdaş pazara taşıdığını söyler. Yüksek vergi, seri üretimi durdurma ve yalnızca müzede sergileme önerisi parçada yoktur."
@@ -1601,8 +1601,8 @@
    "q": "El sanatları, fabrika üretiminin hızıyla rekabet edemiyor. Hâlbuki elde üretilen her parça, ustasının emeğini ve bölgesinin damgasını barındırır. Tasarım-zanaat iş birlikleri, bu kültürel birikimi günümüz piyasasıyla tanıştırıyor.\nBu parçada el sanatlarının korunması için önerilen yol nedir?",
    "choices": [
     "Tasarımcılar ile zanaatkârları ortak projelerde buluşturmak",
-    "El sanatlarını yalnızca müzelerde sergilemek",
-    "El yapımı ürünlere yüksek vergi uygulamak",
+    "El sanatlarını yalnızca müzelerde sergilemek ve korumak",
+    "El yapımı ürünlere yüksek vergi uygulamak ve satışı kısıtlamak",
     "Seri üretimi tamamen durdurmak"
    ],
    "answer": 0,
@@ -1613,8 +1613,8 @@
    "q": "El sanatları, fabrika üretiminin hızıyla rekabet edemiyor. Hâlbuki elde üretilen her parça, ustasının emeğini ve bölgesinin damgasını barındırır. Tasarım-zanaat iş birlikleri, bu kültürel birikimi günümüz piyasasıyla tanıştırıyor.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
     "Tasarımcılar ile zanaatkârları ortak projelerde buluşturmak",
-    "El yapımı ürünlere yüksek vergi uygulamak",
-    "El sanatlarını yalnızca müzelerde sergilemek",
+    "El yapımı ürünlere yüksek vergi uygulamak ve satışı kısıtlamak",
+    "El sanatlarını yalnızca müzelerde sergilemek ve korumak",
     "Seri üretimi tamamen durdurmak"
    ],
    "answer": 0,
@@ -1626,8 +1626,8 @@
    "choices": [
     "İnternet altyapısının yetersiz kalması",
     "Sosyal izolasyon ve aidiyet duygusunun zayıflaması",
-    "Çalışanların ücretlerinin düşmesi",
-    "Mesai saatlerinin düzensizleşmesi"
+    "Çalışanların ücretlerinin düşmesi ve güvencenin azalması",
+    "Mesai saatlerinin düzensizleşmesi ve izinlerin kısıtlanması"
    ],
    "answer": 1,
    "explanation": "Parça uzaktan çalışmanın zaman kazandırdığını, olumsuz yan olarak sosyal izolasyon riski doğurduğunu ve şirketlerin aidiyet duygusu için hibrit modele yöneldiğini söyler. Olumsuz etki, izolasyon ve aidiyetin zayıflamasıdır. İnternet, ücret ve mesai düzeni parçada geçmez."
@@ -1648,9 +1648,9 @@
    "id": "paragraf-138",
    "q": "Uzaktan mesai düzeni çalışma hayatını temelden sarstı. Yolda geçen süreyi kazandırırken yalnızlık hissini büyüttü. Kurumlar, karma çalışma modeliyle üretkenlik ve kuruma bağlılık arasında orta yol bulmaya çabalıyor.\nBu parçada uzaktan çalışmanın hangi olumsuz etkisine değinilmektedir?",
    "choices": [
-    "Mesai saatlerinin düzensizleşmesi",
+    "Mesai saatlerinin düzensizleşmesi ve izinlerin kısıtlanması",
     "Sosyal izolasyon ve aidiyet duygusunun zayıflaması",
-    "Çalışanların ücretlerinin düşmesi",
+    "Çalışanların ücretlerinin düşmesi ve güvencenin azalması",
     "İnternet altyapısının yetersiz kalması"
    ],
    "answer": 1,
@@ -1660,9 +1660,9 @@
    "id": "paragraf-139",
    "q": "Uzaktan mesai düzeni çalışma hayatını temelden sarstı. Yolda geçen süreyi kazandırırken yalnızlık hissini büyüttü. Kurumlar, karma çalışma modeliyle üretkenlik ve kuruma bağlılık arasında orta yol bulmaya çabalıyor.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
-    "Çalışanların ücretlerinin düşmesi",
+    "Çalışanların ücretlerinin düşmesi ve güvencenin azalması",
     "İnternet altyapısının yetersiz kalması",
-    "Mesai saatlerinin düzensizleşmesi",
+    "Mesai saatlerinin düzensizleşmesi ve izinlerin kısıtlanması",
     "Sosyal izolasyon ve aidiyet duygusunun zayıflaması"
    ],
    "answer": 3,
@@ -1684,9 +1684,9 @@
    "id": "paragraf-141",
    "q": "Trafik kazalarının büyük bölümü sürücü hatasından kaynaklanır. Hız ihlali, yorgunluk ve dikkat dağınıklığı en sık görülen nedenlerdir. Savunmacı sürüş eğitimi, olası hataları öngörerek kaza riskini belirgin biçimde düşürür.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
-    "Bozuk yol ve işaret eksikliği",
-    "Araçların teknik donanım yetersizliği",
-    "Yoğun kar yağışı ve buzlanma",
+    "Bozuk yol yüzeyleri ve trafik işaretlerinin eksikliği",
+    "Araçların teknik donanımının yetersiz olması ve bakımlarının aksatılması",
+    "Yoğun kar yağışı, buzlanma ve sürücüyü zorlayan olumsuz hava koşulları",
     "Hız, yorgunluk ve dikkat dağınıklığı gibi sürücü kaynaklı hatalar"
    ],
    "answer": 3,
@@ -1696,10 +1696,10 @@
    "id": "paragraf-142",
    "q": "Kazaların ana sebebi çoğunlukla sürücüden kaynaklı yanlışlardır. Aşırı hız, bitkinlik ve cep telefonuyla ilgilenme başı çeker. Savunmacı sürüş teknikleri, tehlikeyi önceden sezip kaçınmayı öğreterek riski gözle görülür azaltır.\nBu parçada trafik kazalarının en yaygın nedeni olarak ne gösterilmektedir?",
    "choices": [
-    "Araçların teknik donanım yetersizliği",
-    "Bozuk yol ve işaret eksikliği",
+    "Araçların teknik donanımının yetersiz olması ve bakımlarının aksatılması",
+    "Bozuk yol yüzeyleri ve trafik işaretlerinin eksikliği",
     "Hız, yorgunluk ve dikkat dağınıklığı gibi sürücü kaynaklı hatalar",
-    "Yoğun kar yağışı ve buzlanma"
+    "Yoğun kar yağışı, buzlanma ve sürücüyü zorlayan olumsuz hava koşulları"
    ],
    "answer": 2,
    "explanation": "Parça kazaların büyük bölümünü sürücü hatasına bağlar ve en sık nedenleri sayar: hız ihlali, yorgunluk, dikkat dağınıklığı. Kar-buzlanma, yol bozukluğu ve araç donanımı parçada neden olarak gösterilmez."
@@ -1709,9 +1709,9 @@
    "q": "Kazaların ana sebebi çoğunlukla sürücüden kaynaklı yanlışlardır. Aşırı hız, bitkinlik ve cep telefonuyla ilgilenme başı çeker. Savunmacı sürüş teknikleri, tehlikeyi önceden sezip kaçınmayı öğreterek riski gözle görülür azaltır.\nBu parçadan çıkarılabilecek en kapsamlı yargı nedir?",
    "choices": [
     "Hız, yorgunluk ve dikkat dağınıklığı gibi sürücü kaynaklı hatalar",
-    "Yoğun kar yağışı ve buzlanma",
-    "Araçların teknik donanım yetersizliği",
-    "Bozuk yol ve işaret eksikliği"
+    "Yoğun kar yağışı, buzlanma ve sürücüyü zorlayan olumsuz hava koşulları",
+    "Araçların teknik donanımının yetersiz olması ve bakımlarının aksatılması",
+    "Bozuk yol yüzeyleri ve trafik işaretlerinin eksikliği"
    ],
    "answer": 0,
    "explanation": "Parça kazaların büyük bölümünü sürücü hatasına bağlar ve en sık nedenleri sayar: hız ihlali, yorgunluk, dikkat dağınıklığı. Kar-buzlanma, yol bozukluğu ve araç donanımı parçada neden olarak gösterilmez."
@@ -1732,8 +1732,8 @@
    "id": "paragraf-145",
    "q": "Çocuklara sınır koymak, onları kısıtlamak değil güven vermektir. Kuralların tutarlı olduğu evlerde büyüyen çocuklar, davranışlarının sonuçlarını öngörmeyi öğrenir. Değişken tepkiler ise çocukta kaygı ve tutarsızlık üretir.\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
-    "Kuralların yaşa göre tamamen kaldırılması",
-    "Ceza yönteminin tek disiplin aracı olması",
+    "Kuralların yaşa göre tamamen kaldırılması ve serbestlik tanınması",
+    "Ceza yönteminin tek disiplin aracı olması ve ödülün gereksiz sayılması",
     "Kuralların tutarlı uygulanmasının çocuğa güven ve öngörü kazandırması",
     "Çocuğun her isteğinin koşulsuz karşılanması"
    ],
@@ -1746,8 +1746,8 @@
    "choices": [
     "Kuralların tutarlı uygulanmasının çocuğa güven ve öngörü kazandırması",
     "Çocuğun her isteğinin koşulsuz karşılanması",
-    "Ceza yönteminin tek disiplin aracı olması",
-    "Kuralların yaşa göre tamamen kaldırılması"
+    "Ceza yönteminin tek disiplin aracı olması ve ödülün gereksiz sayılması",
+    "Kuralların yaşa göre tamamen kaldırılması ve serbestlik tanınması"
    ],
    "answer": 0,
    "explanation": "Parça sınırı kısıtlama değil güven olarak görür; tutarlı kuralların çocuğa davranış sonuçlarını öngörmeyi öğrettiğini, değişken tepkilerin kaygı doğurduğunu söyler. Ceza, kuralları kaldırma ve her isteği karşılama bu görüşle çelişir."
@@ -1792,9 +1792,9 @@
    "id": "paragraf-150",
    "q": "Deprem kuşağındaki Türkiye'de hazırlıklı olmak ölüm kalım meselesidir. Sağlam yapı denetimi ne kadar önemliyse düzenli okul tatbikatları da o kadar değerlidir. Kayıpları azaltan şey, felaketten sonraki çabalardan çok önceki hazırlıktır.\nBu parçada asıl vurgulanan nedir?",
    "choices": [
-    "Bina denetiminin gereksiz bir maliyet olduğu",
+    "Bina denetiminin gereksiz bir maliyet ve bürokratik yük olduğu",
     "Afet öncesi hazırlığın can kaybını azaltmadaki belirleyiciliği",
-    "Depremlerin yalnızca Doğu Anadolu'da görüldüğü",
+    "Depremlerin yalnızca Doğu Anadolu'da ve çevresinde görüldüğü",
     "Tatbikatların okul programından çıkarılması gerektiği"
    ],
    "answer": 1,

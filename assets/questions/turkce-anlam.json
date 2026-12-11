@@ -17,8 +17,8 @@
       "q": "Aşağıdaki cümlelerin hangisinde \"ağır\" sözcüğü mecaz anlamıyla kullanılmıştır?",
       "choices": [
         "Toplantıda ağır bir hava vardı, kimse konuşmadı.",
-        "Bu çanta içindeki kitaplar yüzünden çok ağır.",
-        "Ağır eşyaları alt kata merdivenle indirdik.",
+        "Bu çanta içindeki kitaplar yüzünden gerçekten çok ağır.",
+        "Ağır eşyaları alt kata merdivenle tek tek indirdik.",
         "Yük ağır olduğu için arabayı iki kişi itti."
       ],
       "answer": 0,
@@ -29,8 +29,8 @@
       "q": "\"gül\" sözcüğü aşağıdaki cümlelerin hangisinde eş sesli (sesteş) anlamıyla kullanılmıştır?",
       "choices": [
         "Onun hâline bakınca gül geldi içimden.",
-        "Vazodaki güller bir hafta dayandı.",
-        "Bahçedeki gül sabah açmıştı.",
+        "Vazodaki güller bir hafta boyunca dayandı.",
+        "Bahçedeki gül sabah erkenden açmıştı.",
         "Anneme bir demet gül aldım."
       ],
       "answer": 0,
@@ -76,8 +76,8 @@
       "id": "turkce-anlam-007",
       "q": "\"derin\" sözcüğü aşağıdakilerin hangisinde mecaz anlamıyla kullanılmıştır?",
       "choices": [
-        "Gölün derin yerlerinde balık azdı.",
-        "Kuyu derin olduğu için kova dibe ulaşmadı.",
+        "Gölün en derin yerlerinde bile balık oldukça azdı.",
+        "Kuyu çok derin olduğu için kova dibe ulaşmadı.",
         "Derin bir çukur kazıp temeli attılar.",
         "Konuşması derin düşüncelere sevk etti bizi."
       ],
@@ -185,8 +185,8 @@
       "q": "Aşağıdaki cümlelerin hangisinde nitel anlamlı bir sözcük kullanılmıştır?",
       "choices": [
         "Yorgun bir ifadeyle içeri girdi.",
-        "Bahçede üç elma ağacı var.",
-        "Sınavdan yetmiş puan aldı.",
+        "Bahçemizde üç tane elma ağacı var.",
+        "Sınavdan ancak yetmiş puan alabildi.",
         "Toplantı iki saat sürdü."
       ],
       "answer": 0,
@@ -256,8 +256,8 @@
       "id": "turkce-anlam-022",
       "q": "\"açık\" sözcüğü aşağıdaki cümlelerin hangisinde \"dürüst, içten\" anlamında kullanılmıştır?",
       "choices": [
-        "Açık renk duvarlar odayı ferah gösteriyor.",
-        "Açık alanda piknik yapmaya karar verdik.",
+        "Açık renk duvarlar odayı oldukça ferah gösteriyor.",
+        "Açık alanda hep birlikte piknik yapmaya karar verdik.",
         "Pencere açık kaldığı için oda serinledi.",
         "Konuşmasında açık bir dille anlattı her şeyi."
       ],
@@ -268,8 +268,8 @@
       "id": "turkce-anlam-023",
       "q": "\"yaprak\" sözcüğü aşağıdaki cümlelerin hangisinde gerçek anlamının dışında kullanılmıştır?",
       "choices": [
-        "Gülün yaprakları yere dökülmüştü.",
-        "Rüzgâr yaprakları sokağa savurdu.",
+        "Gülün yaprakları yavaş yavaş yere dökülmüştü.",
+        "Rüzgâr yaprakları sokağın ortasına savurdu.",
         "Defterden bir yaprak koparıp not aldı.",
         "Ağacın yaprakları sararmaya başladı."
       ],
@@ -328,8 +328,8 @@
       "id": "turkce-anlam-028",
       "q": "\"kol\" sözcüğü aşağıdaki cümlelerin hangisinde \"bölüm, branş\" anlamında kullanılmıştır?",
       "choices": [
-        "Kolunu kapıya çarpıp incitti.",
-        "Kollarını sıvayıp işe koyuldu.",
+        "Kolunu kapıya çarpıp fena hâlde incitti.",
+        "Kollarını sıvayıp hemen işe koyuldu.",
         "Çocuk annesinin koluna girdi.",
         "Sendikanın eğitim kolu toplandı."
       ],
@@ -340,8 +340,8 @@
       "id": "turkce-anlam-029",
       "q": "\"baş\" sözcüğü aşağıdaki cümlelerin hangisinde \"önder, yönetici\" anlamında kullanılmıştır?",
       "choices": [
-        "Başını çevirip pencereden baktı.",
-        "Suyun başı kalabalık olunca bekledi.",
+        "Başını çevirip uzun uzun pencereden dışarı baktı.",
+        "Suyun başı kalabalık olduğu için epeyce bekledi.",
         "Başı ağrıdığı için erken yattı.",
         "Kervanın başını deneyimli bir rehber çekiyordu."
       ],
@@ -352,9 +352,9 @@
       "id": "turkce-anlam-030",
       "q": "Aşağıdaki cümlelerin hangisinde \"acı\" sözcüğü mecaz anlamıyla kullanılmıştır?",
       "choices": [
-        "Dişi acıyınca hekime başvurdu.",
+        "Dişi acıdığı için hemen bir hekime başvurdu.",
         "Kaybettiği arkadaşının acısı hâlâ taze.",
-        "Acı ilacı düzenli içmesi gerekiyordu.",
+        "Acı ilacı her gün düzenli içmesi gerekiyordu.",
         "Acı biber yemekleri yakıcı yaptı."
       ],
       "answer": 1,
@@ -387,9 +387,9 @@
     {
       "q": "\"Elindeki fırsatı kaçırmamak için hemen başvurdu.\" Bu cümlede \"fırsatı kaçırmamak\" ne anlama gelmektedir?",
       "choices": [
-        "Bulunmamasından endişe etmek",
+        "Elde edememekten sürekli endişe etmek",
         "Yararlanılacak durumu yitirmemek",
-        "Acele etmeye mecbur kalmak",
+        "Acele etmek zorunda kalıp telaşlanmak",
         "Kaybettiği bir şeyi aramak"
       ],
       "answer": 1,
@@ -447,9 +447,9 @@
     {
       "q": "Aşağıdaki cümlelerin hangisinde benzetme yapılmıştır?",
       "choices": [
-        "Çocuk koşarak eve geldi.",
+        "Küçük çocuk sevinç içinde koşarak eve geldi.",
         "Dağ gibi adamın omzuna kimse dokunamadı.",
-        "Akşam olunca herkes evine döndü.",
+        "Akşam olunca herkes kendi evine doğru döndü.",
         "Kitabı baştan sona bir solukta okudu."
       ],
       "answer": 1,
@@ -483,8 +483,8 @@
     {
       "q": "Aşağıdaki cümlelerin hangisinde özel ad bulunmamaktadır?",
       "choices": [
-        "Karadeniz'de fırtına çıktı.",
-        "Ayşe dün İstanbul'a gitti.",
+        "Karadeniz'de dün gece şiddetli fırtına çıktı.",
+        "Ayşe dün sabah erkenden İstanbul'a gitti.",
         "Kitabı okuduktan sonra masaya bıraktı.",
         "Dicle Nehri güneye doğru akar."
       ],
@@ -495,9 +495,9 @@
     {
       "q": "Aşağıdaki cümlelerin hangisinde \"söylemek\" sözcüğü \"anlamına gelmek\" anlamında kullanılmıştır?",
       "choices": [
-        "Öğretmen, dersi tekrar etmemizi söyledi.",
+        "Öğretmenimiz, dersi evde bir kez daha tekrar etmemizi ve not almamızı söyledi.",
         "Bu tablo, sanatçının olgunluk döneminden söz ediyor diyebiliriz.",
-        "Bana olanları dürüstçe söyledi.",
+        "Bana olanları sonunda dürüstçe söyledi.",
         "Ne söyleyeceğini çoktan kararlaştırmıştı."
       ],
       "answer": 1,
@@ -555,9 +555,9 @@
     {
       "q": "Aşağıdaki cümlelerin hangisinde gereklilik kipi kullanılmıştır?",
       "choices": [
-        "Yarın erken kalkacağım.",
+        "Yarın sabah çok erken kalkacağım.",
         "Bu ilacı günde üç kez içmelisin.",
-        "Dün akşam çok çalıştım.",
+        "Dün akşam geç saate kadar çok çalıştım.",
         "Belki o da bizimle gelir."
       ],
       "answer": 1,
@@ -579,8 +579,8 @@
     {
       "q": "Aşağıdaki cümlelerin hangisinde \"yol\" sözcüğü mecaz anlamıyla kullanılmıştır?",
       "choices": [
-        "Dağ yolu kar nedeniyle kapandı.",
-        "Yolun sağında bir benzinlik vardı.",
+        "Dağ yolu yoğun kar nedeniyle kapandı.",
+        "Yolun hemen sağında bir benzinlik vardı.",
         "Başarıya giden yol çalışmaktan geçer.",
         "Bu yol iki köyü birbirine bağlar."
       ],
@@ -591,9 +591,9 @@
     {
       "q": "Aşağıdaki cümlelerin hangisinde edilgen yapıda bir fiil kullanılmıştır?",
       "choices": [
-        "Öğrenci kitabını sıraya koydu.",
+        "Öğrenci kitabını sessizce sıraya koydu.",
         "Toplantı yarın saat onda yapılacak.",
-        "Çocuklar bahçede oynuyor.",
+        "Çocuklar bahçede neşeyle koşup oynuyor.",
         "Annem çorba pişiriyor."
       ],
       "answer": 1,
@@ -627,9 +627,9 @@
     {
       "q": "Aşağıdaki cümlelerin hangisinde koşul bildiren bir ifade vardır?",
       "choices": [
-        "Çok çalıştığın için başardın.",
+        "Çok çalıştığın için sonunda başardın.",
         "Erken kalkarsan trene yetişirsin.",
-        "Yağmur yağdığında evdeydim.",
+        "Yağmur yağdığında ben evde oturuyordum.",
         "Sınava girdi ve kazandı."
       ],
       "answer": 1,
@@ -642,10 +642,10 @@
         "Tatlıyı fırından yeni çıkardı.",
         "Tatlı dil yılanı deliğinden çıkarır.",
         "Bu elma çok tatlı.",
-        "Tatlı yiyip tatlı konuştular."
+        "Tatlı karpuzu dilimleyip dağıttı."
       ],
       "answer": 1,
-      "explanation": "\"Tatlı dil\" ifadesinde tatlı, güzel ve yumuşak konuşma anlamında mecazdır. Son cümlede ise her iki kullanım da gerçek anlam içerir.",
+      "explanation": "\"Tatlı dil\" ifadesinde tatlı, güzel ve yumuşak konuşma anlamında mecazdır. Son cümlede ise tatlı, karpuzun tadı için gerçek anlamıyla kullanılmıştır.",
       "id": "turkce-anlam-054"
     },
     {
@@ -663,9 +663,9 @@
     {
       "q": "Aşağıdaki cümlelerin hangisinde bir amaç bildirilmektedir?",
       "choices": [
-        "Sınava çalıştığı için yoruldu.",
+        "Sınava çalıştığı için çok yoruldu.",
         "Doktor olmak için çok çalışıyor.",
-        "Yağmur yağınca içeri girdi.",
+        "Yağmur yağınca herkes içeri girdi.",
         "Konser başlayınca herkes sustu."
       ],
       "answer": 1,
@@ -675,8 +675,8 @@
     {
       "q": "Aşağıdaki cümlelerin hangisinde \"düşmek\" sözcüğü farklı bir anlamda kullanılmıştır?",
       "choices": [
-        "Merdivenden düşüp dizini incitti.",
-        "Sıcaklık gece sıfırın altına düştü.",
+        "Merdivenden düşüp dizini fena hâlde incitti.",
+        "Sıcaklık gece sıfırın altına kadar düştü.",
         "Kâğıdı masadan yere düşürdü.",
         "Bu yılki kardan kentimize de pay düştü."
       ],
@@ -687,8 +687,8 @@
     {
       "q": "Aşağıdaki cümlelerin hangisinde yazar kendi görüşünü bildirmiştir?",
       "choices": [
-        "Sergi salı günü açıldı.",
-        "Rapora göre üretim %5 arttı.",
+        "Sergi salı günü sabah saatlerinde açılmış oldu.",
+        "Rapora göre üretim geçen yıla göre %5 arttı.",
         "Bence bu filmin en güçlü yanı oyunculukları.",
         "Araştırmada 500 kişiye soru soruldu."
       ],
@@ -711,10 +711,10 @@
     {
       "q": "Aşağıdaki cümlelerin hangisinde abartmaya ve kişileştirmeye birlikte yer verilmiştir?",
       "choices": [
-        "Rüzgâr o gece hiç durmadı.",
+        "Rüzgâr o gece bir an bile dinmedi, sabaha kadar hiç durmadı.",
         "Deniz öfkeden kuduruyor, dalgalar gökyüzüne ulaşıyordu.",
         "Küçük kız bahçede oynuyordu.",
-        "Yağmur damlaları cama vuruyordu."
+        "Yağmur damlaları pencere camına vuruyordu."
       ],
       "answer": 1,
       "explanation": "Denize öfke özelliği verilmesi kişileştirme, dalgaların gökyüzüne ulaşması abartmadır; ikisi aynı cümlede kullanılmıştır.",
@@ -724,8 +724,8 @@
       "id": "turkce-anlam-061",
       "q": "Aşağıdaki cümlelerin hangisinde \"soğuk\" sözcüğü mecaz anlamıyla kullanılmıştır?",
       "choices": [
-        "Soğuk suda yüzmek cesaret ister.",
-        "Kışın soğuk rüzgâr yüzünü yakıyordu.",
+        "Soğuk suda yüzmek gerçekten cesaret ister.",
+        "Kışın soğuk rüzgâr yüzünü yakıp duruyor, insanı üşütüyordu.",
         "Yıllar sonra karşılaştığımızda bana çok soğuk davrandı.",
         "Çorba soğuk kalmasın diye hemen servis etti."
       ],
@@ -772,10 +772,10 @@
       "id": "turkce-anlam-065",
       "q": "Aşağıdaki cümlelerin hangisinde \"hafif\" sözcüğü mecaz anlamıyla kullanılmıştır?",
       "choices": [
-        "Bu kumaş yazın giyilir, çok hafif.",
+        "Bu kumaş yazın giyilir, gerçekten de çok hafif bir kumaş.",
         "Hastalığı hafif atlattı, iki günde ayağa kalktı.",
         "Hafif valizi tek elle taşıdı.",
-        "Tüy kadar hafif bir yastık almış."
+        "Tüy kadar hafif bir yastık satın almış."
       ],
       "answer": 1,
       "explanation": "\"Hastalığı hafif atlattı\" cümlesinde \"hafif\" ağırlığı değil, az etkili, önemsiz derecede olmayı anlatır; mecazdır. Hafif kumaş, hafif valiz ve tüy gibi yastık ağırlığın azlığını anlatır."
@@ -833,8 +833,8 @@
       "q": "\"Ağzından baklayı ıslatmak\" deyiminin anlamı aşağıdakilerden hangisidir?",
       "choices": [
         "Saklaması gereken sırrı söyleyivermek",
-        "Sözünü geri almak",
-        "Yemek yerken konuşmak",
+        "Söylediği sözü geri almak",
+        "Yemek yerken sürekli konuşup şakalaşmak",
         "Uzun uzun anlatmak"
       ],
       "answer": 0,
@@ -905,8 +905,8 @@
       "q": "Aşağıdaki cümlelerin hangisinde neden-sonuç ilişkisi yoktur?",
       "choices": [
         "Kitabı okudu, kalemi masaya bıraktı.",
-        "Grip olduğundan okula gidemedi.",
-        "Çok yağmur yağdığı için dere taştı.",
+        "Grip olduğundan bugün okula gidemedi.",
+        "Çok yağmur yağdığı için dere yatağı taştı.",
         "Pencere açık olduğundan oda soğudu."
       ],
       "answer": 0,
@@ -964,8 +964,8 @@
       "id": "turkce-anlam-081",
       "q": "Aşağıdaki cümlelerin hangisinde \"yazmak\" sözcüğü farklı bir anlamda kullanılmıştır?",
       "choices": [
-        "Rapora son rakamları yazdı.",
-        "Babasına uzun bir mektup yazdı.",
+        "Rapora son rakamları dikkatle yazdı.",
+        "Babasına çok uzun bir mektup yazdı.",
         "Öğretmen tahtaya ödevi yazdı.",
         "Bu yaz köye gitmeyi düşünüyoruz."
       ],
@@ -1000,9 +1000,9 @@
       "id": "turkce-anlam-084",
       "q": "Aşağıdaki cümlelerin hangisinde kişileştirme (konuşturma) sanatı vardır?",
       "choices": [
-        "Ağaçlar kırmızıya döndü.",
+        "Ağaçlar sonbaharda kırmızıya döndü.",
         "Ağaçlar rüzgârda fısıldıyordu.",
-        "Rüzgâr sert esiyordu.",
+        "Rüzgâr geceleri sert esiyordu.",
         "Rüzgâr yaprakları savurdu."
       ],
       "answer": 1,
@@ -1013,8 +1013,8 @@
       "q": "Aşağıdaki cümlelerin hangisinde kinaye (sözünde başka anlam gizleme) vardır?",
       "choices": [
         "Senin sayende işler çok düzeldi, helal olsun!",
-        "İşler düzeldi, herkes rahatladı.",
-        "İşler iyiye gidiyor, plan işledi.",
+        "İşler düzeldi, herkes çok rahatladı.",
+        "İşler iyiye gidiyor, plan sonunda işledi gerçekten.",
         "Sayende çok şey öğrendim, sağ ol."
       ],
       "answer": 0,
@@ -1037,8 +1037,8 @@
       "q": "Aşağıdaki cümlelerin hangisinde gereksiz sözcük kullanımından kaynaklanan anlatım bozukluğu vardır?",
       "choices": [
         "Yarın sabah tekrar yeniden deneyeceğim.",
-        "Tekrar söyleyince herkes anladı.",
-        "Yeniden başlamak zorunda kaldı.",
+        "Tekrar söyleyince sonunda herkes anladı.",
+        "Yeniden başlamak zorunda kaldı ne yazık ki.",
         "Konuyu tekrar gözden geçirdi."
       ],
       "answer": 0,
@@ -1072,8 +1072,8 @@
       "id": "turkce-anlam-090",
       "q": "Aşağıdaki cümlelerin hangisinde \"kuru\" sözcüğü mecaz anlamıyla kullanılmıştır?",
       "choices": [
-        "Yağmur sonrası kuru yer kalmamıştı.",
-        "Kuru fasulye menünün baş tacıdır.",
+        "Yağmur sonrası hiç kuru yer kalmamıştı.",
+        "Kuru fasulye menünün baş tacı olmuş yine.",
         "Kuru bir özürle işin içinden çıkamazsın.",
         "Kuru ağaçları bahçeden temizledi."
       ],
@@ -1096,9 +1096,9 @@
       "id": "turkce-anlam-092",
       "q": "Aşağıdaki cümlelerin hangisinde \"dolu\" sözcüğü \"yağan buz taneleri\" anlamında kullanılmıştır?",
       "choices": [
-        "Program dolu olduğu için kayıt yapamadı.",
+        "Program dolu olduğu için kayıt yapamadı maalesef.",
         "Aniden bastıran dolu, ekinlere zarar verdi.",
-        "Dolu bardağı masaya bıraktı.",
+        "Dolu bardağı dikkatle masaya bıraktı.",
         "Cüzdanı parayla doluydu."
       ],
       "answer": 1,
@@ -1144,8 +1144,8 @@
       "id": "turkce-anlam-096",
       "q": "Aşağıdaki cümlelerin hangisinde \"taşımak\" sözcüğü \"katlanmak, dayanmak\" anlamında kullanılmıştır?",
       "choices": [
-        "Çocuğu kucağında taşıyarak gezdi.",
-        "Suyu kovayla kuyudan taşıdı.",
+        "Çocuğu kucağında taşıyarak bahçenin içinde gezdi.",
+        "Suyu kovayla kuyudan eve taşıdı.",
         "Bu sıkıntıları yıllarca tek başına taşıdı.",
         "Eşyaları yeni eve kamyonla taşıdı."
       ],
@@ -1168,10 +1168,10 @@
       "id": "turkce-anlam-098",
       "q": "\"Su katılmamış\" sözünün anlamı aşağıdakilerden hangisidir?",
       "choices": [
-        "Temiz ve berrak",
+        "Temiz, berrak ve arı duru",
         "Susuz kalmış",
         "Bir şeyin saf, gerçek ve tam örneği",
-        "Karışık olmayan"
+        "İçine hiçbir şey karışık olmayan, saf"
       ],
       "answer": 2,
       "explanation": "\"Su katılmamış\" sözü, niteliğin en saf ve en gerçek halini anlatmak için kullanılır (örn. su katılmamış bir yalan)."
@@ -1180,8 +1180,8 @@
       "id": "turkce-anlam-099",
       "q": "Aşağıdaki cümlelerin hangisinde \"görmek\" sözcüğü \"anlamak, kavramak\" anlamında kullanılmıştır?",
       "choices": [
-        "Uzaktan gelen misafirleri gördü.",
-        "Doktor, hastayı sabah gördü.",
+        "Uzaktan gelen misafirleri kapıda gördü.",
+        "Doktor, hastayı sabah erkenden muayene edip gördü.",
         "Rüyasında eski evini gördü.",
         "Sorunun nereden kaynaklandığını sonunda gördüm."
       ],
@@ -1228,8 +1228,8 @@
       "id": "turkce-anlam-103",
       "q": "Aşağıdaki cümlelerin hangisinde \"vermek\" sözcüğü yardımcı fiil olarak kullanılmıştır?",
       "choices": [
-        "Hediyesini eliyle verdi.",
-        "Kalemimi ona verdim.",
+        "Hediyesini kendi eliyle verdi.",
+        "Kalemimi dün akşam ona ödünç olarak hemen verdim.",
         "Soruyu okuyunca cevabı hemen yapıştırıverdi.",
         "Kitabı geri verecek."
       ],
@@ -1241,8 +1241,8 @@
       "q": "Aşağıdaki cümlelerin hangisinde \"gelmek\" sözcüğü \"maliyeti olmak\" anlamında kullanılmıştır?",
       "choices": [
         "Bu telefon bana epey pahalıya geldi.",
-        "Misafirler öğleden önce geldi.",
-        "Aklına güzel bir fikir geldi.",
+        "Misafirler öğleden önce erkenden geldi.",
+        "Aklına birden güzel bir fikir geldi.",
         "Bahar erken geldi bu yıl."
       ],
       "answer": 0,
@@ -1252,8 +1252,8 @@
       "id": "turkce-anlam-105",
       "q": "Aşağıdaki cümlelerin hangisinde \"alçak\" sözcüğü mecaz anlamıyla kullanılmıştır?",
       "choices": [
-        "Alçak tavanlı odada durmak zordu.",
-        "Alçak tepelerin ardında köy göründü.",
+        "Alçak tavanlı odada uzun süre durmak zordu.",
+        "Alçak tepelerin hemen ardında küçük bir köy görünüyordu.",
         "Alçak tabureye oturdu.",
         "Yaptığı bu davranışla ne kadar alçak olduğunu gösterdi."
       ],
@@ -1289,8 +1289,8 @@
       "q": "\"Etekleri zil çalmak\" deyiminin anlamı nedir?",
       "choices": [
         "Çok sevinmek",
-        "Acele etmek",
-        "Kızarmak",
+        "Acele edip telaşlanmak",
+        "Yüzü kızarıp utanmak",
         "Çok korkmak"
       ],
       "answer": 0,
@@ -1300,9 +1300,9 @@
       "id": "turkce-anlam-109",
       "q": "\"Burnundan kıl aldırmamak\" deyiminin anlamı nedir?",
       "choices": [
-        "Çok çalışkan olmak",
+        "Çok çalışkan ve gayretli olmak",
         "Sır saklamak",
-        "Kolay sinirlenmek",
+        "Çok kolay sinirlenip öfkelenmek",
         "Kendini beğenmiş olmak"
       ],
       "answer": 3,
@@ -1312,8 +1312,8 @@
       "id": "turkce-anlam-110",
       "q": "\"İpe un sermek\" deyiminin anlamı nedir?",
       "choices": [
-        "Doğruyu söylemek",
-        "Çok cömert davranmak",
+        "Her zaman doğruyu söylemek",
+        "Çevresindeki herkese çok cömert davranmak",
         "Aceleyle bitirmek",
         "İşi yokuşa sürmek, bahaneyle savsaklamak"
       ],
@@ -1324,8 +1324,8 @@
       "id": "turkce-anlam-111",
       "q": "\"Pabucu dama atılmak\" deyiminin anlamı nedir?",
       "choices": [
-        "Zengin olmak",
-        "Unutulup gitmek için çabalamak",
+        "Aniden zengin olmak",
+        "Unutulup gitmekten korkup çabalamak",
         "Gözden düşmek, değerini yitirmek",
         "Yükselmek"
       ],
@@ -1336,9 +1336,9 @@
       "id": "turkce-anlam-112",
       "q": "\"Saman altından su yürütmek\" deyiminin anlamı nedir?",
       "choices": [
-        "Her şeyi herkesle paylaşmak",
+        "Her şeyi herkesle açıkça paylaşıp anlatmak",
         "Kimseye sezdirmeden gizlice iş çevirmek",
-        "Açıkça yardım istemek",
+        "Açıkça ve doğrudan yardım istemek",
         "Suçunu itiraf etmek"
       ],
       "answer": 1,
@@ -1348,10 +1348,10 @@
       "id": "turkce-anlam-113",
       "q": "\"Gözü tok olmak\" deyiminin anlamı nedir?",
       "choices": [
-        "Gözü yüksekte olmak",
+        "Hep gözü yüksekte olmak",
         "Çok harcamak",
         "Elindekiyle yetinmek, açgözlü olmamak",
-        "Her şeyi istemek"
+        "Her şeyi elde etmeyi durmadan istemek ve beklemek"
       ],
       "answer": 2,
       "explanation": "Gözü tok olmak: azla yetinmek, daha fazlasında gözü olmamak demektir."
@@ -1361,8 +1361,8 @@
       "q": "\"Çam devirmek\" deyiminin anlamı nedir?",
       "choices": [
         "Söylenmemesi gereken bir sözü söyleyip pot kırmak",
-        "Yalan söylemek",
-        "Sözünden dönmek",
+        "Yalan söyleyip karşısındakini kolayca kandırıvermek",
+        "Verdiği sözünden dönmek",
         "Ağaç kesmek"
       ],
       "answer": 0,
@@ -1372,8 +1372,8 @@
       "id": "turkce-anlam-115",
       "q": "\"Foyası meydana çıkmak\" deyiminin anlamı nedir?",
       "choices": [
-        "Sırrını anlatmak",
-        "Ödül kazanmak",
+        "Sırrını başkasına anlatmak",
+        "Büyük bir ödül kazanıp herkesçe tanınmak istemek",
         "Gizlediği kötü niyeti veya yalanı ortaya çıkmak",
         "Üne kavuşmak"
       ],
@@ -1384,9 +1384,9 @@
       "id": "turkce-anlam-116",
       "q": "\"Göze girmek\" deyiminin anlamı nedir?",
       "choices": [
-        "Arkadan iş çevirmek",
+        "Arkadan gizlice iş çevirmek",
         "Beğenisini kazanmak, itibar edilmek",
-        "Göz korkutmak",
+        "Karşısındakinin gözünü korkutup sindirmek",
         "Dikkat çekmemek"
       ],
       "answer": 1,
@@ -1396,9 +1396,9 @@
       "id": "turkce-anlam-117",
       "q": "\"Havasını almak\" deyiminin anlamı nedir?",
       "choices": [
-        "Temiz hava solumak",
-        "Sevinçten uçmak",
-        "Yolculuğa çıkmak",
+        "Bol bol temiz hava solumak",
+        "Sevinçten havaya uçmak",
+        "Uzun bir yolculuğa çıkmak",
         "Umduğunu elde edememek"
       ],
       "answer": 3,
@@ -1408,8 +1408,8 @@
       "id": "turkce-anlam-118",
       "q": "\"Lafı ağzında gevelemek\" deyiminin anlamı nedir?",
       "choices": [
-        "Yüksek sesle konuşmak",
-        "Çok konuşmak",
+        "Çok yüksek sesle konuşmak",
+        "Gereksiz yere durmadan çok konuşmak",
         "Yalan söylemek",
         "Söyleyeceğini açıkça söyleyememek"
       ],
@@ -1420,8 +1420,8 @@
       "id": "turkce-anlam-119",
       "q": "\"Nalıncı keseri gibi kendine yontmak\" deyiminin anlamı nedir?",
       "choices": [
-        "Marangozluk yapmak",
-        "Adil davranmak",
+        "Marangozluk işi yapmak",
+        "Herkese eşit ve adil davranmaya çalışmak",
         "Herkesi kırmak",
         "Her şeyi kendi çıkarına göre yorumlamak"
       ],
@@ -1432,8 +1432,8 @@
       "id": "turkce-anlam-120",
       "q": "\"Ok yaydan çıktı\" sözünün anlamı nedir?",
       "choices": [
-        "Yeni bir başlangıç yapılmak",
-        "Başarı kazanılmak",
+        "Yeni bir başlangıç yapılmış olmak",
+        "Büyük ve beklenmedik bir başarı kazanılmak",
         "Geri dönüşü olmayan bir duruma gelinmek",
         "Yarış başlamak"
       ],
@@ -1444,10 +1444,10 @@
       "id": "turkce-anlam-121",
       "q": "\"Suya sabuna dokunmamak\" deyiminin anlamı nedir?",
       "choices": [
-        "Misafir ağırlamamak",
+        "Kimseyi misafir ağırlamamak",
         "Yüzme bilmemek",
         "Hiçbir işe ve sorumluluğa karışmamak",
-        "Temizliğe önem vermemek"
+        "Hiç temizliğe önem vermeyip aldırmamak"
       ],
       "answer": 2,
       "explanation": "Suya sabuna dokunmamak: bir işte hiç emeği ve sorumluluğu olmamak anlamındadır."
@@ -1468,10 +1468,10 @@
       "id": "turkce-anlam-123",
       "q": "\"Gönül vermek\" deyiminin anlamı nedir?",
       "choices": [
-        "Vazgeçmek",
-        "Kızmak",
+        "Bir işten hemen vazgeçmek",
+        "Çok kızmak",
         "Sevmek, bağlanmak",
-        "Unutmak"
+        "Her şeyi çabucak unutmak"
       ],
       "answer": 2,
       "explanation": "Gönül vermek: birine veya bir işe sevgiyle bağlanmak anlamındadır."
@@ -1480,9 +1480,9 @@
       "id": "turkce-anlam-124",
       "q": "\"Kafasına koymak\" deyiminin anlamı nedir?",
       "choices": [
-        "Ertelemek",
+        "İşi hep ertelemek",
         "Unutmak",
-        "Başkasına danışmak",
+        "Önce mutlaka başkasına danışıp sormak",
         "Bir şeyi yapmaya kesin karar vermek"
       ],
       "answer": 3,
@@ -1504,8 +1504,8 @@
       "id": "turkce-anlam-126",
       "q": "\"Gözden ırak olan, gönülden de ırak olur.\" atasözü ne anlatır?",
       "choices": [
-        "Göz sağlığı önemlidir",
-        "Dostluklar kalıcıdır",
+        "Göz sağlığı her şeyden önemlidir",
+        "Gerçek dostluklar her zaman kalıcıdır",
         "Yolculuk iyi gelir",
         "Uzakta kalan kişi zamanla unutulur"
       ],
@@ -1517,8 +1517,8 @@
       "q": "\"Vakit nakittir.\" sözünün anlamı nedir?",
       "choices": [
         "Zaman, para kadar değerlidir ve iyi kullanılmalıdır",
-        "Para zamanla kazanılır",
-        "Her şeyin fiyatı vardır",
+        "Para ancak sabırla ve çok uzun bir zamanla kazanılır",
+        "Her şeyin bir fiyatı vardır",
         "Zaman geçmez"
       ],
       "answer": 0,
@@ -1540,8 +1540,8 @@
       "id": "turkce-anlam-129",
       "q": "\"Tatlı diliyle herkesi kendine hayran bıraktı.\" cümlesinde \"tatlı\" sözcüğü hangi anlamda kullanılmıştır?",
       "choices": [
-        "Şekerli",
-        "Yumuşak",
+        "Şeker gibi çok tatlı",
+        "Yumuşak ve yumuşacık",
         "Sıcak",
         "Güzel, hoşa giden"
       ],
@@ -1577,8 +1577,8 @@
       "q": "\"Sözleri içimi yaktı.\" cümlesinde \"yakmak\" sözcüğü hangi anlamda kullanılmıştır?",
       "choices": [
         "Üzmek, acı vermek",
-        "Ateşe vermek",
-        "Aydınlatmak",
+        "Ateşe atıp vermek",
+        "Ortalığı aydınlatmak",
         "Isıtmak"
       ],
       "answer": 0,
@@ -1612,10 +1612,10 @@
       "id": "turkce-anlam-135",
       "q": "\"Son hamlesiyle rakibin oyununu bozdu.\" cümlesinde \"bozmak\" sözcüğü hangi anlamda kullanılmıştır?",
       "choices": [
-        "Parayı ufalamak",
+        "Parayı bozup ufalamak",
         "Kırmak",
         "Planını altüst etmek",
-        "Rengini soldurmak"
+        "Rengini iyice soldurmak"
       ],
       "answer": 2,
       "explanation": "Burada \"bozmak\" sözcüğü planı işlemez hâle getirmek anlamında kullanılmıştır."
