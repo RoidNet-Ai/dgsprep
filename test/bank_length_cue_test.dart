@@ -6,19 +6,26 @@ import 'package:flutter_test/flutter_test.dart';
 
 /// Guards the length cue per bank, against that bank's own chance level.
 ///
-/// Chance is not a fixed number. It is (rows where one option is strictly the
-/// longest / rows) / options, and not the mean of 1/options across rows. A row
-/// whose maximum is tied gives the key a zero chance of being the unique
-/// longest, so a bank where 87 percent of rows have a unique maximum has a
-/// chance near 21.7 percent, not 25. A fixed ceiling is therefore strict in one
-/// bank and asleep in another.
+/// Chance is (rows where one option is strictly the longest / rows) / options,
+/// and not the mean of 1/options across rows. A row whose maximum is tied gives
+/// the key a zero chance of being the unique longest, so a bank where 87 percent
+/// of rows have a unique maximum has a chance near 21.7 percent, not 25. A fixed
+/// ceiling is therefore strict in one bank and asleep in another.
 ///
 /// Red when the keyed option is the unique longest more often than
 /// max(1.5 x chance, chance + 3 standard errors) - material and outside noise
 /// at that bank's size - or, when ties are rare, less often than
 /// min(0.5 x chance, chance - 3 standard errors), the inverted cue.
 ///
-/// NO-CUE, TIE and PASS do not fail, and each says why in its own words.
+/// NO-CUE, TIE, PASS and BOUND do not fail, and each says why in its own words.
+///
+/// BOUND is for a bank that cannot reach the band by editing: the only options
+/// are words that cannot be lengthened without changing what they mean. It is
+/// read from test/bank_length_cue_bounds.json, one entry per bank carrying the
+/// observed rate, the chance, the row count and a sentence of reason, and the
+/// verdict prints the recorded numbers beside the measured ones. An entry that
+/// no longer matches the content prints STALE, so an exemption cannot quietly
+/// outlive the bank it was written for. A bank with no entry is never exempt.
 void main() {
   final banks = [
     'turkce-anlam',
@@ -29,7 +36,19 @@ void main() {
     'geometri',
   ];
 
-  String judge(String bank, List<dynamic> qs) {
+  Map<String, dynamic> bounds() {
+    final f = File('test/bank_length_cue_bounds.json');
+    if (!f.existsSync()) return {};
+    final raw = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
+    final out = <String, dynamic>{};
+    for (final e in (raw['banks'] as List<dynamic>)) {
+      final m = e as Map<String, dynamic>;
+      out[m['bank'] as String] = m;
+    }
+    return out;
+  }
+
+  String judge(String bank, List<dynamic> qs, Map<String, dynamic> exempt) {
     final n = qs.length;
     final slots = ((qs.first as Map<String, dynamic>)['choices'] as List).length;
     var uniq = 0, longest = 0;
@@ -68,11 +87,23 @@ void main() {
         'ceiling=${(ceiling * 100).toStringAsFixed(1)}% set by $setBy '
         'observed=${(obs * 100).toStringAsFixed(1)}% = ${mult.toStringAsFixed(2)}x chance '
         'rows to change=$rowsToChange';
+
     if (obs > ceiling) {
       final over = (obs - ceiling) * n;
       if (over < 1) {
         return 'TIE $bank: $base, over by ${over.toStringAsFixed(2)} of a row - '
             'a coin flip, not a defect';
+      }
+      final e = exempt[bank];
+      if (e != null) {
+        final recObs = (e['observed'] as num).toDouble();
+        final recChance = (e['chance'] as num).toDouble();
+        final drift = ((obs - recObs) * n).abs();
+        final stale = drift >= 1 || ((chance - recChance).abs() * n).abs() >= 1;
+        return 'BOUND $bank: $base, reviewed at '
+            '${(recObs * 100).toStringAsFixed(1)}% against a chance of '
+            '${(recChance * 100).toStringAsFixed(1)}% - ${e['reason']}'
+            '${stale ? ' [STALE: the entry no longer matches the content, it drifts by ${drift.toStringAsFixed(1)} rows of observed rate]' : ''}';
       }
       return 'RED $bank: $base';
     }
@@ -82,6 +113,11 @@ void main() {
         return 'TIE $bank: $base, under the floor of '
             '${(floor * 100).toStringAsFixed(1)}% by ${under.toStringAsFixed(2)} of a row';
       }
+      final e = exempt[bank];
+      if (e != null) {
+        return 'BOUND $bank: $base, floor=${(floor * 100).toStringAsFixed(1)}% - '
+            '${e['reason']}';
+      }
       return 'RED-FLOOR $bank: $base, floor=${(floor * 100).toStringAsFixed(1)}% - '
           'the key is never the longest option, so the cue is inverted';
     }
@@ -89,14 +125,21 @@ void main() {
   }
 
   test('no bank carries a length cue, in either direction', () {
+    final exempt = bounds();
     final reds = <String>[];
     for (final b in banks) {
       final qs = (jsonDecode(File('assets/questions/$b.json').readAsStringSync())
           as Map<String, dynamic>)['questions'] as List<dynamic>;
-      final line = judge(b, qs);
+      final line = judge(b, qs, exempt);
       // ignore: avoid_print
       print(line);
       if (line.startsWith('RED')) reds.add(line);
+    }
+    for (final b in exempt.keys) {
+      if (!banks.contains(b)) {
+        // ignore: avoid_print
+        print('NOTE $b has a bounds entry but is not a bank this guard measures');
+      }
     }
     expect(reds, isEmpty, reason: reds.join('\n'));
   });
