@@ -511,7 +511,13 @@ void main() {
     addTearDown(() => ErrorWidget.builder = savedErrorBuilder);
     // A retried run writes into the same directory; start from an empty manifest
     // so no screen id is recorded twice.
-    File('$dirPath/manifest.txt').writeAsStringSync('');
+    // The device kind, stated by the run rather than inferred later from the frame
+    // size. The verifier refuses a manifest without it: an inferred kind decides
+    // which table rows the frames are filed under, and a guess there is worse than
+    // no answer.
+    const shotKind = String.fromEnvironment('SHOT_KIND', defaultValue: '');
+    File('$dirPath/manifest.txt')
+        .writeAsStringSync(shotKind.isEmpty ? '' : '# kind: $shotKind\n');
     var n = 0;
     // Frames already captured in this pass, by their bytes. Two shots that
     // produce the same image are the same screen however the widget tree got
