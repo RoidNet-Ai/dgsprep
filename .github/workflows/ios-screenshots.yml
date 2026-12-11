@@ -20,7 +20,7 @@ on:
 jobs:
   shots:
     runs-on: macos-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: subosito/flutter-action@v2
@@ -109,6 +109,12 @@ jobs:
           # first run is green has never checked anything, but they are not the same
           # red: one is repaired by looking at the frames, the other by seeding.
           # The verifier's own RESULT line reaches the job summary through report().
+          # A capture the job timeout cut in half has nothing to compare; reporting it as
+          # a baseline problem sends the next reader to seed a table that already exists.
+          if [ "$CAPTURE_OUTCOME" != "success" ]; then
+            echo "::error title=Unmeasured, not verified::the capture step ended $CAPTURE_OUTCOME, so no complete set exists to verify. Nothing was compared; re-dispatch rather than reading this as a bad set."
+            exit 2
+          fi
           set +e
           bash tool/verify_shots.sh /tmp/shots "$LANG_CODE" tool/shot_baseline_en.txt "$PKG"
           rc=$?
