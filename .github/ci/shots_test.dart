@@ -911,8 +911,12 @@ void main() {
     // Leave the app on its shell before the test ends. A walk that finishes on a
     // pushed route leaves teardown waiting for the app, and the capture is then
     // reported as failed even though every frame landed.
-    for (var i = 0; i < 4 && navTargets(t).length < 2; i++) {
-      await t.binding.handlePopRoute();
+    // A settle loop, not a pop. The pops here were the leading suspect for the
+    // UnmanagedRestorationScope assertion this run kept dying on: a pop that lands
+    // while the tree is being finalised disposes a restoration bucket after its
+    // scope has gone. Nothing needs to be popped - the test ends here and the next
+    // device gets its own process - so this only pumps and lets the tree settle.
+    for (var i = 0; i < 4; i++) {
       await pumpFor(t, 800);
     }
     // Bounded settle, then fail loud. A capture that dies in a minute naming the
@@ -932,8 +936,12 @@ void main() {
     // some apps that wait never returns: two passes finished their walk and the job
     // still died at its limit. Every frame is written by then, so the capture ends
     // here, and only after the manifest and the files agree.
-    for (var i = 0; i < 4 && navTargets(t).length < 2; i++) {
-      await t.binding.handlePopRoute();
+    // A settle loop, not a pop. The pops here were the leading suspect for the
+    // UnmanagedRestorationScope assertion this run kept dying on: a pop that lands
+    // while the tree is being finalised disposes a restoration bucket after its
+    // scope has gone. Nothing needs to be popped - the test ends here and the next
+    // device gets its own process - so this only pumps and lets the tree settle.
+    for (var i = 0; i < 4; i++) {
       await pumpFor(t, 800);
     }
     final rows = File('$dirPath/manifest.txt')
