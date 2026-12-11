@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+from bank_guard import guard  # refuses a build that would lose a shipped question
 """Generate DGS question banks. All questions are original, written for this app."""
 import json, os, collections
 
@@ -609,6 +610,7 @@ os.makedirs('assets/questions', exist_ok=True)
 manifest = []
 total = 0
 for name, qs in BANKS.items():
+    guard(f'assets/questions/{name}.json', qs)
     with open(f'assets/questions/{name}.json', 'w', encoding='utf-8') as f:
         json.dump(dict(questions=qs), f, ensure_ascii=False, indent=1)
     manifest.append(dict(id=name, count=len(qs), titleKey=TITLE_KEYS[name], icon=ICONS[name]))
