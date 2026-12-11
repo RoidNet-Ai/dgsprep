@@ -125,7 +125,8 @@ String pageSig(WidgetTester t) {
 
 /// The screen a frame belongs to, as a name two frames can be compared by.
 ///
-/// The route the frame was taken on, without its hash, plus the screen's own title.
+/// The route the frame was taken on, without its hash, plus the title the screen shows
+/// at the top of the page.
 /// Three questions on one mock-exam page are three images, three hashes and one
 /// screen, so the question text cannot be the marker; the title can. Two tabs share
 /// one route in this app's shell, so the route alone cannot be the marker either.
@@ -133,15 +134,24 @@ String pageSig(WidgetTester t) {
 String screenMarker(WidgetTester t) {
   final top = stackTop(t)?.top ?? '';
   final route = top.replaceFirst(RegExp(r'#[^#]*$'), '');
+  final size = t.view.physicalSize / t.view.devicePixelRatio;
+  final cutoff = size.height * 0.22;
   final looksNumeric = RegExp(r'^[0-9:.,/ %+-]+$');
-  for (final e in find.byType(Text).evaluate().take(8)) {
+  String title = '';
+  var bestY = double.infinity;
+  for (final e in find.byType(Text).evaluate().take(40)) {
     final w = e.widget as Text;
     final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim();
     if (s.length < 4 || looksNumeric.hasMatch(s)) continue;
-    final title = s.length > 48 ? s.substring(0, 48) : s;
-    return route.isEmpty ? title : '$route :: $title';
+    final ro = e.renderObject;
+    if (ro is! RenderBox || !ro.hasSize) continue;
+    final y = ro.localToGlobal(Offset.zero).dy;
+    if (y > cutoff || y >= bestY) continue;
+    bestY = y;
+    title = s.length > 48 ? s.substring(0, 48) : s;
   }
-  return route;
+  if (title.isEmpty) return route;
+  return route.isEmpty ? title : '$route :: $title';
 }
 
 
