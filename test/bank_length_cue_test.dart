@@ -17,7 +17,12 @@ import 'package:flutter_test/flutter_test.dart';
 /// at that bank's size - or, when ties are rare, less often than
 /// min(0.5 x chance, chance - 3 standard errors), the inverted cue.
 ///
-/// NO-CUE, TIE, PASS and BOUND do not fail, and each says why in its own words.
+/// NO-CUE, SMALL, TIE, PASS and BOUND do not fail, and each says why in its own
+/// words. SMALL is for a bank with fewer than thirty unique-maximum rows: at
+/// that size the three-sigma band is wider than any bias worth acting on, so a
+/// twenty-row bank can read twice chance and still pass. Printing a verdict
+/// there would be pretending, so the guard prints the multiple and says the
+/// bank is too short to judge instead.
 ///
 /// BOUND is for a bank that cannot reach the band by editing: the only options
 /// are words that cannot be lengthened without changing what they mean. It is
@@ -88,6 +93,10 @@ void main() {
         'observed=${(obs * 100).toStringAsFixed(1)}% = ${mult.toStringAsFixed(2)}x chance '
         'rows to change=$rowsToChange';
 
+    if (uniq < 30) {
+      return 'SMALL $bank: $base, only $uniq unique-maximum rows - too few to '
+          'judge either way';
+    }
     if (obs > ceiling) {
       final over = (obs - ceiling) * n;
       if (over < 1) {
