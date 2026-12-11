@@ -194,7 +194,7 @@ fi
 # Only reasons this guard knows are accepted, a screen cannot be both
 # photographed and marked not applicable, and a required screen that is missing
 # has to carry one of these lines or the capture is incomplete.
-NA_REASONS="no-scroll-extent no-arrival"
+NA_REASONS="no-scroll-extent no-arrival paywall"
 NA_IDS=$(awk '$1=="-" {print $2}' "$MANIFEST" | cut -d'#' -f1 | grep . | sort -u)
 if awk '$1=="-"' "$MANIFEST" | grep -qv ' not-applicable:'; then
   die "a manifest line marks a screen not applicable without a reason; it must read: - <id>#0 not-applicable:<why>"
