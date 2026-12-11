@@ -286,6 +286,26 @@ Offset? proRow(WidgetTester t) {
   return null;
 }
 
+// Whether a route is stacked on top of the shell. This is the only arrival signal
+// a scroll cannot fake: a scroll changes the pixels and the texts, and it can move
+// the tapped row out of view, so a frame check or a text check reads a scroll as a
+// navigation. A screen that is genuinely new was pushed, so the navigator is asked.
+bool canPopRoute(WidgetTester t) {
+  final f = find.byType(Navigator);
+  if (f.evaluate().isEmpty) return false;
+  try {
+    return t.state<NavigatorState>(f.first).canPop();
+  } catch (_) {
+    return false;
+  }
+}
+
+void _gap(String dirPath, String id, String why) {
+  debugPrint('GAP $id: $why; no frame is named $id');
+  File('$dirPath/manifest.txt')
+      .writeAsStringSync('- $id#0 not-applicable:no-arrival\n', mode: FileMode.append);
+}
+
 void main() {
   final b = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
   testWidgets('store shots', (t) async {
@@ -514,18 +534,28 @@ void main() {
       final cta = ctaButton(t);
       if (cta != null) {
         debugPrint('STEP cta');
+        final popBefore = canPopRoute(t);
         await t.tapAt(cta);
         await pumpFor(t, 3000);
-        await shotScreen('cta');
+        if (!popBefore && canPopRoute(t)) {
+          await shotScreen('cta');
+        } else {
+          _gap(dirPath, 'cta', 'the tap pushed no route (canPop before=$popBefore)');
+        }
       }
     }
     if (n < 9) {
       final row = midRow(t);
       if (row != null) {
         debugPrint('STEP row');
+        final popBefore = canPopRoute(t);
         await t.tapAt(row);
         await pumpFor(t, 2500);
-        await shotScreen('detail');
+        if (!popBefore && canPopRoute(t)) {
+          await shotScreen('detail');
+        } else {
+          _gap(dirPath, 'detail', 'the tap pushed no route (canPop before=$popBefore)');
+        }
       }
     }
     if (n < 9) {
@@ -578,11 +608,14 @@ void main() {
         debugPrint('NOTE mock: the home screen shows no timed-mock card');
       } else {
         debugPrint('STEP mock');
+        final popBefore = canPopRoute(t);
         await t.tapAt(mock);
         await pumpFor(t, 3500);
-        if (!await shotScreen('mock')) {
-          debugPrint('NOTE mock: the card is there but opened no new screen; it is disabled '
-              'until the store packages load, and this capture blocks the store host');
+        if (!popBefore && canPopRoute(t)) {
+          await shotScreen('mock');
+        } else {
+          _gap(dirPath, 'mock', 'the timed-mock card is there but pushed no route; it is '
+              'disabled until the store packages load, and this capture blocks the store host');
         }
       }
     }
@@ -602,9 +635,14 @@ void main() {
           debugPrint('NOTE pro: no Go Pro row on the Settings tab');
         } else {
           debugPrint('STEP pro');
+          final popBefore = canPopRoute(t);
           await t.tapAt(pro);
           await pumpFor(t, 3000);
-          await shotScreen('pro');
+          if (!popBefore && canPopRoute(t)) {
+            await shotScreen('pro');
+          } else {
+            _gap(dirPath, 'pro', 'the Go Pro row is there but pushed no route');
+          }
         }
       } else {
         debugPrint('NOTE pro: the shell bar was not on screen to reach Settings');
