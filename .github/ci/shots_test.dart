@@ -286,18 +286,46 @@ Offset? proRow(WidgetTester t) {
   return null;
 }
 
-// Whether a route is stacked on top of the shell. This is the only arrival signal
-// a scroll cannot fake: a scroll changes the pixels and the texts, and it can move
-// the tapped row out of view, so a frame check or a text check reads a scroll as a
-// navigation. A screen that is genuinely new was pushed, so the navigator is asked.
-bool canPopRoute(WidgetTester t) {
+// Where the navigation stack stands: how many routes are stacked, and which one is
+// on top. Both, because neither alone is arrival. Depth alone misses a replace, which
+// keeps the depth and swaps the screen. canPop alone is wrong at depth two: standing
+// on a pushed screen, every push is canPop-true before and after the tap, so a correct
+// tap read as no navigation and the screen behind it became unphotographable.
+class StackTop {
+  const StackTop(this.depth, this.top);
+  final int depth;
+  final String top;
+  @override
+  String toString() => 'depth $depth, top $top';
+}
+
+// The pages-based navigator's stack, or null when this navigator does not use the
+// pages API. Null is not "no navigation": it means this walker cannot judge arrival
+// here, and the caller records a named gap instead of guessing from a boolean that
+// means something else.
+StackTop? stackTop(WidgetTester t) {
   final f = find.byType(Navigator);
-  if (f.evaluate().isEmpty) return false;
+  if (f.evaluate().isEmpty) return null;
   try {
-    return t.state<NavigatorState>(f.first).canPop();
+    final pages = t.state<NavigatorState>(f.first).widget.pages;
+    if (pages.isEmpty) return null;
+    final last = pages.last;
+    final name = last.name == null ? '' : ':${last.name}';
+    final key = last.key == null ? '' : '#${last.key}';
+    return StackTop(pages.length, '${last.runtimeType}$name$key');
   } catch (_) {
-    return false;
+    return null;
   }
+}
+
+// Which arrival fact fired, or null when neither did. Pure, so the test suite can
+// hold the cases: a push at depth one, a push from depth two, a replace that keeps
+// the depth, and a tap that changed nothing.
+String? arrivalReason(StackTop? before, StackTop? after) {
+  if (before == null || after == null) return null;
+  if (after.depth > before.depth) return 'depth ${before.depth} -> ${after.depth}';
+  if (after.top != before.top) return 'the top of the stack changed to ${after.top}';
+  return null;
 }
 
 void _gap(String dirPath, String id, String why, {String reason = 'no-arrival'}) {
@@ -569,13 +597,15 @@ void main() {
       final cta = ctaButton(t);
       if (cta != null) {
         debugPrint('STEP cta');
-        final popBefore = canPopRoute(t);
+        final before = stackTop(t);
         await t.tapAt(cta);
         await pumpFor(t, 3000);
-        if (!popBefore && canPopRoute(t)) {
+        final why = arrivalReason(before, stackTop(t));
+        if (why != null) {
+          debugPrint('ARRIVED $why');
           await shotScreen('cta');
         } else {
-          _gap(dirPath, 'cta', 'the tap pushed no route (canPop before=$popBefore)');
+          _gap(dirPath, 'cta', 'the tap changed nothing on the navigation stack');
         }
       }
     }
@@ -590,13 +620,15 @@ void main() {
       final row = midRow(t);
       if (row != null) {
         debugPrint('STEP row');
-        final popBefore = canPopRoute(t);
+        final before = stackTop(t);
         await t.tapAt(row);
         await pumpFor(t, 2500);
-        if (!popBefore && canPopRoute(t)) {
+        final why = arrivalReason(before, stackTop(t));
+        if (why != null) {
+          debugPrint('ARRIVED $why');
           await shotScreen('detail');
         } else {
-          _gap(dirPath, 'detail', 'the tap pushed no route (canPop before=$popBefore)');
+          _gap(dirPath, 'detail', 'the tap changed nothing on the navigation stack');
         }
       }
     }
@@ -661,10 +693,12 @@ void main() {
         debugPrint('NOTE mock: the home screen shows no timed-mock card');
       } else {
         debugPrint('STEP mock');
-        final popBefore = canPopRoute(t);
+        final before = stackTop(t);
         await t.tapAt(mock);
         await pumpFor(t, 3500);
-        if (!popBefore && canPopRoute(t)) {
+        final why = arrivalReason(before, stackTop(t));
+        if (why != null) {
+          debugPrint('ARRIVED $why');
           await shotScreen('mock');
         } else {
           _gap(dirPath, 'mock', 'the timed-mock card is there but pushed no route; it is '
