@@ -300,10 +300,10 @@ bool canPopRoute(WidgetTester t) {
   }
 }
 
-void _gap(String dirPath, String id, String why) {
+void _gap(String dirPath, String id, String why, {String reason = 'no-arrival'}) {
   debugPrint('GAP $id: $why; no frame is named $id');
   File('$dirPath/manifest.txt')
-      .writeAsStringSync('- $id#0 not-applicable:no-arrival\n', mode: FileMode.append);
+      .writeAsStringSync('- $id#0 not-applicable:$reason\n', mode: FileMode.append);
 }
 
 /// Bring the home screen back to the top of its own content.
@@ -642,7 +642,9 @@ void main() {
         debugPrint('STEP results');
         await shotScreen('results');
       } else {
-        debugPrint('NOTE results: the round did not reach its score card');
+        // A note the verifier cannot see is a silent shortfall: the set is one screen
+        // short and the guard has no line saying so.
+        _gap(dirPath, 'results', 'the round did not reach its score card');
       }
     }
     if (n < 9) {
@@ -691,7 +693,8 @@ void main() {
           // the row stays in the table as coverage and the store set goes without
           // it. Six honest frames beat seven with a broken one.
           debugPrint('STEP pro: reached, deliberately not photographed');
-          _gap(dirPath, 'pro', 'the Pro screen is a paywall and its plans did not load');
+          _gap(dirPath, 'pro', 'the Pro screen is a paywall and its plans did not load',
+              reason: 'paywall');
         }
       } else {
         debugPrint('NOTE pro: the shell bar was not on screen to reach Settings');
