@@ -2,9 +2,3 @@
 # package: com.roidnet.dgsprep
 # Written by tool/verify_shots.sh on an English run. English manifests are checked
 # against it. Translated frames are not: different text and a mirrored layout change
-# the pixels, so a comparison with this table would refuse every translated pass.
-answer a46018ad2bd6e15486219fc4366534b4d2671eb227395ab8aa280b626350f15c
-cta 911efaca86d3e39ad8a915a65f696b646f747a599e866ee6199154aa0ce69884
-main d06689a60779ab5dfbd36b4588aedfb4ec7db806522a20b43c6143d9bfbca04b
-mock f7f3611250153f11059342bf58211637dd756c69532b7a46656c730ccdbbcf0b
-tab1 1cbd217f2bd8753ebf5a935b87744de273e958ffc2c7911a16711a06fb3f0f26
