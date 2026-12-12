@@ -4,7 +4,7 @@ DGS'ye çalışırken tek yerde soru, çözüm ve deneme.
 
 - Her soruda açıklamalı çözüm
 - Süreli deneme sınavı
-- Konu bazlı ilerleme ve yanlış listesi
+- Her soru bankası için ilerleme
 - İnternet olmadan çalışır
 - Hesap ve kayıt yok
 

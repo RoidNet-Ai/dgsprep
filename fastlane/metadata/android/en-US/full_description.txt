@@ -4,7 +4,7 @@ Practice for the Turkish DGS (vertical transfer) exam in one place.
 
 - Explained answer for every question
 - Timed mock exam
-- Topic progress and a wrong-answers list
+- Progress for each question bank
 - Works offline
 - No account
 
