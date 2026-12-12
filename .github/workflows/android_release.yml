@@ -152,12 +152,20 @@ jobs:
       - name: Release gate
         run: python3 tools/release_gate.py --app-dir .
 
+      # --no-pub is deliberately not passed to the builds below. A release build
+      # strips the plugins that come from dev_dependencies, and with --no-pub the tool
+      # reuses the plugin list it wrote for a debug/pub-get run instead of the release
+      # one, so GeneratedPluginRegistrant.java still names integration_test while the
+      # release classpath no longer carries it: javac fails on
+      # dev.flutter.plugins.integration_test.IntegrationTestPlugin (flutter/flutter#169336).
+      # The walker keeps integration_test as a dev dependency; pub during the build is
+      # what keeps it out of the release registrant.
       - name: Build Release AAB
         if: ${{ github.event.inputs.build_type == 'aab' || github.event.inputs.build_type == 'both' }}
         # RevenueCat public SDK keys come from repo secrets (set by the repo
         # owner); empty secrets build fine with purchases disabled.
         run: >
-          flutter build appbundle --release --no-pub
+          flutter build appbundle --release
           --dart-define-from-file=revenuecat.dart_defines.json ${{ steps.adflags.outputs.flags }}
 
 
@@ -165,7 +173,7 @@ jobs:
       - name: Build Release APK
         if: ${{ github.event.inputs.build_type == 'apk' || github.event.inputs.build_type == 'both' }}
         run: >
-          flutter build apk --release --target-platform android-arm64 --no-pub
+          flutter build apk --release --target-platform android-arm64
           --dart-define-from-file=revenuecat.dart_defines.json ${{ steps.adflags.outputs.flags }}
 
 
