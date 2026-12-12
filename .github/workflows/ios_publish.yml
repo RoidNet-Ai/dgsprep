@@ -78,10 +78,13 @@ jobs:
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: |
-          ARGS=""
           if [ "${{ inputs.skip_build }}" = "true" ]; then
-            ARGS="--skip-build"
+            python3 tools/ios/asc_publish.py --skip-build
           else
-            ARGS="--ipa $(ls build/ios/ipa/*.ipa | head -1)"
+            # The artifact is named after the app ("DGS Prep.ipa"), so the path is
+            # quoted: an unquoted expansion split it at the space and the script
+            # saw two arguments.
+            IPA=$(ls build/ios/ipa/*.ipa | head -1)
+            test -n "$IPA" || { echo "no .ipa in build/ios/ipa"; exit 1; }
+            python3 tools/ios/asc_publish.py --ipa "$IPA"
           fi
-          python3 tools/ios/asc_publish.py $ARGS
