@@ -1,0 +1,1 @@
+üniversite,sınav,matematik,geometri,paragraf,sözel,mantık,çalışma,test,fakülte,lisans,önlisans

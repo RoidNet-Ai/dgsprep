@@ -1,0 +1,1 @@
+transfer,vertical,university,turkish,questions,practice,test,exam,math,geometry,verbal,study
