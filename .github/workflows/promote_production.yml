@@ -10,6 +10,14 @@ on:
         description: 'Release name shown in Play Console'
         required: true
         default: '1.0.4'
+      release_status:
+        description: 'draft leaves the production release unpublished; completed submits it for review'
+        required: true
+        default: 'draft'
+        type: choice
+        options:
+          - draft
+          - completed
 
 permissions:
   contents: read
@@ -25,6 +33,7 @@ jobs:
           PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
           VC: ${{ github.event.inputs.version_code }}
           RN: ${{ github.event.inputs.release_name }}
+          RS: ${{ github.event.inputs.release_status }}
         run: |
           printf '%s' "$PLAY_SA_JSON" > play-sa.json
           python3 - <<'PY'
@@ -37,13 +46,13 @@ jobs:
           s = AuthorizedSession(c)
           B = ('https://androidpublisher.googleapis.com/androidpublisher/'
                'v3/applications/com.roidnet.dgsprep')
-          vc = os.environ['VC']; rn = os.environ['RN']
+          vc = os.environ['VC']; rn = os.environ['RN']; rs = os.environ['RS']
           e = s.post(B + '/edits', json={})
           print('EDIT', e.status_code, e.text[:300])
           if e.status_code != 200: sys.exit(1)
           eid = e.json()['id']
           body = {'track': 'production', 'releases': [
-              {'name': rn, 'versionCodes': [vc], 'status': 'draft'}]}
+              {'name': rn, 'versionCodes': [vc], 'status': rs}]}
           t = s.put(B + f'/edits/{eid}/tracks/production', json=body)
           print('TRACK_PUT', t.status_code, t.text[:500])
           if t.status_code != 200:
