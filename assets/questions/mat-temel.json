@@ -1505,12 +1505,12 @@
    "q": "450 sayısının %15'si kaçtır?",
    "choices": [
     "383",
-    "67",
+    "67,5",
     "82",
     "675"
    ],
    "answer": 1,
-   "explanation": "450 x 15/100 = 67."
+   "explanation": "450 x 15/100 = 67,5."
   },
   {
    "id": "mat-temel-127",

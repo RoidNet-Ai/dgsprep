@@ -472,13 +472,13 @@
    "id": "mat-problemler-040",
    "q": "Bir musluk boş havuzu 10 saatte dolduruyor. Aynı musluk 30 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
    "choices": [
+    "3",
     "3/30",
     "10/30",
-    "3/10",
-    "1/10"
+    "3/10"
    ],
-   "answer": 2,
-   "explanation": "Saatte 1/10'si dolar; 30 saatte 30/10 = 3/10 dolar."
+   "answer": 0,
+   "explanation": "Saatte 1/10'si dolar; 30 saatte 30/10 = 3 havuz dolar."
   },
   {
    "id": "mat-problemler-041",
@@ -652,13 +652,13 @@
    "id": "mat-problemler-055",
    "q": "Bir musluk boş havuzu 6 saatte dolduruyor. Aynı musluk 18 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
    "choices": [
+    "3",
     "6/18",
     "3/6",
-    "3/18",
-    "1/6"
+    "3/18"
    ],
-   "answer": 1,
-   "explanation": "Saatte 1/6'si dolar; 18 saatte 18/6 = 3/6 dolar."
+   "answer": 0,
+   "explanation": "Saatte 1/6'si dolar; 18 saatte 18/6 = 3 havuz dolar."
   },
   {
    "id": "mat-problemler-056",
@@ -736,37 +736,37 @@
    "id": "mat-problemler-062",
    "q": "Bir musluk boş havuzu 4 saatte dolduruyor. Aynı musluk 12 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
    "choices": [
+    "3",
     "1/4",
-    "3/12",
     "4/12",
     "3/4"
    ],
-   "answer": 3,
-   "explanation": "Saatte 1/4'si dolar; 12 saatte 12/4 = 3/4 dolar."
+   "answer": 0,
+   "explanation": "Saatte 1/4'si dolar; 12 saatte 12/4 = 3 havuz dolar."
   },
   {
    "id": "mat-problemler-063",
    "q": "Bir musluk boş havuzu 8 saatte dolduruyor. Aynı musluk 24 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
    "choices": [
+    "3",
     "8/24",
     "3/24",
-    "3/8",
-    "1/8"
+    "3/8"
    ],
-   "answer": 2,
-   "explanation": "Saatte 1/8'si dolar; 24 saatte 24/8 = 3/8 dolar."
+   "answer": 0,
+   "explanation": "Saatte 1/8'si dolar; 24 saatte 24/8 = 3 havuz dolar."
   },
   {
    "id": "mat-problemler-064",
    "q": "Bir musluk boş havuzu 4 saatte dolduruyor. Aynı musluk 8 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
    "choices": [
+    "2",
     "4/8",
     "1/4",
-    "2/4",
-    "2/8"
+    "3"
    ],
-   "answer": 2,
-   "explanation": "Saatte 1/4'si dolar; 8 saatte 8/4 = 2/4 dolar."
+   "answer": 0,
+   "explanation": "Saatte 1/4'si dolar; 8 saatte 8/4 = 2 havuz dolar."
   },
   {
    "id": "mat-problemler-065",
@@ -856,13 +856,13 @@
    "id": "mat-problemler-072",
    "q": "Bir musluk boş havuzu 6 saatte dolduruyor. Aynı musluk 12 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
    "choices": [
+    "2",
     "2/12",
-    "1/6",
     "6/12",
     "2/6"
    ],
-   "answer": 3,
-   "explanation": "Saatte 1/6'si dolar; 12 saatte 12/6 = 2/6 dolar."
+   "answer": 0,
+   "explanation": "Saatte 1/6'si dolar; 12 saatte 12/6 = 2 havuz dolar."
   },
   {
    "id": "mat-problemler-073",
@@ -916,13 +916,13 @@
    "id": "mat-problemler-077",
    "q": "Bir musluk boş havuzu 12 saatte dolduruyor. Aynı musluk 24 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
    "choices": [
+    "2",
     "1/12",
     "12/24",
-    "2/12",
-    "2/24"
+    "2/12"
    ],
-   "answer": 2,
-   "explanation": "Saatte 1/12'si dolar; 24 saatte 24/12 = 2/12 dolar."
+   "answer": 0,
+   "explanation": "Saatte 1/12'si dolar; 24 saatte 24/12 = 2 havuz dolar."
   },
   {
    "id": "mat-problemler-078",
@@ -1144,13 +1144,13 @@
    "id": "mat-problemler-096",
    "q": "Bir musluk boş havuzu 8 saatte dolduruyor. Aynı musluk 16 saat açık bırakılırsa havuzun kaçta kaçı dolar?",
    "choices": [
+    "2",
     "1/8",
-    "2/16",
     "2/8",
     "8/16"
    ],
-   "answer": 2,
-   "explanation": "Saatte 1/8'si dolar; 16 saatte 16/8 = 2/8 dolar."
+   "answer": 0,
+   "explanation": "Saatte 1/8'si dolar; 16 saatte 16/8 = 2 havuz dolar."
   },
   {
    "id": "mat-problemler-097",
