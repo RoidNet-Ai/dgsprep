@@ -11,7 +11,7 @@ class S {
   static String lang = 'en';
 
   /// Looks a key up and fills `{placeholders}`. In Arabic a numeric count
-  /// takes one of four forms (واحد / اثنان / 3-10 / 11+), plus an oblique
+  /// takes one of four forms (واحد / اثنان / ٣-١٠ / ١١+), plus an oblique
   /// dual after a preposition, so counts go through [_arCountForms].
   static String t(String key, [Map<String, String> args = const {}]) {
     // A key that is missing from the table shows as its own name, not as blank
@@ -184,7 +184,7 @@ class S {
           'hours before the end of the current period. Manage or cancel it any '
           'time in Google Play.',
       'ar': 'تُخصم قيمة الاشتراك من حساب Google Play عند التأكيد. يتجدد الاشتراك '
-          'تلقائياً ما لم تُلغِه قبل 24 ساعة على الأقل من نهاية الفترة الحالية. '
+          'تلقائياً ما لم تُلغِه قبل ٢٤ ساعة على الأقل من نهاية الفترة الحالية. '
           'يمكنك إدارته أو إلغاؤه في أي وقت من Google Play.'
     },
     'iapNote': {'en': 'Payment is processed by the app store. Manage or cancel in your store account settings.', 'ar': 'تتم معالجة الدفع عبر متجر التطبيقات. يمكنك الإدارة أو الإلغاء من إعدادات حسابك في المتجر.', 'tr': 'Ödeme uygulama mağazası tarafından işlenir. Mağaza hesap ayarlarından yönetebilir veya iptal edebilirsin.'},
