@@ -618,6 +618,12 @@ void main() {
     await sp.setInt('best_mock', 88);
     await sp.setString('mock_free_day', _ds(0));
     await sp.setBool('is_premium', true);
+    // The app opens a paywall once on a first launch (PaywallPage.showOnce with
+    // this flag, added 18 December). On a fresh simulator that popup covers the
+    // home screen, the tab bar never resolves, and the walk dies at 'tabs'. The
+    // paywall is still captured deliberately as 'pro' from Settings, so this
+    // suppresses the automatic popup without dropping a screen from the set.
+    await sp.setBool('pw_shown_first', true);
     await sp.setString('uiLang', shotLang);
     await Future.any([app.main(), Future<void>.delayed(const Duration(seconds: 45))]);
     await pumpFor(t, 7000);
