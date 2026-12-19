@@ -26,7 +26,7 @@ class AdConfig {
 
   static String get bannerAdUnitId => (!testAds)
       ? (_isIos ? _bannerIosRelease : _bannerAndroidRelease)
-      : (_bannerIosTest);
+      : ('');
 
   static bool get hasBanner => bannerAdUnitId.isNotEmpty;
 
