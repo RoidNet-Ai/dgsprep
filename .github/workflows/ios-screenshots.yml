@@ -38,6 +38,10 @@ jobs:
           sudo sh -c 'printf "127.0.0.1 googleads.g.doubleclick.net\n127.0.0.1 pagead2.googlesyndication.com\n127.0.0.1 googleads4.g.doubleclick.net\n127.0.0.1 www.googleadservices.com\n127.0.0.1 admob-gmats.uc.r.appspot.com\n127.0.0.1 fundingchoicesmessages.google.com\n127.0.0.1 api.revenuecat.com\n" >> /etc/hosts'
       - name: Capture
         id: capture
+        # A stuck attempt used to run until the job timeout, because nothing inside the
+        # step had a budget of its own. This is that budget: two device kinds, each with
+        # a boot check, a walk and at most one retry of a fast failure.
+        timeout-minutes: 60
         env:
           LANG_CODE: ${{ github.event.inputs.lang }}
         run: |
@@ -53,32 +57,60 @@ jobs:
           for entry in "phone:$PHONE" "pad:$PAD"; do
             kind=${entry%%:*}; UDID=${entry#*:}
             if [ "${{ github.event.inputs.device || 'both' }}" != "both" ] && [ "${{ github.event.inputs.device }}" != "$kind" ]; then continue; fi
+            # Wait for the device to say it is booted instead of sleeping a fixed 25
+            # seconds and hoping. An under-slept device is what made a walk hang until
+            # the capture alarm, and the alarm is 25 minutes of a paid runner spent
+            # learning something a boot check answers in one. bootstatus returns as soon
+            # as the device is ready, and fails here if it never is.
             xcrun simctl boot "$UDID" || true
-            sleep 25
+            if ! perl -e 'alarm 300; exec @ARGV' xcrun simctl bootstatus "$UDID" -b; then
+              echo "::error::$kind simulator $UDID did not finish booting within 5 minutes; not capturing it"
+              exit 1
+            fi
             if [ "$LANG_CODE" != "en" ]; then
               perl -e 'alarm 90; exec @ARGV' xcrun simctl spawn "$UDID" defaults write -g AppleLanguages -array "$LANG_CODE" || true
               perl -e 'alarm 90; exec @ARGV' xcrun simctl spawn "$UDID" defaults write -g AppleLocale -string "$LOC" || true
               xcrun simctl shutdown "$UDID" || true
-              sleep 5
+              # Wait for the shutdown to land before booting again, rather than sleeping
+              # 45 seconds across two fixed pauses: the reboot is the step that has to
+              # complete, and it is the one that can be waited on.
+              for _ in $(seq 1 60); do
+                xcrun simctl list devices | grep -q "$UDID.*Booted" || break
+                sleep 1
+              done
               xcrun simctl boot "$UDID" || true
-              sleep 40
+              if ! perl -e 'alarm 300; exec @ARGV' xcrun simctl bootstatus "$UDID" -b; then
+                echo "::error::$kind simulator $UDID did not come back after the locale change; not capturing it"
+                exit 1
+              fi
             fi
             SHOTS=/tmp/shots/${kind}_${LANG_CODE}
             # The capture rule is one script, shared by every repo and pinned by
             # its sha256 in test/capture_rule_test.dart. Do not inline a copy here.
             . scripts/capture_done.sh
+            # One retry, and only for a failure that came back fast. A walk that burned
+            # the alarm is a walk that hung: running it again spends the same 25 minutes
+            # to learn the same thing, which is how a failing capture came to cost 30-45
+            # minutes a run. A build or boot that fails inside the first few minutes is
+            # the kind a second attempt can actually fix.
             attempt=0
             while [ "$attempt" -lt 2 ]; do
               attempt=$((attempt + 1))
+              started=$(date +%s)
               if perl -e "alarm $CAPTURE_ALARM_SECONDS; exec @ARGV" flutter test integration_test/shots_test.dart -d "$UDID" --dart-define=SHOT_DIR="$SHOTS" --dart-define=SHOT_LANG=${LANG_CODE} --dart-define=SHOT_KIND=${kind}; then
                 break
               fi
+              spent=$(( $(date +%s) - started ))
               if capture_done "$SHOTS"; then
                 echo "::warning::flutter test exited non-zero for $kind after a complete capture; keeping the set the walker wrote"
                 break
               fi
-              echo "::warning::capture attempt $attempt of 2 failed for $kind"
-              sleep 15
+              if [ "$spent" -ge 300 ]; then
+                echo "::error::$kind capture ran ${spent}s before failing with no complete set; not retrying a long failure"
+                exit 1
+              fi
+              echo "::warning::capture attempt $attempt of 2 failed for $kind after ${spent}s"
+              sleep 5
             done
             if ! capture_done "$SHOTS"; then echo "::error::capture produced no complete set for $kind"; exit 1; fi
             xcrun simctl shutdown "$UDID" || true
