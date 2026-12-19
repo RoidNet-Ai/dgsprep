@@ -1,0 +1,71 @@
+name: iOS capture smoke
+
+# Cheap early warning for the store-art capture lane.
+#
+# Why this exists: the full capture runs only when someone asks for store art, so a
+# modal that covers the home screen can break it for days. A first-open paywall
+# landed on 18 December and the lane went unrun for eight days: the walk photographed
+# the paywall as "main" and then found no tab bar to tap. The full capture costs
+# about 35 macOS minutes a run, which is too much to run on every push to find that
+# out. This runs the same walker prologue, with no fixtures and no seeded
+# preferences, and stops the moment the tab bar resolves.
+#
+# It runs on lib/ changes and on any change to the capture workflow or the walker
+# itself, so a harness edit cannot land unrun either.
+
+on:
+  push:
+    paths:
+      - 'lib/**'
+      - '.github/ci/shots_test.dart'
+      - '.github/workflows/ios-screenshots.yml'
+      - '.github/workflows/ios-capture-smoke.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
+jobs:
+  smoke:
+    runs-on: macos-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - name: Prepare test
+        run: |
+          mkdir -p integration_test && cp .github/ci/shots_test.dart integration_test/shots_test.dart
+          flutter pub get
+          flutter pub add 'dev:integration_test:{"sdk":"flutter"}' || true
+          flutter pub get
+      - name: Boot a simulator that has never run this app
+        run: |
+          PHONE=$(xcrun simctl list devices available | grep -E "iPhone [0-9]+ Pro Max" | tail -1 | sed -E 's/^ *(.*) \(([0-9A-F-]{36})\).*/\2/')
+          [ -n "$PHONE" ] || { echo "::error::no iPhone Pro Max simulator is available"; exit 1; }
+          # A device that has never had this app installed is the state a store-art
+          # capture starts in, and the state that hid the paywall. Nothing is seeded
+          # into it here on purpose: a seeded simulator is the thing that lied.
+          xcrun simctl boot "$PHONE" || true
+          if ! perl -e 'alarm 300; exec @ARGV' xcrun simctl bootstatus "$PHONE" -b; then
+            echo "::error::the simulator did not finish booting within 5 minutes"
+            exit 1
+          fi
+          echo "PHONE=$PHONE" >> "$GITHUB_ENV"
+      - name: The home screen must be reachable on a first launch
+        run: |
+          set -o pipefail
+          perl -e 'alarm 900; exec @ARGV' flutter test integration_test/shots_test.dart \
+            -d "$PHONE" \
+            --dart-define=SMOKE=1 \
+            --dart-define=SHOT_LANG=en \
+            --dart-define=SHOT_KIND=phone \
+            --dart-define=SHOT_DIR=/tmp/smoke-shots 2>&1 | tee /tmp/smoke.log
+          if ! grep -q 'SMOKE ok:' /tmp/smoke.log; then
+            echo "::error title=Home screen not reachable::the walk could not reach the tab bar on a first launch. Read the lines above: this is the shape that breaks the store-art capture, where the app launches and draws but a modal covers the home screen."
+            exit 1
+          fi
+          grep 'SMOKE ok:' /tmp/smoke.log

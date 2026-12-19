@@ -12,6 +12,15 @@ import 'package:integration_test/integration_test.dart';
 import 'package:dgsprep/main.dart' as app;
 import 'package:dgsprep/app.dart' as dgsapp;
 
+/// Smoke mode: prove the walk can reach the home screen on a first launch, then stop.
+///
+/// The store-art capture only runs when someone asks for store art, so a modal that
+/// covers the home screen can break it for days. This mode is the cheap early
+/// warning: same prologue as the capture, no fixtures, no seeded preferences, and it
+/// stops as soon as the tab bar resolves. `--dart-define=SMOKE=1`; absent the define
+/// nothing changes, so a capture run is byte for byte what it was.
+const bool smokeMode = bool.fromEnvironment('SMOKE');
+
 Future<void> pumpFor(WidgetTester t, int ms) async {
   for (var i = 0; i < ms ~/ 100; i++) {
     await t.pump(const Duration(milliseconds: 100));
@@ -602,6 +611,12 @@ void main() {
       return ok;
     }
     final sp = await SharedPreferences.getInstance();
+    // Smoke mode proves the walk can reach the home screen and then stops. It runs
+    // with no fixtures and no seeded preferences on purpose: a seeded simulator is
+    // what hid the first-open paywall from this lane, because the seed made the
+    // popup irrelevant while a real first launch was covered by it. Absent the
+    // define nothing below changes.
+    if (!smokeMode) {
     // Fixture: a plausible used device, for screenshots only. Never runs in a real install.
     final _dn = DateTime.now();
     String _ds(int ago) {
@@ -625,12 +640,15 @@ void main() {
     // suppresses the automatic popup without dropping a screen from the set.
     await sp.setBool('pw_shown_first', true);
     await sp.setString('uiLang', shotLang);
+    }
     await Future.any([app.main(), Future<void>.delayed(const Duration(seconds: 45))]);
     await pumpFor(t, 7000);
 
+    var closedModals = 0;
     for (var k = 0; k < 3; k++) {
       final c = closeIcon(t);
       if (c == null) break;
+      closedModals++;
       debugPrint('STEP close');
       await t.tapAt(c);
       await pumpFor(t, 2000);
@@ -662,6 +680,20 @@ void main() {
       steps++;
     }
     final tabs0 = navTargets(t);
+    // A modal that opened after onboarding covers the home screen without being a
+    // crash: the app launched, drew, and never reached the walk's first step. That is
+    // the shape that broke this lane, so smoke mode checks the modal is dismissible
+    // and that the bar resolves once it is gone.
+    if (smokeMode && tabs0.length < 2) {
+      for (var k = 0; k < 3; k++) {
+        final c = closeIcon(t);
+        if (c == null) break;
+        closedModals++;
+        debugPrint('STEP close after onboarding');
+        await t.tapAt(c);
+        await pumpFor(t, 2000);
+      }
+    }
     await shotScreen('main',
         at: tabs0.isEmpty ? null : tabs0.first,
         expect: tabs0.isEmpty ? null : navLabelAt(t, tabs0.first));
@@ -672,6 +704,11 @@ void main() {
       throw StateError('home screen not reached: ${tabs.length} tabs after onboarding');
     }
     debugPrint('STEP tabs ${tabs.length} lang=$shotLang');
+    if (smokeMode) {
+      debugPrint('SMOKE ok: home reached with ${tabs.length} tabs after $steps onboarding '
+          'step(s) and $closedModals dismissed modal(s), with no fixtures seeded');
+      return;
+    }
     final home = tabs.first;
     var tabNo = 0;
     for (final p in tabs) {
