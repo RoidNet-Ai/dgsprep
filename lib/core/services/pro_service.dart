@@ -13,7 +13,8 @@ import '../config/iap_config.dart';
 /// real lessons, question banks and answered states instead of rows with a lock
 /// on them. Only the capture workflow passes this define; a release build never
 /// sets it, so shipped users are gated exactly as before.
-const bool captureUnlocked = bool.fromEnvironment('SHOTS_UNLOCKED');
+const bool captureUnlocked =
+    bool.fromEnvironment('SHOTS_UNLOCKED') && !kReleaseMode;
 
 class ProService {
   ProService._();
@@ -38,7 +39,8 @@ class ProService {
     _initialized = true;
     try {
       final prefs = await SharedPreferences.getInstance();
-      proNotifier.value = captureUnlocked ||
+      proNotifier.value =
+          captureUnlocked ||
           (prefs.getBool(IAPConfig.premiumStatusKey) ?? false);
     } catch (_) {}
     final isTest = !kIsWeb && Platform.environment.containsKey('FLUTTER_TEST');
@@ -77,8 +79,9 @@ class ProService {
   /// after this, so onboarding and the paywall can carry on.
   static const Duration storeTimeout = Duration(seconds: 5);
 
-  static Future<Offering?> offering(
-      [String id = IAPConfig.offeringDefault]) async {
+  static Future<Offering?> offering([
+    String id = IAPConfig.offeringDefault,
+  ]) async {
     final override = offeringOverride;
     if (override != null) {
       try {
