@@ -88,25 +88,30 @@ class ProService {
       }
     }
     if (!_supported || !IAPConfig.isConfigured) return null;
+    // The store call is fired off, not awaited here: awaiting it inside this function
+    // means a store that never answers keeps this function from ever returning, and
+    // the timeout below cannot help because it only completes `wait`, not the function.
+    // That is exactly how a capture run came to sit on the onboarding button for 25
+    // minutes: the button awaited a future that was never returned.
     final wait = Completer<Offering?>();
     _offeringWait = wait;
     _offeringTimer = Timer(storeTimeout, () {
       if (!wait.isCompleted) wait.complete(null);
     });
-    try {
-      final o = await Purchases.getOfferings();
-      if (!wait.isCompleted) {
-        wait.complete(id == IAPConfig.offeringDefault
-            ? (o.all[IAPConfig.offeringDefault] ?? o.current)
-            : o.all[id]);
-      }
-    } catch (_) {
-      if (!wait.isCompleted) wait.complete(null);
-    } finally {
+    void finish(Offering? o) {
+      if (!wait.isCompleted) wait.complete(o);
       _offeringTimer?.cancel();
       _offeringTimer = null;
       if (identical(_offeringWait, wait)) _offeringWait = null;
     }
+
+    Purchases.getOfferings().then((o) {
+      finish(id == IAPConfig.offeringDefault
+          ? (o.all[IAPConfig.offeringDefault] ?? o.current)
+          : o.all[id]);
+    }).catchError((Object _) {
+      finish(null);
+    });
     return wait.future;
   }
 
