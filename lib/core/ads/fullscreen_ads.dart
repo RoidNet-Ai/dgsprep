@@ -115,7 +115,7 @@ class FullScreenAds {
     _interLoading = true;
     InterstitialAd.load(
       adUnitId: AdConfig.interstitialAdUnitId,
-      request: const AdRequest(),
+      request: const AdRequest(nonPersonalizedAds: true),
       adLoadCallback: InterstitialAdLoadCallback(
         onAdLoaded: (ad) {
           _interstitial = ad;
@@ -141,7 +141,7 @@ class FullScreenAds {
       final completer = Completer<InterstitialAd?>();
       InterstitialAd.load(
         adUnitId: AdConfig.interstitialAdUnitId,
-        request: const AdRequest(),
+        request: const AdRequest(nonPersonalizedAds: true),
         adLoadCallback: InterstitialAdLoadCallback(
           onAdLoaded: (ad) => completer.complete(ad),
           onAdFailedToLoad: (_) => completer.complete(null),
@@ -236,7 +236,7 @@ class FullScreenAds {
     _aoLoading = true;
     AppOpenAd.load(
       adUnitId: AdConfig.appOpenAdUnitId,
-      request: const AdRequest(),
+      request: const AdRequest(nonPersonalizedAds: true),
       adLoadCallback: AppOpenAdLoadCallback(
         onAdLoaded: (ad) {
           _appOpen = ad;
@@ -322,7 +322,7 @@ class FullScreenAds {
       final completer = Completer<AppOpenAd?>();
       AppOpenAd.load(
         adUnitId: AdConfig.appOpenAdUnitId,
-        request: const AdRequest(),
+        request: const AdRequest(nonPersonalizedAds: true),
         adLoadCallback: AppOpenAdLoadCallback(
           onAdLoaded: (ad) => completer.complete(ad),
           onAdFailedToLoad: (_) => completer.complete(null),
@@ -361,7 +361,7 @@ class FullScreenAds {
     final completer = _RewardSession(onEarned);
     RewardedAd.load(
       adUnitId: AdConfig.rewardedAdUnitId,
-      request: const AdRequest(),
+      request: const AdRequest(nonPersonalizedAds: true),
       rewardedAdLoadCallback: RewardedAdLoadCallback(
         onAdLoaded: (ad) {
           ad.fullScreenContentCallback = FullScreenContentCallback(

@@ -22,15 +22,11 @@ class AdConfig {
   static const String _bannerIosRelease =
       String.fromEnvironment('ADMOB_BANNER_IOS', defaultValue: '');
 
-  static const String _bannerAndroidTest =
-      'ca-app-pub-3940256099942544/6300978111';
-  static const String _bannerIosTest = 'ca-app-pub-3940256099942544/2934735716';
-
   static bool get _isIos => defaultTargetPlatform == TargetPlatform.iOS;
 
-  static String get bannerAdUnitId => (kReleaseMode && !testAds)
+  static String get bannerAdUnitId => (!testAds)
       ? (_isIos ? _bannerIosRelease : _bannerAndroidRelease)
-      : (_isIos ? _bannerIosTest : _bannerAndroidTest);
+      : (_bannerIosTest);
 
   static bool get hasBanner => bannerAdUnitId.isNotEmpty;
 
@@ -51,27 +47,15 @@ class AdConfig {
   static const String _rewardedIosRelease =
       String.fromEnvironment('ADMOB_REWARDED_IOS', defaultValue: '');
 
-  static const String _interAndroidTest =
-      'ca-app-pub-3940256099942544/1033173712';
-  static const String _interIosTest = 'ca-app-pub-3940256099942544/4411468910';
-  static const String _appopenAndroidTest =
-      'ca-app-pub-3940256099942544/9257395921';
-  static const String _appopenIosTest =
-      'ca-app-pub-3940256099942544/5575463023';
-  static const String _rewardedAndroidTest =
-      'ca-app-pub-3940256099942544/5224354917';
-  static const String _rewardedIosTest =
-      'ca-app-pub-3940256099942544/1712485313';
-
-  static String get interstitialAdUnitId => (kReleaseMode && !testAds)
+  static String get interstitialAdUnitId => (!testAds)
       ? (_isIos ? _interIosRelease : _interAndroidRelease)
-      : (_isIos ? _interIosTest : _interAndroidTest);
-  static String get appOpenAdUnitId => (kReleaseMode && !testAds)
+      : (_interIosTest);
+  static String get appOpenAdUnitId => (!testAds)
       ? (_isIos ? _appopenIosRelease : _appopenAndroidRelease)
-      : (_isIos ? _appopenIosTest : _appopenAndroidTest);
-  static String get rewardedAdUnitId => (kReleaseMode && !testAds)
+      : (_appopenIosTest);
+  static String get rewardedAdUnitId => (!testAds)
       ? (_isIos ? _rewardedIosRelease : _rewardedAndroidRelease)
-      : (_isIos ? _rewardedIosTest : _rewardedAndroidTest);
+      : (_rewardedIosTest);
 
   static bool get hasInterstitial => interstitialAdUnitId.isNotEmpty;
   static bool get hasAppOpen => appOpenAdUnitId.isNotEmpty;
@@ -94,18 +78,17 @@ class AdConfig {
   static const String _prodNativeIos =
       String.fromEnvironment('ADMOB_NATIVE_IOS');
 
-  static const String _testNativeAndroid =
-      'ca-app-pub-3940256099942544/2247696110';
-  static const String _testNativeIos = 'ca-app-pub-3940256099942544/3986624511';
-
   static String get nativeAdUnitId {
     if (_isIos) {
-      return _prodNativeIos.isNotEmpty ? _prodNativeIos : _testNativeIos;
+      return _prodNativeIos;
     }
-    return _prodNativeAndroid.isNotEmpty
-        ? _prodNativeAndroid
-        : _testNativeAndroid;
+    return _prodNativeAndroid;
   }
 
   static bool get hasNative => nativeAdUnitId.isNotEmpty;
+
+  /// True only when a real unit id is configured for this build.
+  /// No test id is ever used as a fallback: without a real unit the app
+  /// shows no ads at all.
+  static bool get isConfigured => bannerUnitId.isNotEmpty;
 }
