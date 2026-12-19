@@ -21,6 +21,13 @@ class ProService {
   static bool _initialized = false;
   static final ValueNotifier<bool> proNotifier = ValueNotifier(false);
 
+  /// The pending store read and the timer that bounds it. Owned here, rather than
+  /// left inside Future.timeout, so the page that asked can stop it when it goes
+  /// away: a timer that outlives the widget tree kept a disposed paywall's future
+  /// alive for five seconds and failed two widget tests on the binding invariant.
+  static Timer? _offeringTimer;
+  static Completer<Offering?>? _offeringWait;
+
   static bool get _supported =>
       !kIsWeb &&
       (defaultTargetPlatform == TargetPlatform.android ||
@@ -81,15 +88,37 @@ class ProService {
       }
     }
     if (!_supported || !IAPConfig.isConfigured) return null;
+    final wait = Completer<Offering?>();
+    _offeringWait = wait;
+    _offeringTimer = Timer(storeTimeout, () {
+      if (!wait.isCompleted) wait.complete(null);
+    });
     try {
-      final o = await Purchases.getOfferings().timeout(storeTimeout);
-      if (id == IAPConfig.offeringDefault) {
-        return o.all[IAPConfig.offeringDefault] ?? o.current;
+      final o = await Purchases.getOfferings();
+      if (!wait.isCompleted) {
+        wait.complete(id == IAPConfig.offeringDefault
+            ? (o.all[IAPConfig.offeringDefault] ?? o.current)
+            : o.all[id]);
       }
-      return o.all[id];
     } catch (_) {
-      return null;
+      if (!wait.isCompleted) wait.complete(null);
+    } finally {
+      _offeringTimer?.cancel();
+      _offeringTimer = null;
+      if (identical(_offeringWait, wait)) _offeringWait = null;
     }
+    return wait.future;
+  }
+
+  /// The page that asked for an offering has gone away. Stop waiting on the store,
+  /// answer the caller with null, and leave no timer behind. Nothing about what is
+  /// offered, priced or purchased changes: only how long a dead page waits.
+  static void cancelPendingOffering() {
+    final wait = _offeringWait;
+    _offeringWait = null;
+    _offeringTimer?.cancel();
+    _offeringTimer = null;
+    if (wait != null && !wait.isCompleted) wait.complete(null);
   }
 
   /// True when the purchase left the user with Pro.

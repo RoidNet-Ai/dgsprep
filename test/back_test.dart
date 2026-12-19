@@ -1,4 +1,5 @@
 import 'package:dgsprep/app.dart';
+import 'package:dgsprep/core/services/pro_service.dart';
 import 'package:dgsprep/features/onboarding/onboarding_page.dart';
 import 'package:dgsprep/l10n/strings.dart';
 import 'package:dgsprep/widgets/back_scope.dart';
@@ -71,6 +72,10 @@ void main() {
     await t.binding.handlePopRoute();
     await t.pump(const Duration(milliseconds: 300));
     expect(exits, 1);
-    await t.pump(const Duration(seconds: 3));
+    // The paywall asks the store for an offering, and that read is bounded by
+    // ProService.storeTimeout. This widget stays mounted to the end of the test, so
+    // there is no dispose to cancel the read: let it time out instead of leaving the
+    // binding to fail on a pending timer.
+    await t.pump(ProService.storeTimeout + const Duration(seconds: 1));
   });
 }

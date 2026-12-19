@@ -73,6 +73,15 @@ class _PaywallPageState extends State<PaywallPage> {
   bool _loaded = false;
 
   @override
+  void dispose() {
+    // A store read this page started must not outlive it. Without this the five
+    // second timeout keeps running after the paywall is gone, which is a timer
+    // held by a page that no longer exists.
+    ProService.cancelPendingOffering();
+    super.dispose();
+  }
+
+  @override
   void initState() {
     super.initState();
     _load();
