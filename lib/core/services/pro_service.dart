@@ -88,11 +88,28 @@ class ProService {
       }
     }
     if (!_supported || !IAPConfig.isConfigured) return null;
-    // The store call is fired off, not awaited here: awaiting it inside this function
-    // means a store that never answers keeps this function from ever returning, and
-    // the timeout below cannot help because it only completes `wait`, not the function.
-    // That is exactly how a capture run came to sit on the onboarding button for 25
-    // minutes: the button awaited a future that was never returned.
+    return boundedRead(() async {
+      final o = await Purchases.getOfferings();
+      return id == IAPConfig.offeringDefault
+          ? (o.all[IAPConfig.offeringDefault] ?? o.current)
+          : o.all[id];
+    });
+  }
+
+  /// Runs a store read under the timeout, and hands the caller a future that is
+  /// answered whether or not the store ever answers.
+  ///
+  /// The read is fired off, never awaited here. Awaiting it inside this function is
+  /// the bug this shape exists to prevent: a store with no route answers nothing, the
+  /// function never reaches its return, the caller waits on a future it was never
+  /// given, and the timeout completes a completer nobody is listening to. A capture
+  /// run sat on the onboarding button for 25 minutes exactly that way.
+  ///
+  /// Public and taking the read as an argument so a test can pass a read that never
+  /// answers and prove the caller is still answered: the store path itself cannot run
+  /// on the test platform, so a test that used the real one would prove nothing.
+  @visibleForTesting
+  static Future<Offering?> boundedRead(Future<Offering?> Function() read) {
     final wait = Completer<Offering?>();
     _offeringWait = wait;
     _offeringTimer = Timer(storeTimeout, () {
@@ -105,11 +122,7 @@ class ProService {
       if (identical(_offeringWait, wait)) _offeringWait = null;
     }
 
-    Purchases.getOfferings().then((o) {
-      finish(id == IAPConfig.offeringDefault
-          ? (o.all[IAPConfig.offeringDefault] ?? o.current)
-          : o.all[id]);
-    }).catchError((Object _) {
+    read().then(finish).catchError((Object _) {
       finish(null);
     });
     return wait.future;

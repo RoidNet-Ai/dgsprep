@@ -1,5 +1,7 @@
 import 'dart:async';
 
+import 'package:purchases_flutter/purchases_flutter.dart';
+
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:dgsprep/core/services/pro_service.dart';
@@ -22,17 +24,25 @@ void main() {
   });
 
   test('a store that never answers still answers the caller', () async {
-    // The regression this pins: offering() awaited the store call inside itself, so a
-    // store that never answered kept the function from returning at all and the timeout
-    // could not help. A capture run then sat on the onboarding button for 25 minutes.
-    ProService.offeringOverride = () => Completer<dynamic>().future as Future<Never>;
-    addTearDown(() => ProService.offeringOverride = null);
+    // The regression this pins, exactly: offering() awaited the store read inside
+    // itself, so a store that never answered kept the function from returning at all
+    // and the timeout completed a completer nobody was listening to. A capture run
+    // then sat on the onboarding button for 25 minutes and wrote no frames.
     final watch = Stopwatch()..start();
-    final result = await ProService.offering();
+    final result = await ProService.boundedRead(() => Completer<Offering?>().future);
     watch.stop();
     expect(result, isNull);
     expect(watch.elapsed, lessThan(ProService.storeTimeout * 2),
         reason: 'the caller must be answered when the store does not answer');
+  });
+
+  test('a store that answers is passed through, and the timer is dropped', () async {
+    final watch = Stopwatch()..start();
+    final result = await ProService.boundedRead(() async => null);
+    watch.stop();
+    expect(result, isNull);
+    expect(watch.elapsed, lessThan(ProService.storeTimeout),
+        reason: 'an answering store must not wait for the timeout');
   });
 
   test('cancelling when nothing is in flight is harmless', () {
