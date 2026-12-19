@@ -55,10 +55,18 @@ jobs:
             exit 1
           fi
           echo "PHONE=$PHONE" >> "$GITHUB_ENV"
+      # The capture blocks these hosts for the same reason: the app's consent and
+      # store SDKs reach for the network on launch, and on a runner with no route to
+      # them the first frame can stall behind a call that will never answer. The smoke
+      # hung for nine minutes after its Xcode build with no output at all until the
+      # step alarm killed it, which is that shape.
+      - name: Block the ad and store hosts
+        run: |
+          sudo sh -c 'printf "127.0.0.1 googleads.g.doubleclick.net\n127.0.0.1 pagead2.googlesyndication.com\n127.0.0.1 googleads4.g.doubleclick.net\n127.0.0.1 www.googleadservices.com\n127.0.0.1 admob-gmats.uc.r.appspot.com\n127.0.0.1 fundingchoicesmessages.google.com\n127.0.0.1 api.revenuecat.com\n" >> /etc/hosts'
       - name: The home screen must be reachable on a first launch
         run: |
           set -o pipefail
-          perl -e 'alarm 900; exec @ARGV' flutter test integration_test/shots_test.dart \
+          perl -e 'alarm 600; exec @ARGV' flutter test integration_test/shots_test.dart \
             -d "$PHONE" \
             --dart-define=SMOKE=1 \
             --dart-define=SHOT_LANG=en \
