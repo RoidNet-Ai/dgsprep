@@ -4,6 +4,7 @@ import 'package:purchases_flutter/purchases_flutter.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../app.dart';
+import '../../core/first_open_gate.dart';
 import '../../core/config/free_tier.dart';
 import '../../core/config/iap_config.dart';
 import '../../core/services/pro_service.dart';
@@ -49,12 +50,14 @@ class PaywallPage extends StatefulWidget {
     Duration delay = Duration.zero,
   }) async {
     if (await ProService.isPro()) return;
-    final prefs = await SharedPreferences.getInstance();
-    if (prefs.getBool(flag) ?? false) return;
+    // The capture gate owns the flag. It answers no in a store-art capture build,
+    // so the popup never covers the home screen the walk has to photograph, and
+    // otherwise does exactly what this block used to do. checks/first_open_gate.py
+    // refuses a first-open modal that reads its own flag instead of asking here.
+    if (!await firstOpenAllowed(flag)) return;
     if (await ProService.offering() == null) return;
     if (delay > Duration.zero) await Future<void>.delayed(delay);
     if (!context.mounted || await ProService.isPro()) return;
-    await prefs.setBool(flag, true);
     if (!context.mounted) return;
     await open(context, source: source);
   }

@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../app.dart';
 import '../../core/services/pro_service.dart';
 import '../../l10n/strings.dart';
+import '../../core/first_open_gate.dart';
 import '../paywall/paywall_page.dart';
 import '../../widgets/back_scope.dart';
 
@@ -64,7 +65,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
     } catch (e) {
       debugPrint('onboarding offering: $e');
     }
-    if (plans != null) {
+    if (plans != null && await firstOpenAllowed('pw_onboarding_shown')) {
       PaywallPage.openOn(navigator, source: PaywallSource.firstOpen);
     }
   }

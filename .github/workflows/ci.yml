@@ -32,6 +32,15 @@ jobs:
       # --skip-tests because this job runs flutter test below.
       - name: Release gate
         run: python3 tools/release_gate.py --app-dir . --skip-tests
+      # The capture define keeps every first-open modal closed so a store-art walk can
+      # reach the home screen. On a release build it would ship an app that never shows
+      # its paywall, so the build stops here instead. Same shape as the ad proof lock.
+      - name: Capture mode lock
+        run: python3 checks/capture_mode.py release
+      # And the other half: a first-open modal that opens without asking the gate fails
+      # the build in a second, instead of at capture time on a macOS runner.
+      - name: First-open gate
+        run: python3 checks/first_open_gate.py .
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
