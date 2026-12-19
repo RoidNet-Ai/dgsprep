@@ -24,9 +24,7 @@ class AdConfig {
 
   static bool get _isIos => defaultTargetPlatform == TargetPlatform.iOS;
 
-  static String get bannerAdUnitId => (!testAds)
-      ? (_isIos ? _bannerIosRelease : _bannerAndroidRelease)
-      : ('');
+  static String get bannerAdUnitId => _isIos ? _bannerIosRelease : _bannerAndroidRelease;
 
   static bool get hasBanner => bannerAdUnitId.isNotEmpty;
 
@@ -47,15 +45,9 @@ class AdConfig {
   static const String _rewardedIosRelease =
       String.fromEnvironment('ADMOB_REWARDED_IOS', defaultValue: '');
 
-  static String get interstitialAdUnitId => (!testAds)
-      ? (_isIos ? _interIosRelease : _interAndroidRelease)
-      : (_interIosTest);
-  static String get appOpenAdUnitId => (!testAds)
-      ? (_isIos ? _appopenIosRelease : _appopenAndroidRelease)
-      : (_appopenIosTest);
-  static String get rewardedAdUnitId => (!testAds)
-      ? (_isIos ? _rewardedIosRelease : _rewardedAndroidRelease)
-      : (_rewardedIosTest);
+  static String get interstitialAdUnitId => _isIos ? _interIosRelease : _interAndroidRelease;
+  static String get appOpenAdUnitId => _isIos ? _appopenIosRelease : _appopenAndroidRelease;
+  static String get rewardedAdUnitId => _isIos ? _rewardedIosRelease : _rewardedAndroidRelease;
 
   static bool get hasInterstitial => interstitialAdUnitId.isNotEmpty;
   static bool get hasAppOpen => appOpenAdUnitId.isNotEmpty;
