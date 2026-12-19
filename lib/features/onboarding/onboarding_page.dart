@@ -53,8 +53,12 @@ class _OnboardingPageState extends State<OnboardingPage> {
     // end: closing it replaces that route with the welcome offer, which
     // orphans the future being awaited and leaves the last button stuck.
     final navigator = Navigator.of(context);
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setBool('pw_shown_first', true);
+    // Ask the gate where the explicit write used to be, so the flag is recorded at
+    // the same moment it always was and an install that already has it keeps its
+    // answer: a fresh install gets yes and the paywall, an existing install gets no
+    // and no second paywall, and a capture build gets no so the walk reaches the
+    // home screen. One flag name, the one the app already used.
+    final firstOpen = await firstOpenAllowed('pw_shown_first');
     if (!mounted) return;
     setState(() => _busy = false);
     widget.onDone();
@@ -65,7 +69,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
     } catch (e) {
       debugPrint('onboarding offering: $e');
     }
-    if (plans != null && await firstOpenAllowed('pw_onboarding_shown')) {
+    if (plans != null && firstOpen) {
       PaywallPage.openOn(navigator, source: PaywallSource.firstOpen);
     }
   }
