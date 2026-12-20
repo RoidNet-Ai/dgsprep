@@ -1,0 +1,48 @@
+{
+  "name": {
+    "tr": "DGS Prep: Dikey Geçiş",
+    "en": "DGS Prep: Dikey Geçiş"
+  },
+  "tagline": {
+    "tr": "DGS pratiği Türkçe, konu konu",
+    "en": "DGS practice in Turkish, one topic at a time"
+  },
+  "claims": {
+    "tr": [
+      "1.001 soru",
+      "Altı kategori",
+      "Deneme sınavları"
+    ],
+    "en": [
+      "1,001 questions",
+      "Six categories",
+      "Mock exams"
+    ]
+  },
+  "langs": [
+    "tr",
+    "en"
+  ],
+  "bg": [
+    "#1E7B3A",
+    "#0F4D24"
+  ],
+  "arc": "#8FD6A6",
+  "accent": "#FDECEA",
+  "tagline_colour": "#DFF3E5",
+  "icon": "assets/icon/icon.png",
+  "fonts": {
+    "bold": {
+      "tr": "assets/fonts/poppins/Poppins-Bold.ttf",
+      "en": "assets/fonts/poppins/Poppins-Bold.ttf"
+    },
+    "regular": {
+      "tr": "assets/fonts/poppins/Poppins-Regular.ttf",
+      "en": "assets/fonts/poppins/Poppins-Regular.ttf"
+    }
+  },
+  "shot": {
+    "tr": "fastlane/metadata/android/tr-TR/images/phoneScreenshots/02.png",
+    "en": "fastlane/metadata/android/en-US/images/phoneScreenshots/02.png"
+  }
+}
