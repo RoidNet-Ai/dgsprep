@@ -2,8 +2,8 @@
 class AppConfig {
   AppConfig._();
 
-  static const String appNameEn = 'dgsprep';
-  static const String appNameAr = 'dgsprep';
+  static const String appNameEn = 'DGS Hazırlık';
+  static const String appNameAr = 'مراجعة امتحان DGS';
 
   // Standard RoidNet settings/contact config (skills: roidnet-standards)
   static const String packageName = 'com.roidnet.dgsprep';
@@ -29,7 +29,7 @@ class AppConfig {
     final isArabic = languageCode == 'ar';
     final appName = isArabic ? appNameAr : appNameEn;
     final message = isArabic
-        ? 'السلام عليكم، أنا قادم من تطبيق ($appName) وأرغب في الاستفسار عن خدمات تطوير التطبيقات مخصصة.'
+        ? 'السلام عليكم، أتواصل معكم من تطبيق ($appName) وأرغب في الاستفسار عن خدمات تطوير التطبيقات المخصصة.'
         : 'Hello, I am coming from ($appName) app and I want to inquire about custom app development services.';
     return 'https://wa.me/${whatsappNumber.replaceAll('+', '').replaceAll(' ', '')}?text=${Uri.encodeComponent(message)}';
   }
