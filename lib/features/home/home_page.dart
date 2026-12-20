@@ -424,16 +424,21 @@ class _HomePageState extends State<HomePage> {
                                                 final base = S.t('bankFreeOf')
                                                     .replaceAll(
                                                         '{n}', '$free');
-                                                final lock = S.t(
-                                                    'lockedCount',
-                                                    {'n': '$locked'});
+                                                final lock = locked > 0
+                                                    ? S.t('lockedCount',
+                                                        {'n': '$locked'})
+                                                    : '';
                                                 if (u <= 0) {
-                                                  return '$base · $lock';
+                                                  return lock.isEmpty
+                                                      ? base
+                                                      : '$base · $lock';
                                                 }
                                                 final unl = S.t(
                                                     'unlockedCount',
                                                     {'n': '$u'});
-                                                return '$base · $unl · $lock';
+                                                return lock.isEmpty
+                                                    ? '$base · $unl'
+                                                    : '$base · $unl · $lock';
                                               }(),
                                               style: TextStyle(
                                                   fontSize: 12,

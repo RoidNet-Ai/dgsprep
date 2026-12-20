@@ -26,17 +26,21 @@ class S {
         out = out.replaceAll('{$k}', v);
         return;
       }
-      var f = n == 1
-          ? forms[0]
-          : n == 2
-              ? forms[1]
-              : (n >= 3 && n <= 10)
-                  ? forms[2]
-                  : forms[3];
-      if (n == 2 && forms.length > 4 && _arOblique(out, '{$k}')) {
-        f = forms[4];
+      if (n == 0) {
+        out = out.replaceAll('{$k}', _zeroPhrase(forms));
+        return;
       }
-      out = out.replaceAll('{$k}', f.replaceAll('N', '$n'));
+  var f = n == 1
+            ? forms[0]
+            : n == 2
+                ? forms[1]
+                : (n >= 3 && n <= 10)
+                    ? forms[2]
+                    : forms[3];
+        if (n == 2 && forms.length > 4 && _arOblique(out, '{$k}')) {
+          f = forms[4];
+        }
+        out = out.replaceAll('{$k}', f.replaceAll('N', '$n'));
     });
     return out;
   }
@@ -60,6 +64,19 @@ class S {
 
   /// Arabic count phrases per key+arg: [one, two, few (3-10), many (11+),
   /// oblique two]. 'N' marks where the number goes.
+  /// A count of nothing is a sentence, not a numeral with a noun.
+  ///
+  /// Zero is not in the three-to-ten bucket and not in the eleven-plus bucket,
+  /// so the picker used to hand it the many form, which is the accusative
+  /// singular a count above ten takes. Arabic says "لا توجد أسئلة بعد" instead,
+  /// and the plural comes from the table's own few form so the wording stays
+  /// inside the table rather than being written again here.
+  static String _zeroPhrase(List<String> forms) {
+    final few = forms.length > 2 ? forms[2] : '';
+    final noun = few.replaceFirst(RegExp(r'^N\s*'), '');
+    return noun.isEmpty ? 'لا شيء بعد' : 'لا توجد $noun بعد';
+  }
+
   static const Map<String, Map<String, List<String>>> _arCountForms = {
     'unlockedCount': {'n': question},
     'lockedCount': {'n': question},
