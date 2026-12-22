@@ -139,7 +139,7 @@ class S {
     'correct': {'en': 'Correct', 'ar': 'صحيحة', 'tr': 'Doğru'},
     'backHome': {'en': 'Back to practice', 'ar': 'عودة للتدريب', 'tr': 'Alıştırmaya dön'},
     'best': {'en': 'Best', 'ar': 'الأفضل', 'tr': 'En iyi'},
-    'mockExam': {'en': 'Timed mock (50 / 60 min)', 'ar': 'اختبار موقوت (50 / 60 دقيقة)', 'tr': 'Süreli deneme (50 / 60 dk)'},
+    'mockExam': {'en': 'Timed mock (50 / 60 min)', 'ar': 'اختبار موقوت (\u206650 / 60\u2069 دقيقة)', 'tr': 'Süreli deneme (50 / 60 dk)'},
     'mockDesc': {'en': '50 mixed questions, 60 minutes', 'ar': '50 سؤالاً مختلطاً، 60 دقيقة', 'tr': '50 karışık soru, 60 dakika'},
     'mockPro': {'en': 'You get one free timed mock per day. Pro has unlimited mocks.', 'ar': 'لك اختبار موقوت مجاني كل يوم. Pro يعطيك اختبارات غير محدودة.', 'tr': 'Günde bir ücretsiz süreli denemen var. Pro sınırsız deneme verir.'},
     'bankPro': {'en': 'The rest of this bank is part of Pro. 35% of it is free, up to 100 questions.', 'ar': 'بقية هذا القسم ضمن Pro. 35% منه مجاني، حتى 100 سؤال.', 'tr': 'Bu bölümün kalanı Pro\'ya dahil. %35\'i ücretsiz, en fazla 100 soru.'},
