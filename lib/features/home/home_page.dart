@@ -200,6 +200,8 @@ class _HomePageState extends State<HomePage> {
         'calculate' => Icons.calculate_rounded,
         'school' => Icons.functions_rounded,
         'fact_check' => Icons.change_history_rounded,
+        'architecture' => Icons.architecture,
+        'functions' => Icons.functions,
         _ => Icons.category_rounded,
       };
 
