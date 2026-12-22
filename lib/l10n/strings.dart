@@ -131,7 +131,7 @@ class S {
     'notNow': {'en': 'Not now', 'ar': 'ليس الآن', 'tr': 'Şimdi değil'},
     'proRemoveAds': {'en': 'Remove all ads', 'ar': 'إزالة كل الإعلانات', 'tr': 'Tüm reklamları kaldır'},
     'tabExam': {'en': 'About the DGS exam', 'ar': 'عن امتحان DGS', 'tr': 'DGS sınavı hakkında'},
-    'question': {'en': 'Soru', 'ar': 'السؤال', 'tr': 'Soru'},
+    'question': {'en': 'Question', 'ar': 'السؤال', 'tr': 'Soru'},
     'ofWord': {'en': 'of', 'ar': 'من', 'tr': '/'},
     'next': {'en': 'Next', 'ar': 'التالي', 'tr': 'Sonraki'},
     'finish': {'en': 'Finish', 'ar': 'إنهاء', 'tr': 'Bitir'},
