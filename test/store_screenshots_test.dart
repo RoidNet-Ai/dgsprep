@@ -151,6 +151,11 @@ void main() {
       await pass('en');
       await pass('tr');
       await pass('ar');
+
+      // The paywall's offering read arms a five second store timeout when the
+      // app starts. Left pending, the binding refuses the test after the tree
+      // is gone; let it fire so the run ends clean.
+      await tester.pump(const Duration(seconds: 6));
     },
   );
 }
