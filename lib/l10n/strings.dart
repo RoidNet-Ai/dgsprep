@@ -131,7 +131,7 @@ class S {
     'notNow': {'en': 'Not now', 'ar': 'ليس الآن', 'tr': 'Şimdi değil'},
     'proRemoveAds': {'en': 'Remove all ads', 'ar': 'إزالة كل الإعلانات', 'tr': 'Tüm reklamları kaldır'},
     'tabExam': {'en': 'About the DGS exam', 'ar': 'عن امتحان DGS', 'tr': 'DGS sınavı hakkında'},
-    'question': {'en': 'Soru', 'ar': 'السؤال', 'tr': 'Soru'},
+    'question': {'en': 'Question', 'ar': 'السؤال', 'tr': 'Soru'},
     'ofWord': {'en': 'of', 'ar': 'من', 'tr': '/'},
     'next': {'en': 'Next', 'ar': 'التالي', 'tr': 'Sonraki'},
     'finish': {'en': 'Finish', 'ar': 'إنهاء', 'tr': 'Bitir'},
@@ -202,7 +202,11 @@ class S {
           'time in Google Play.',
       'ar': 'تُخصم قيمة الاشتراك من حساب Google Play عند التأكيد. يتجدد الاشتراك '
           'تلقائياً ما لم تُلغِه قبل ٢٤ ساعة على الأقل من نهاية الفترة الحالية. '
-          'يمكنك إدارته أو إلغاؤه في أي وقت من Google Play.'
+          'يمكنك إدارته أو إلغاؤه في أي وقت من Google Play.',
+      'tr': 'Ödeme, onayladığınızda Google Play hesabınızdan tahsil edilir. '
+          'Abonelik, mevcut dönemin bitiminden en az 24 saat önce iptal '
+          'etmediğiniz sürece otomatik yenilenir. Google Play üzerinden '
+          'istediğiniz zaman yönetebilir veya iptal edebilirsiniz.'
     },
     'iapNote': {'en': 'Payment is processed by the app store. Manage or cancel in your store account settings.', 'ar': 'تتم معالجة الدفع عبر متجر التطبيقات. يمكنك الإدارة أو الإلغاء من إعدادات حسابك في المتجر.', 'tr': 'Ödeme uygulama mağazası tarafından işlenir. Mağaza hesap ayarlarından yönetebilir veya iptal edebilirsin.'},
     'purchaseSuccess': {'en': 'Pro unlocked. Thank you for supporting the app!', 'ar': 'تم فتح Pro. شكراً لدعمك التطبيق!', 'tr': 'Pro açıldı. Uygulamaya destek olduğun için teşekkürler!'},

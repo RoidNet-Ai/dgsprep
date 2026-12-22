@@ -52,7 +52,13 @@ class ChoiceTile extends StatelessWidget {
               ),
               const SizedBox(width: 12),
               Expanded(
-                child: Text(text,
+                // The label keeps its own direction (the options are Turkish
+                // and their numbers are Latin), but it hugs the badge: a row
+                // laid out right-to-left put a bare number at the far edge,
+                // a chip-width away from the letter it belongs to.
+                child: Align(
+                  alignment: AlignmentDirectional.centerStart,
+                  child: Text(text,
                     textDirection: TextDirection.ltr,
                     style: TextStyle(
                         fontSize: 16,
@@ -62,6 +68,7 @@ class ChoiceTile extends StatelessWidget {
                           3 => cs.onSurfaceVariant,
                           _ => cs.onSurface,
                         })),
+                ),
               ),
             ],
           ),
