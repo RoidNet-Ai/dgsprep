@@ -73,6 +73,9 @@ dev_dependencies:
 # The following section is specific to Flutter packages.
 flutter:
   fonts:
+    - family: AppGlyphs
+      fonts:
+        - asset: assets/fonts/app_glyphs.ttf
     - family: Almarai
       fonts:
         - asset: assets/fonts/almarai/Almarai-Light.ttf

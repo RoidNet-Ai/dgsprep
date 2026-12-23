@@ -23,7 +23,8 @@ ThemeData buildAppTheme() {
   return ThemeData(
     useMaterial3: true,
     fontFamily: ar ? 'Almarai' : 'Poppins',
-    fontFamilyFallback: ar ? const ['Poppins'] : const ['Almarai'],
+    fontFamilyFallback:
+        ar ? const ['Poppins', 'AppGlyphs'] : const ['Almarai', 'AppGlyphs'],
     colorScheme: cs,
     scaffoldBackgroundColor: kPaper,
     appBarTheme: AppBarTheme(
@@ -54,7 +55,8 @@ ThemeData buildAppTheme() {
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
         textStyle: TextStyle(
             fontFamily: ar ? 'Almarai' : 'Poppins',
-            fontFamilyFallback: ar ? const ['Poppins'] : const ['Almarai'],
+            fontFamilyFallback:
+        ar ? const ['Poppins', 'AppGlyphs'] : const ['Almarai', 'AppGlyphs'],
             fontSize: 16,
             fontWeight: FontWeight.w700),
       ),
