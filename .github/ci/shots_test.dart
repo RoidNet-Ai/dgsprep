@@ -373,6 +373,22 @@ bool scoreCard(WidgetTester t) {
   return false;
 }
 
+// Whether the paywall is still saying it could not load the plans, in any of the
+// three languages the app ships. False means a plan list is on screen.
+bool plansUnavailableOn(WidgetTester t) {
+  for (final e in find.byType(Text).evaluate()) {
+    final w = e.widget as Text;
+    final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim().toLowerCase();
+    if (s.isEmpty) continue;
+    if (s.contains('plans are unavailable') ||
+        s.contains('\u0627\u0644\u062e\u0637\u0637 \u063a\u064a\u0631 \u0645\u062a\u0627\u062d\u0629') ||
+        s.contains('planlar \u015fu an')) {
+      return true;
+    }
+  }
+  return false;
+}
+
 // The Go Pro row on the Settings tab, in the app's own words.
 Offset? proRow(WidgetTester t) {
   final size = t.view.physicalSize / t.view.devicePixelRatio;
@@ -944,14 +960,36 @@ void main() {
         if (pro == null) {
           debugPrint('NOTE pro: no Go Pro row on the Settings tab');
         } else {
-          // The Pro screen is a paywall, and the frame it produced showed the app
-          // failing to load its own products: "Plans are unavailable right now",
-          // a Try again and a Not now. That is not a screen to ship to a store, so
-          // the row stays in the table as coverage and the store set goes without
-          // it. Six honest frames beat seven with a broken one.
-          debugPrint('STEP pro: reached, deliberately not photographed');
-          _gap(dirPath, 'pro', 'the Pro screen is a paywall and its plans did not load',
-              reason: 'paywall');
+          // The Pro screen is a paywall that renders from the live RevenueCat
+          // offerings, so on a runner where they have not arrived it draws "Plans
+          // are unavailable right now" and a Try again. That is not a frame to
+          // ship, but neither is a set that stops trying: tap through, give the
+          // offerings a bounded wait, and photograph the paywall only when it
+          // actually has plans on it.
+          await t.tapAt(pro);
+          await pumpFor(t, 2500);
+          for (var i = 0; i < 15 && plansUnavailableOn(t); i++) {
+            await pumpFor(t, 3000);
+          }
+          if (plansUnavailableOn(t)) {
+            debugPrint('STEP pro: the paywall still had no plans after 45s');
+            _gap(dirPath, 'pro',
+                'the Pro screen is a paywall and its plans did not load',
+                reason: 'paywall');
+          } else {
+            final ok = await shot('pro');
+            if (!ok) {
+              _gap(dirPath, 'pro', 'the paywall opened but wrote no frame',
+                  reason: 'paywall');
+            }
+          }
+          // Back to the shell: the settle below expects to end on it, and a walk
+          // that finishes on a pushed route is reported as failed even though
+          // every frame landed.
+          for (var i = 0; i < 3 && navTargets(t).length > 2; i++) {
+            await t.binding.handlePopRoute();
+            await pumpFor(t, 1200);
+          }
         }
       } else {
         debugPrint('NOTE pro: the shell bar was not on screen to reach Settings');
@@ -993,9 +1031,15 @@ void main() {
     for (var i = 0; i < 4; i++) {
       await pumpFor(t, 800);
     }
+    // A gap line ('- id ...') names a screen the walk recorded as not applicable,
+    // and a '#' line is the manifest header that names the device kind. Neither
+    // names a frame, so counting them here made a good capture fail its own flush
+    // check: the header was read as a missing file called '#', and the run died
+    // saying "4 frames but 5 manifest rows name 1 missing or empty files: #".
     final rows = File('$dirPath/manifest.txt')
         .readAsLinesSync()
-        .where((l) => l.trim().isNotEmpty && !l.startsWith('-'))
+        .where((l) =>
+            l.trim().isNotEmpty && !l.startsWith('-') && !l.startsWith('#'))
         .toList();
     final missing = rows
         .map((l) => l.split(' ').first)
