@@ -1,66 +1,33 @@
-name: Promote internal build to Play PRODUCTION (explicit user go only)
+name: Promote to production - DISABLED (com.roidnet.dgsprep)
+
+# DISABLED 2026-12-26. On 25 Dec a dispatch of a publish workflow sent
+# migrainediary to App Store review without Muhammad's word. His standing rule:
+# nothing is published or submitted for review without it. A lane cannot supply
+# a human decision, so the submit path is not reachable from Actions at all.
+#
+# What it did: promote the internal build of com.roidnet.dgsprep straight to the production track.
+#
+# A human does this in the store console, not a lane:
+#   Play Console > the app > Testing > Internal testing: check the build.
+#   Production > Releases > Create new release, add that version code.
+#   Roll out only when Muhammad has said so for this release.
 
 on:
   workflow_dispatch:
-    inputs:
-      version_code:
-        description: 'Version code already on the internal track'
-        required: true
-      release_name:
-        description: 'Release name shown in Play Console'
-        required: true
-        default: '1.0.4'
-      release_status:
-        description: 'draft leaves the production release unpublished; completed submits it for review'
-        required: true
-        default: 'draft'
-        type: choice
-        options:
-          - draft
-          - completed
 
 permissions:
   contents: read
 
 jobs:
-  promote:
+  disabled:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 2
     steps:
-      - run: pip install google-auth requests
-      - name: Promote internal to production (draft release on a draft app)
-        env:
-          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
-          VC: ${{ github.event.inputs.version_code }}
-          RN: ${{ github.event.inputs.release_name }}
-          RS: ${{ github.event.inputs.release_status }}
+      - name: Refuse, and name the human path
         run: |
-          printf '%s' "$PLAY_SA_JSON" > play-sa.json
-          python3 - <<'PY'
-          import os, sys
-          from google.oauth2 import service_account
-          from google.auth.transport.requests import AuthorizedSession
-          c = service_account.Credentials.from_service_account_file(
-              'play-sa.json',
-              scopes=['https://www.googleapis.com/auth/androidpublisher'])
-          s = AuthorizedSession(c)
-          B = ('https://androidpublisher.googleapis.com/androidpublisher/'
-               'v3/applications/com.roidnet.dgsprep')
-          vc = os.environ['VC']; rn = os.environ['RN']; rs = os.environ['RS']
-          e = s.post(B + '/edits', json={})
-          print('EDIT', e.status_code, e.text[:300])
-          if e.status_code != 200: sys.exit(1)
-          eid = e.json()['id']
-          body = {'track': 'production', 'releases': [
-              {'name': rn, 'versionCodes': [vc], 'status': rs}]}
-          t = s.put(B + f'/edits/{eid}/tracks/production', json=body)
-          print('TRACK_PUT', t.status_code, t.text[:500])
-          if t.status_code != 200:
-              s.delete(B + f'/edits/{eid}'); sys.exit(1)
-          cm = s.post(B + f'/edits/{eid}:commit')
-          print('COMMIT', cm.status_code, cm.text[:500])
-          if cm.status_code != 200: sys.exit(1)
-          v = s.get(B + '/tracks/production/releases')
-          print('REL', v.status_code, v.text[:500])
-          PY
-          rm -f play-sa.json
+          echo "::error::DISABLED: this workflow no longer submits anything."
+          echo "Play Console > the app > Testing > Internal testing: check the build."
+          echo "Production > Releases > Create new release, add that version code."
+          echo "Roll out only when Muhammad has said so for this release."
+          echo "Nothing was sent to Google Play."
+          exit 1
