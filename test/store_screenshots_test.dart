@@ -1,3 +1,6 @@
+// STATUS 24 Dec 2026: this capture test FAILS at head with its own gate.
+// "Failed assertion: '!timersPending'" at teardown - something leaves a timer
+// running when the test ends. Diagnosed, not fixed.
 // Store screenshots. Run locally with:
 //   STORE_SHOTS=1 flutter test test/store_screenshots_test.dart
 // Output: build/store_shots/<lang>/<n>.png at 1290x2796. Not part of CI.
