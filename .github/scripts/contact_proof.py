@@ -98,8 +98,9 @@ def main():
     for label in ("Next", "Next", "Start"):
         nodes = wait_for(label, exact=True)
         tap(find(nodes, label, exact=True))
-    nodes = wait_for("Settings", exact=True)
-    tap(find(nodes, "Settings", exact=True))
+    # Tab semantics merge label + position: "Settings\nTab 2 of 2".
+    nodes = wait_for("Settings")
+    tap(find(nodes, "Settings"))
     nodes = wait_for("Contact us")
     assert_no_number(nodes, "English settings")
     email = find(nodes, "Email support", exact=True)
