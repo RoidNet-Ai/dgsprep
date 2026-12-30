@@ -212,7 +212,7 @@ class S {
     'settings': {'en': 'Settings', 'ar': 'الإعدادات', 'tr': 'Ayarlar'},
     'contact': {'en': 'Contact us', 'ar': 'تواصل معنا', 'tr': 'Bize ulaşın'},
     'contactEmail': {'en': 'Email support', 'ar': 'الدعم عبر البريد', 'tr': 'E-posta ile destek'},
-    'contactWhatsapp': {'en': 'WhatsApp', 'ar': 'واتساب', 'tr': 'WhatsApp'},
+    'contactWhatsapp': {'en': 'WhatsApp', 'ar': 'واتساب', 'tr': 'WhatsApp ile ulaşın'},
     'contactWhatsappSub': {'en': 'Chat with us for help with the app', 'ar': 'راسلنا عبر واتساب', 'tr': 'Uygulama yardımı için bize yazın'},
     'developer': {'en': 'Developed by RoidNet', 'ar': 'تطوير RoidNet', 'tr': 'Geliştirici: RoidNet'},
     'developerWebsite': {'en': 'Visit our website', 'ar': 'زوروا موقعنا', 'tr': 'Web sitemizi ziyaret edin'},
