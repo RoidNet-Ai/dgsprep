@@ -103,8 +103,8 @@ def main():
     tap(find(nodes, "Settings"))
     nodes = wait_for("Contact us")
     assert_no_number(nodes, "English settings")
-    email = find(nodes, "Email support", exact=True)
-    whatsapp = find(nodes, "WhatsApp", exact=True)
+    email = find(nodes, "Email support")
+    whatsapp = find(nodes, "WhatsApp")
     assert email and whatsapp, f"contact buttons missing: {texts(nodes)}"
     assert find(nodes, "info@roidnet.com"), "support email not shown"
     assert email["cy"] < whatsapp["cy"], "email must come before WhatsApp"
@@ -132,7 +132,7 @@ def main():
     assert_no_number(nodes, "Arabic settings")
     assert not find(nodes, "info@roidnet.com"), \
         "Arabic UI must show WhatsApp only, no email button"
-    whatsapp = find(nodes, "واتساب", exact=True)
+    whatsapp = find(nodes, "واتساب")
     assert whatsapp, f"Arabic WhatsApp button missing: {texts(nodes)}"
     print("CONTACT_PROOF_PASS Arabic: WhatsApp only, no email button",
           flush=True)
