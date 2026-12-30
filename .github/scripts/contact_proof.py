@@ -172,7 +172,9 @@ def main():
         time.sleep(0.7)
         sh("adb", "shell", "input", "keyevent", "4")
         time.sleep(2)
-        if not sh("adb", "shell", "pidof", PKG).strip():
+        # SystemNavigator.pop leaves a cached process; the launcher in
+        # the foreground is the exit, not pid death.
+        if PKG not in foreground():
             exited = True
             break
         print(f"double-back attempt {attempt + 1}: still running, "
