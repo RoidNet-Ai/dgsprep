@@ -24,14 +24,21 @@ class AppConfig {
   static const String supportEmail = 'info@roidnet.com';
   static const String developerName = 'RoidNet';
   static const String whatsappNumber = '+963933025098';
-  static const String contactPhone = '+963 933 025 098';
+  // Contact by market (skills: roidnet-standards, 2026-12-18): Arabic UI
+  // gets the WhatsApp button with the app-development message; English and
+  // Turkish UI get the support-email button first and WhatsApp only as a
+  // secondary app-support path. The number itself is never shown as text.
   static String getWhatsappUrl(String languageCode) {
     final isArabic = languageCode == 'ar';
-    final appName = isArabic ? appNameAr : appNameEn;
     final message = isArabic
-        ? 'السلام عليكم، أتواصل معكم من تطبيق ($appName) وأرغب في الاستفسار عن خدمات تطوير التطبيقات المخصصة.'
-        : 'Hello, I am coming from ($appName) app and I want to inquire about custom app development services.';
+        ? 'السلام عليكم، أنا قادم من تطبيق ($appNameAr) وأرغب في الاستفسار عن خدمات تطوير التطبيقات المخصصة.'
+        : 'Hello, I need help with the ($appNameEn) app.';
     return 'https://wa.me/${whatsappNumber.replaceAll('+', '').replaceAll(' ', '')}?text=${Uri.encodeComponent(message)}';
+  }
+
+  static String getSupportEmailUrl() {
+    final subject = Uri.encodeComponent('$appNameEn support');
+    return 'mailto:$supportEmail?subject=$subject';
   }
   static String get playStoreUrl =>
       'https://play.google.com/store/apps/details?id=$packageName';
