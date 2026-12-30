@@ -1,0 +1,53 @@
+name: Contact proof (release emulator)
+
+# Manual proof only: builds the release APK and drives it on an emulator
+# to verify contact-by-market. Never uploads or submits anything.
+on:
+  workflow_dispatch:
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.3
+          cache: true
+      - run: flutter pub get
+      - name: Build release APK (x86_64 for emulator)
+        run: flutter build apk --release --target-platform android-x64
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Emulator contact proof
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 29
+          arch: x86_64
+          profile: Nexus 6
+          script: |
+            adb install -r build/app/outputs/flutter-apk/app-release.apk
+            adb shell logcat -c
+            python3 .github/scripts/contact_proof.py
+            adb shell logcat -d > logcat_contact.txt
+            grep -q 'FATAL EXCEPTION' logcat_contact.txt && { echo CRASH; grep -A25 'FATAL EXCEPTION' logcat_contact.txt | tail -40; exit 1; } || echo "no fatal crash"
+      - name: Upload proof screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: contact-proof
+          path: |
+            contact_en.png
+            contact_ar.png
+            contact_fail.png
+            logcat_contact.txt
+          if-no-files-found: ignore
