@@ -153,20 +153,32 @@ def main():
 
     # Double-back exit intact. The notice text itself is covered by
     # test/back_test.dart; a uiautomator dump is slower than the 2-second
-    # snack, so here the timing behaviour is proved by process state:
-    # one back (from the settings tab it returns home; on home it only
-    # arms the exit) never kills the app, and two quick backs on home do.
+    # snack, so here the timing behaviour is proved by process state.
+    # First land on the home tab explicitly (an app-open ad on resume can
+    # eat a back press, so retry the pair a few times and log the screen).
+    nodes = dump()
+    home_tab = find(nodes, "التدريب") or find(nodes, "Practice")
+    if home_tab:
+        tap(home_tab)
+    print(f"before double-back: {texts(dump())[:12]}", flush=True)
     sh("adb", "shell", "input", "keyevent", "4")
     time.sleep(3)  # let any armed exit timer expire
     assert sh("adb", "shell", "pidof", PKG).strip(), \
         "app exited on a single back press"
     print("CONTACT_PROOF_PASS single back stays in the app", flush=True)
-    sh("adb", "shell", "input", "keyevent", "4")
-    time.sleep(1)
-    sh("adb", "shell", "input", "keyevent", "4")
-    time.sleep(3)
-    assert not sh("adb", "shell", "pidof", PKG).strip(), \
-        "app did not exit on double back"
+    exited = False
+    for attempt in range(4):
+        sh("adb", "shell", "input", "keyevent", "4")
+        time.sleep(0.7)
+        sh("adb", "shell", "input", "keyevent", "4")
+        time.sleep(2)
+        if not sh("adb", "shell", "pidof", PKG).strip():
+            exited = True
+            break
+        print(f"double-back attempt {attempt + 1}: still running, "
+              f"screen {texts(dump())[:12]}", flush=True)
+        time.sleep(2)
+    assert exited, "app did not exit on double back"
     print("CONTACT_PROOF_PASS double back exits", flush=True)
     print("CONTACT_PROOF_ALL_PASS", flush=True)
 
